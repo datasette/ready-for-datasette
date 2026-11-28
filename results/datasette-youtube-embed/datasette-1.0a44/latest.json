@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "runner_version": 2,
+  "package": {
+    "name": "datasette-youtube-embed",
+    "version": "0.2",
+    "repository": "simonw/datasette-youtube-embed",
+    "source": {
+      "type": "pypi_sdist",
+      "url": "https://files.pythonhosted.org/packages/7e/d4/64534924611e2a79babd560fae12ea7b0036075604a10da8fd6773cecb8e/datasette_youtube_embed-0.2.tar.gz",
+      "sha256": "2c61a233fba79504998be7d6e1189122f222e36fc929370b2e0221c38c0f4a55"
+    },
+    "test_suite": {
+      "type": "github_release_tag",
+      "repository": "simonw/datasette-youtube-embed",
+      "ref": "0.2",
+      "git_sha": "c49a8aba2ac1de863163ff20b486219b561b3b5d"
+    }
+  },
+  "datasette": {
+    "requested_version": "1.0a44",
+    "installed_version": "1.0a44"
+  },
+  "run": {
+    "id": "20261128T224919Z-gh-46198522444-a1",
+    "started_at": "2026-11-28T22:49:19Z",
+    "completed_at": "2026-11-28T22:49:23Z",
+    "duration_seconds": 4.759,
+    "python_version": "3.13",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+    "pytest_exit_code": 1,
+    "command": [
+      "uv",
+      "run",
+      "--isolated",
+      "--no-project",
+      "--python",
+      "3.13",
+      "--prerelease",
+      "if-necessary",
+      "--no-progress",
+      "--with",
+      "datasette-youtube-embed @ file:///tmp/datasette-youtube-embed-qju84q52/datasette_youtube_embed-0.2.tar.gz",
+      "--with",
+      "pytest",
+      "--with",
+      "pytest-json-report",
+      "--with",
+      "datasette==1.0a44",
+      "--with",
+      "pytest-asyncio>=0.24",
+      "pytest",
+      "-vv",
+      "--json-report",
+      "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-youtube-embed/datasette-1.0a44/runs/20261128T224919Z-gh-46198522444-a1/.pytest-report.json"
+    ]
+  },
+  "passed": false,
+  "outcome": "test_failures",
+  "counts": {
+    "collected": 4,
+    "passed": 0,
+    "failed": 4,
+    "errors": 0,
+    "skipped": 0,
+    "xfailed": 0,
+    "xpassed": 0,
+    "deselected": 0,
+    "warnings": 0
+  },
+  "failing_tests": [
+    "tests/test_youtube_embed.py::test_youtube_embed[Not a URL-Not a URL]",
+    "tests/test_youtube_embed.py::test_youtube_embed[https://www.youtube.com/watch?v=xyz&start=10&end=20-<lite-youtube videoid=\"xyz\" params=\"start=10&end=20\" style=\"min-width: 200px\"></lite-youtube>]",
+    "tests/test_youtube_embed.py::test_youtube_embed[https://www.youtube.com/watch?v=xyz&start=10-<lite-youtube videoid=\"xyz\" params=\"start=10\" style=\"min-width: 200px\"></lite-youtube>]",
+    "tests/test_youtube_embed.py::test_youtube_embed[https://www.youtube.com/watch?v=xyz-<lite-youtube videoid=\"xyz\" params=\"\" style=\"min-width: 200px\"></lite-youtube>]"
+  ],
+  "error_tests": [],
+  "test_environment": {
+    "package_extra": null,
+    "dependency_source": "dependency-groups.dev",
+    "dependencies": [
+      "pytest>=9.0",
+      "pytest-asyncio>=0.24"
+    ]
+  },
+  "test_inventory": {
+    "pypi_sdist": 0,
+    "release_tag": 1
+  },
+  "warnings": [
+    {
+      "code": "tests_missing_from_sdist",
+      "message": "The exact release tag contains tests, but the PyPI sdist does not."
+    }
+  ],
+  "artifacts": {
+    "pytest_output": "results/datasette-youtube-embed/datasette-1.0a44/runs/20261128T224919Z-gh-46198522444-a1/pytest.txt"
+  }
+}

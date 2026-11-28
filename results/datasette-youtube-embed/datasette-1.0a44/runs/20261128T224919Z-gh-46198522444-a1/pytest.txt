@@ -1,0 +1,196 @@
+Downloading cpython-3.13.18-linux-x86_64-gnu (download) (34.0MiB)
+ Downloaded cpython-3.13.18-linux-x86_64-gnu (download)
+   Building datasette-youtube-embed @ file:///tmp/datasette-youtube-embed-qju84q52/datasette_youtube_embed-0.2.tar.gz
+warning: `build_system.requires = ["uv-build>=0.9.18,<0.10.0"]` does not contain the current uv version 0.13.10
+warning: Found license classifier `License :: OSI Approved :: Apache Software License`. License classifiers are ambiguous and deprecated per PEP 639; projects should use `project.license` and `project.license-files` instead.
+      Built datasette-youtube-embed @ file:///tmp/datasette-youtube-embed-qju84q52/datasette_youtube_embed-0.2.tar.gz
+Downloading pip (1.9MiB)
+Downloading pygments (1.2MiB)
+Downloading pydantic-core (2.2MiB)
+ Downloaded pydantic-core
+ Downloaded pygments
+ Downloaded pip
+Installed 40 packages in 23ms
+/home/runner/work/_temp/setup-uv-cache/archive-v0/vLqUfjfN9J2YgqOJ/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /home/runner/work/_temp/setup-uv-cache/builds-v0/.tmpUKZ9HL/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.18', 'Platform': 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43', 'Packages': {'pytest': '9.2.0', 'pluggy': '1.7.0'}, 'Plugins': {'anyio': '4.16.0', 'datasette': '1.0a44', 'asyncio': '1.5.0', 'json-report': '1.5.0', 'metadata': '3.1.1'}, 'CI': 'true', 'JAVA_HOME': '/usr/lib/jvm/temurin-25-jdk-amd64'}
+rootdir: /tmp/datasette-youtube-embed-qju84q52/tagged-source
+configfile: pyproject.toml
+plugins: anyio-4.16.0, datasette-1.0a44, asyncio-1.5.0, json-report-1.5.0, metadata-3.1.1
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 4 items
+
+tests/test_youtube_embed.py::test_youtube_embed[Not a URL-Not a URL] FAILED [ 25%]
+tests/test_youtube_embed.py::test_youtube_embed[https://www.youtube.com/watch?v=xyz-<lite-youtube videoid="xyz" params="" style="min-width: 200px"></lite-youtube>] FAILED [ 50%]
+tests/test_youtube_embed.py::test_youtube_embed[https://www.youtube.com/watch?v=xyz&start=10-<lite-youtube videoid="xyz" params="start=10" style="min-width: 200px"></lite-youtube>] FAILED [ 75%]
+tests/test_youtube_embed.py::test_youtube_embed[https://www.youtube.com/watch?v=xyz&start=10&end=20-<lite-youtube videoid="xyz" params="start=10&end=20" style="min-width: 200px"></lite-youtube>] FAILED [100%]
+
+=================================== FAILURES ===================================
+___________________ test_youtube_embed[Not a URL-Not a URL] ____________________
+
+url = 'Not a URL', expected = 'Not a URL'
+
+    @pytest.mark.asyncio
+    @pytest.mark.parametrize(
+        "url,expected",
+        (
+            ("Not a URL", "Not a URL"),
+            (
+                "https://www.youtube.com/watch?v=xyz",
+                '<lite-youtube videoid="xyz" params="" style="min-width: 200px"></lite-youtube>',
+            ),
+            (
+                "https://www.youtube.com/watch?v=xyz&start=10",
+                '<lite-youtube videoid="xyz" params="start=10" style="min-width: 200px"></lite-youtube>',
+            ),
+            (
+                "https://www.youtube.com/watch?v=xyz&start=10&end=20",
+                '<lite-youtube videoid="xyz" params="start=10&end=20" style="min-width: 200px"></lite-youtube>',
+            ),
+        ),
+    )
+    async def test_youtube_embed(url, expected):
+        datasette = Datasette(memory=True)
+        response = await datasette.client.get(
+            "/_memory",
+            params={
+                "sql": "select :url as u",
+                "url": url,
+            },
+        )
+>       assert response.status_code == 200
+E       assert 302 == 200
+E        +  where 302 = <Response [302 Found]>.status_code
+
+tests/test_youtube_embed.py:33: AssertionError
+_ test_youtube_embed[https://www.youtube.com/watch?v=xyz-<lite-youtube videoid="xyz" params="" style="min-width: 200px"></lite-youtube>] _
+
+url = 'https://www.youtube.com/watch?v=xyz'
+expected = '<lite-youtube videoid="xyz" params="" style="min-width: 200px"></lite-youtube>'
+
+    @pytest.mark.asyncio
+    @pytest.mark.parametrize(
+        "url,expected",
+        (
+            ("Not a URL", "Not a URL"),
+            (
+                "https://www.youtube.com/watch?v=xyz",
+                '<lite-youtube videoid="xyz" params="" style="min-width: 200px"></lite-youtube>',
+            ),
+            (
+                "https://www.youtube.com/watch?v=xyz&start=10",
+                '<lite-youtube videoid="xyz" params="start=10" style="min-width: 200px"></lite-youtube>',
+            ),
+            (
+                "https://www.youtube.com/watch?v=xyz&start=10&end=20",
+                '<lite-youtube videoid="xyz" params="start=10&end=20" style="min-width: 200px"></lite-youtube>',
+            ),
+        ),
+    )
+    async def test_youtube_embed(url, expected):
+        datasette = Datasette(memory=True)
+        response = await datasette.client.get(
+            "/_memory",
+            params={
+                "sql": "select :url as u",
+                "url": url,
+            },
+        )
+>       assert response.status_code == 200
+E       assert 302 == 200
+E        +  where 302 = <Response [302 Found]>.status_code
+
+tests/test_youtube_embed.py:33: AssertionError
+_ test_youtube_embed[https://www.youtube.com/watch?v=xyz&start=10-<lite-youtube videoid="xyz" params="start=10" style="min-width: 200px"></lite-youtube>] _
+
+url = 'https://www.youtube.com/watch?v=xyz&start=10'
+expected = '<lite-youtube videoid="xyz" params="start=10" style="min-width: 200px"></lite-youtube>'
+
+    @pytest.mark.asyncio
+    @pytest.mark.parametrize(
+        "url,expected",
+        (
+            ("Not a URL", "Not a URL"),
+            (
+                "https://www.youtube.com/watch?v=xyz",
+                '<lite-youtube videoid="xyz" params="" style="min-width: 200px"></lite-youtube>',
+            ),
+            (
+                "https://www.youtube.com/watch?v=xyz&start=10",
+                '<lite-youtube videoid="xyz" params="start=10" style="min-width: 200px"></lite-youtube>',
+            ),
+            (
+                "https://www.youtube.com/watch?v=xyz&start=10&end=20",
+                '<lite-youtube videoid="xyz" params="start=10&end=20" style="min-width: 200px"></lite-youtube>',
+            ),
+        ),
+    )
+    async def test_youtube_embed(url, expected):
+        datasette = Datasette(memory=True)
+        response = await datasette.client.get(
+            "/_memory",
+            params={
+                "sql": "select :url as u",
+                "url": url,
+            },
+        )
+>       assert response.status_code == 200
+E       assert 302 == 200
+E        +  where 302 = <Response [302 Found]>.status_code
+
+tests/test_youtube_embed.py:33: AssertionError
+_ test_youtube_embed[https://www.youtube.com/watch?v=xyz&start=10&end=20-<lite-youtube videoid="xyz" params="start=10&end=20" style="min-width: 200px"></lite-youtube>] _
+
+url = 'https://www.youtube.com/watch?v=xyz&start=10&end=20'
+expected = '<lite-youtube videoid="xyz" params="start=10&end=20" style="min-width: 200px"></lite-youtube>'
+
+    @pytest.mark.asyncio
+    @pytest.mark.parametrize(
+        "url,expected",
+        (
+            ("Not a URL", "Not a URL"),
+            (
+                "https://www.youtube.com/watch?v=xyz",
+                '<lite-youtube videoid="xyz" params="" style="min-width: 200px"></lite-youtube>',
+            ),
+            (
+                "https://www.youtube.com/watch?v=xyz&start=10",
+                '<lite-youtube videoid="xyz" params="start=10" style="min-width: 200px"></lite-youtube>',
+            ),
+            (
+                "https://www.youtube.com/watch?v=xyz&start=10&end=20",
+                '<lite-youtube videoid="xyz" params="start=10&end=20" style="min-width: 200px"></lite-youtube>',
+            ),
+        ),
+    )
+    async def test_youtube_embed(url, expected):
+        datasette = Datasette(memory=True)
+        response = await datasette.client.get(
+            "/_memory",
+            params={
+                "sql": "select :url as u",
+                "url": url,
+            },
+        )
+>       assert response.status_code == 200
+E       assert 302 == 200
+E        +  where 302 = <Response [302 Found]>.status_code
+
+tests/test_youtube_embed.py:33: AssertionError
+--------------------------------- JSON report ----------------------------------
+report saved to: /home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-youtube-embed/datasette-1.0a44/runs/20261128T224919Z-gh-46198522444-a1/.pytest-report.json
+=========================== short test summary info ============================
+FAILED tests/test_youtube_embed.py::test_youtube_embed[Not a URL-Not a URL] - assert 302 == 200
+ +  where 302 = <Response [302 Found]>.status_code
+FAILED tests/test_youtube_embed.py::test_youtube_embed[https://www.youtube.com/watch?v=xyz-<lite-youtube videoid="xyz" params="" style="min-width: 200px"></lite-youtube>] - assert 302 == 200
+ +  where 302 = <Response [302 Found]>.status_code
+FAILED tests/test_youtube_embed.py::test_youtube_embed[https://www.youtube.com/watch?v=xyz&start=10-<lite-youtube videoid="xyz" params="start=10" style="min-width: 200px"></lite-youtube>] - assert 302 == 200
+ +  where 302 = <Response [302 Found]>.status_code
+FAILED tests/test_youtube_embed.py::test_youtube_embed[https://www.youtube.com/watch?v=xyz&start=10&end=20-<lite-youtube videoid="xyz" params="start=10&end=20" style="min-width: 200px"></lite-youtube>] - assert 302 == 200
+ +  where 302 = <Response [302 Found]>.status_code
+============================== 4 failed in 1.37s ===============================
