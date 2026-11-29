@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "runner_version": 2,
+  "package": {
+    "name": "datasette-alerts-slack",
+    "version": "0.1.0a3",
+    "repository": "datasette/datasette-alerts-slack",
+    "source": {
+      "type": "pypi_sdist",
+      "url": "https://files.pythonhosted.org/packages/a5/2a/fe5c32a594be6a84aa5cc087c2fa9bfceb9b3dab71ae90870e49c0044851/datasette_alerts_slack-0.1.0a3.tar.gz",
+      "sha256": "bc4adf12f9f01c9a7794641157c3e200d03749aa931b35759411b7537dbe1cf7"
+    },
+    "test_suite": {
+      "type": "github_release_tag",
+      "repository": "datasette/datasette-alerts-slack",
+      "ref": "0.1.0a3",
+      "git_sha": "f956fdfcc54a3b82e1ee542798fbf2caff6334cc"
+    }
+  },
+  "datasette": {
+    "requested_version": "1.0a44",
+    "installed_version": null
+  },
+  "run": {
+    "id": "20261129T132836Z-gh-46267614348-a1",
+    "started_at": "2026-11-29T13:28:36Z",
+    "completed_at": "2026-11-29T13:28:41Z",
+    "duration_seconds": 5.028,
+    "python_version": "3.13",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+    "pytest_exit_code": 3,
+    "command": [
+      "uv",
+      "run",
+      "--isolated",
+      "--no-project",
+      "--python",
+      "3.13",
+      "--prerelease",
+      "if-necessary",
+      "--no-progress",
+      "--with",
+      "datasette-alerts-slack @ file:///tmp/datasette-alerts-slack-a8xbw_8o/datasette_alerts_slack-0.1.0a3.tar.gz",
+      "--with",
+      "pytest",
+      "--with",
+      "pytest-json-report",
+      "--with",
+      "datasette==1.0a44",
+      "--with",
+      "pytest-asyncio",
+      "pytest",
+      "-vv",
+      "--json-report",
+      "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-alerts-slack/datasette-1.0a44/runs/20261129T132836Z-gh-46267614348-a1/.pytest-report.json"
+    ]
+  },
+  "passed": false,
+  "outcome": "install_error",
+  "counts": {
+    "collected": 0,
+    "passed": 0,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "xfailed": 0,
+    "xpassed": 0,
+    "deselected": 0,
+    "warnings": 0
+  },
+  "failing_tests": [],
+  "error_tests": [],
+  "test_environment": {
+    "package_extra": null,
+    "dependency_source": "dependency-groups.dev",
+    "dependencies": [
+      "pytest",
+      "pytest-asyncio"
+    ]
+  },
+  "test_inventory": {
+    "pypi_sdist": 1,
+    "release_tag": 1
+  },
+  "warnings": [],
+  "artifacts": {
+    "pytest_output": "results/datasette-alerts-slack/datasette-1.0a44/runs/20261129T132836Z-gh-46267614348-a1/pytest.txt"
+  },
+  "detail": "uv or pytest exited before producing a JSON test report"
+}
