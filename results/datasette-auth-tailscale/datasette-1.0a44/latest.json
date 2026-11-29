@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "runner_version": 2,
+  "package": {
+    "name": "datasette-auth-tailscale",
+    "version": "0.0.1a1",
+    "repository": "datasette/datasette-auth-tailscale",
+    "source": {
+      "type": "pypi_sdist",
+      "url": "https://files.pythonhosted.org/packages/00/87/fccef800408ad13a3aac06cc7ff6045210ece4f440d8c62577eb13161e14/datasette_auth_tailscale-0.0.1a1.tar.gz",
+      "sha256": "58914b19e1f747327578fb7ea5219ab573c38ab760440bf16792bd0a56d778a6"
+    },
+    "test_suite": {
+      "type": "github_release_tag",
+      "repository": "datasette/datasette-auth-tailscale",
+      "ref": "0.0.1a1",
+      "git_sha": "7520939af6eff6c804135a73926bb621027c8314"
+    }
+  },
+  "datasette": {
+    "requested_version": "1.0a44",
+    "installed_version": "1.0a44"
+  },
+  "run": {
+    "id": "20261129T214840Z-gh-46314166672-a1",
+    "started_at": "2026-11-29T21:48:40Z",
+    "completed_at": "2026-11-29T21:48:45Z",
+    "duration_seconds": 5.31,
+    "python_version": "3.13",
+    "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43",
+    "pytest_exit_code": 0,
+    "command": [
+      "uv",
+      "run",
+      "--isolated",
+      "--no-project",
+      "--python",
+      "3.13",
+      "--prerelease",
+      "if-necessary",
+      "--no-progress",
+      "--with",
+      "datasette-auth-tailscale @ file:///tmp/datasette-auth-tailscale-uti8_qsl/datasette_auth_tailscale-0.0.1a1.tar.gz",
+      "--with",
+      "pytest",
+      "--with",
+      "pytest-json-report",
+      "--with",
+      "datasette==1.0a44",
+      "--with",
+      "pytest-asyncio",
+      "pytest",
+      "-vv",
+      "--json-report",
+      "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-auth-tailscale/datasette-1.0a44/runs/20261129T214840Z-gh-46314166672-a1/.pytest-report.json"
+    ]
+  },
+  "passed": true,
+  "outcome": "passed",
+  "counts": {
+    "collected": 8,
+    "passed": 8,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "xfailed": 0,
+    "xpassed": 0,
+    "deselected": 0,
+    "warnings": 0
+  },
+  "failing_tests": [],
+  "error_tests": [],
+  "test_environment": {
+    "package_extra": null,
+    "dependency_source": "dependency-groups.dev",
+    "dependencies": [
+      "pytest",
+      "pytest-asyncio"
+    ]
+  },
+  "test_inventory": {
+    "pypi_sdist": 1,
+    "release_tag": 1
+  },
+  "warnings": [],
+  "artifacts": {
+    "pytest_output": "results/datasette-auth-tailscale/datasette-1.0a44/runs/20261129T214840Z-gh-46314166672-a1/pytest.txt"
+  }
+}
