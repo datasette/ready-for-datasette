@@ -1,0 +1,91 @@
+Downloading cpython-3.13.18-linux-x86_64-gnu (download) (34.0MiB)
+ Downloaded cpython-3.13.18-linux-x86_64-gnu (download)
+   Building datasette-build @ file:///tmp/datasette-build-t0zt3pn6/datasette-build-0.1a0.tar.gz
+Downloading pydantic-core (2.2MiB)
+Downloading pip (1.9MiB)
+Downloading pygments (1.2MiB)
+ Downloaded pydantic-core
+ Downloaded pygments
+ Downloaded pip
+      Built datasette-build @ file:///tmp/datasette-build-t0zt3pn6/datasette-build-0.1a0.tar.gz
+Installed 40 packages in 16ms
+/home/runner/work/_temp/setup-uv-cache/archive-v0/vCaphihLRqIA4vWg/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /home/runner/work/_temp/setup-uv-cache/builds-v0/.tmpVrD3NK/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.18', 'Platform': 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43', 'Packages': {'pytest': '9.2.0', 'pluggy': '1.7.0'}, 'Plugins': {'anyio': '4.16.0', 'datasette': '1.0a44', 'asyncio': '1.5.0', 'json-report': '1.5.0', 'metadata': '3.1.1'}, 'CI': 'true', 'JAVA_HOME': '/usr/lib/jvm/temurin-25-jdk-amd64'}
+rootdir: /tmp/datasette-build-t0zt3pn6/tagged-source
+configfile: pyproject.toml
+plugins: anyio-4.16.0, datasette-1.0a44, asyncio-1.5.0, json-report-1.5.0, metadata-3.1.1
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 4 items
+
+tests/test_build.py::test_demo_db_tables ERROR                           [ 25%]
+tests/test_build.py::test_demo_db_tsv ERROR                              [ 50%]
+tests/test_build.py::test_demo_db_csv ERROR                              [ 75%]
+tests/test_build.py::test_demo_db_json ERROR                             [100%]
+
+==================================== ERRORS ====================================
+____________________ ERROR at setup of test_demo_db_tables _____________________
+
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x749c7cf5e690>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-0'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture(scope="session")
+    def demo_db(tmp_path_factory):
+        tmpdir = tmp_path_factory.mktemp("built")
+        db_path = str(tmpdir / "demo.db")
+>       runner = CliRunner(mix_stderr=False)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: CliRunner.__init__() got an unexpected keyword argument 'mix_stderr'
+
+tests/test_build.py:14: TypeError
+______________________ ERROR at setup of test_demo_db_tsv ______________________
+
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x749c7cf5e690>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-0'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture(scope="session")
+    def demo_db(tmp_path_factory):
+        tmpdir = tmp_path_factory.mktemp("built")
+        db_path = str(tmpdir / "demo.db")
+>       runner = CliRunner(mix_stderr=False)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: CliRunner.__init__() got an unexpected keyword argument 'mix_stderr'
+
+tests/test_build.py:14: TypeError
+______________________ ERROR at setup of test_demo_db_csv ______________________
+
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x749c7cf5e690>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-0'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture(scope="session")
+    def demo_db(tmp_path_factory):
+        tmpdir = tmp_path_factory.mktemp("built")
+        db_path = str(tmpdir / "demo.db")
+>       runner = CliRunner(mix_stderr=False)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: CliRunner.__init__() got an unexpected keyword argument 'mix_stderr'
+
+tests/test_build.py:14: TypeError
+_____________________ ERROR at setup of test_demo_db_json ______________________
+
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x749c7cf5e690>, _basetemp=PosixPath('/tmp/pytest-of-runner/pytest-0'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture(scope="session")
+    def demo_db(tmp_path_factory):
+        tmpdir = tmp_path_factory.mktemp("built")
+        db_path = str(tmpdir / "demo.db")
+>       runner = CliRunner(mix_stderr=False)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: CliRunner.__init__() got an unexpected keyword argument 'mix_stderr'
+
+tests/test_build.py:14: TypeError
+--------------------------------- JSON report ----------------------------------
+report saved to: /home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-build/datasette-1.0a44/runs/20261130T033005Z-gh-46347408819-a1/.pytest-report.json
+=========================== short test summary info ============================
+ERROR tests/test_build.py::test_demo_db_tables - TypeError: CliRunner.__init__() got an unexpected keyword argument 'mix_stderr'
+ERROR tests/test_build.py::test_demo_db_tsv - TypeError: CliRunner.__init__() got an unexpected keyword argument 'mix_stderr'
+ERROR tests/test_build.py::test_demo_db_csv - TypeError: CliRunner.__init__() got an unexpected keyword argument 'mix_stderr'
+ERROR tests/test_build.py::test_demo_db_json - TypeError: CliRunner.__init__() got an unexpected keyword argument 'mix_stderr'
+============================== 4 errors in 0.04s ===============================
