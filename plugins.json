@@ -336,8 +336,8 @@
     "name": "datasette-charts",
     "github_repo": "datasette/datasette-charts",
     "metadata_file": "pyproject.toml",
-    "metadata_sha256": "86d51d5e9183f57d0dd6e6ae1ddf132f06c47b50ba1a148fd66764646a8a569e",
-    "metadata_etag": "\"fa1976da77d444a93de2c5da914a12bc52c0b835eff0db40489ac8af5d47c7fb\"",
+    "metadata_sha256": "273586b6d261355cd42d18c808cad43f837340967226eb5e322730636a1bb136",
+    "metadata_etag": "\"d0e2a7d612fd1eaf0b2817bdf5435ea190e4890da8fc52efa7eea9dfb23fcf43\"",
     "latest_version": "0.5a0",
     "latest_version_published_at": "2026-11-28T02:52:27Z"
   },
