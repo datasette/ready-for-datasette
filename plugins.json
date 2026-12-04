@@ -939,8 +939,8 @@
     "name": "datasette-graphql",
     "github_repo": "simonw/datasette-graphql",
     "metadata_file": "pyproject.toml",
-    "metadata_sha256": "db97111d9743701a3b58fe58c9dda45b2218cf38c6f06cbc7d53e49b9de3c3f4",
-    "metadata_etag": "\"0d5208d3b0d5c032e293b1ce5ed1a85e47f53a1da3197827bc8b77300ae13745\"",
+    "metadata_sha256": "ba70bb61499e81cd6c5619a3de917a7f7d419e24116076be323b8db3b38f7bfe",
+    "metadata_etag": "\"c9d860fa84d54c88ee2492c7609541b1f1678c9206f550104887aa0e202f6964\"",
     "latest_version": "2.2",
     "latest_version_published_at": "2023-03-23T04:34:29Z"
   },
