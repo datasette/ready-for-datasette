@@ -1,0 +1,47 @@
+Downloading cpython-3.13.18-linux-x86_64-gnu (download) (34.0MiB)
+ Downloaded cpython-3.13.18-linux-x86_64-gnu (download)
+   Building datasette-agent-sprites @ file:///tmp/datasette-agent-sprites-d42zphpi/datasette_agent_sprites-0.1a0.tar.gz
+Downloading pydantic-core (2.2MiB)
+Downloading pygments (1.2MiB)
+Downloading openai (2.4MiB)
+Downloading cryptography (4.7MiB)
+Downloading pip (1.9MiB)
+ Downloaded pydantic-core
+ Downloaded pygments
+ Downloaded cryptography
+ Downloaded pip
+ Downloaded openai
+      Built datasette-agent-sprites @ file:///tmp/datasette-agent-sprites-d42zphpi/datasette_agent_sprites-0.1a0.tar.gz
+Installed 60 packages in 45ms
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /home/runner/work/_temp/setup-uv-cache/builds-v0/.tmpgZoYUx/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.18', 'Platform': 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43', 'Packages': {'pytest': '9.2.0', 'pluggy': '1.7.0'}, 'Plugins': {'anyio': '4.16.0', 'asyncio': '1.5.0', 'httpx': '0.36.2', 'json-report': '1.5.0', 'datasette': '1.0a47', 'metadata': '3.1.1'}, 'CI': 'true', 'JAVA_HOME': '/usr/lib/jvm/temurin-25-jdk-amd64'}
+rootdir: /tmp/datasette-agent-sprites-d42zphpi/tagged-source
+configfile: pyproject.toml
+plugins: anyio-4.16.0, asyncio-1.5.0, httpx-0.36.2, json-report-1.5.0, datasette-1.0a47, metadata-3.1.1
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collecting ... collected 18 items
+
+tests/test_agent_sprites.py::test_plugin_is_installed PASSED             [  5%]
+tests/test_agent_sprites.py::test_list_sprites_no_token PASSED           [ 11%]
+tests/test_agent_sprites.py::test_list_sprites PASSED                    [ 16%]
+tests/test_agent_sprites.py::test_list_sprites_with_prefix PASSED        [ 22%]
+tests/test_agent_sprites.py::test_create_sprite PASSED                   [ 27%]
+tests/test_agent_sprites.py::test_get_sprite PASSED                      [ 33%]
+tests/test_agent_sprites.py::test_exec_on_sprite PASSED                  [ 38%]
+tests/test_agent_sprites.py::test_exec_on_sprite_with_cwd PASSED         [ 44%]
+tests/test_agent_sprites.py::test_exec_on_sprite_nonzero_exit PASSED     [ 50%]
+tests/test_agent_sprites.py::test_delete_sprite PASSED                   [ 55%]
+tests/test_agent_sprites.py::test_delete_sprite_not_found PASSED         [ 61%]
+tests/test_agent_sprites.py::test_read_sprite_file_binary_image PASSED   [ 66%]
+tests/test_agent_sprites.py::test_read_sprite_file_text PASSED           [ 72%]
+tests/test_agent_sprites.py::test_serve_sprite_file PASSED               [ 77%]
+tests/test_agent_sprites.py::test_read_sprite_file_no_token PASSED       [ 83%]
+tests/test_agent_sprites.py::test_write_sprite_file PASSED               [ 88%]
+tests/test_agent_sprites.py::test_write_sprite_file_no_token PASSED      [ 94%]
+tests/test_agent_sprites.py::test_write_sprite_file_not_found PASSED     [100%]
+
+--------------------------------- JSON report ----------------------------------
+report saved to: /home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-agent-sprites/datasette-1.0a47/runs/20261204T060043Z-gh-47277978675-a1/.pytest-report.json
+============================== 18 passed in 0.48s ==============================

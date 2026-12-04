@@ -1,0 +1,37 @@
+Downloading cpython-3.13.18-linux-x86_64-gnu (download) (34.0MiB)
+ Downloaded cpython-3.13.18-linux-x86_64-gnu (download)
+   Building datasette-agent-openai-imagegen @ file:///tmp/datasette-agent-openai-imagegen-zyoh38nz/datasette_agent_openai_imagegen-0.1a1.tar.gz
+Downloading pydantic-core (2.2MiB)
+Downloading openai (2.4MiB)
+Downloading pygments (1.2MiB)
+Downloading cryptography (4.7MiB)
+Downloading pip (1.9MiB)
+ Downloaded pygments
+ Downloaded pydantic-core
+ Downloaded pip
+ Downloaded cryptography
+ Downloaded openai
+      Built datasette-agent-openai-imagegen @ file:///tmp/datasette-agent-openai-imagegen-zyoh38nz/datasette_agent_openai_imagegen-0.1a1.tar.gz
+Installed 53 packages in 30ms
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /home/runner/work/_temp/setup-uv-cache/builds-v0/.tmpIc03es/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.18', 'Platform': 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43', 'Packages': {'pytest': '9.2.0', 'pluggy': '1.7.0'}, 'Plugins': {'anyio': '4.16.0', 'asyncio': '1.5.0', 'json-report': '1.5.0', 'datasette': '1.0a47', 'metadata': '3.1.1'}, 'CI': 'true', 'JAVA_HOME': '/usr/lib/jvm/temurin-25-jdk-amd64'}
+rootdir: /tmp/datasette-agent-openai-imagegen-zyoh38nz/tagged-source
+configfile: pyproject.toml
+plugins: anyio-4.16.0, asyncio-1.5.0, json-report-1.5.0, datasette-1.0a47, metadata-3.1.1
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collecting ... collected 8 items
+
+tests/test_agent_openai_imagegen.py::test_plugin_is_installed PASSED     [ 12%]
+tests/test_agent_openai_imagegen.py::test_tool_registered PASSED         [ 25%]
+tests/test_agent_openai_imagegen.py::test_serve_image PASSED             [ 37%]
+tests/test_agent_openai_imagegen.py::test_serve_image_not_found PASSED   [ 50%]
+tests/test_agent_openai_imagegen.py::test_generate_image PASSED          [ 62%]
+tests/test_agent_openai_imagegen.py::test_generate_image_custom_params PASSED [ 75%]
+tests/test_agent_openai_imagegen.py::test_generate_image_no_api_key PASSED [ 87%]
+tests/test_agent_openai_imagegen.py::test_generate_and_serve_round_trip PASSED [100%]
+
+--------------------------------- JSON report ----------------------------------
+report saved to: /home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-agent-openai-imagegen/datasette-1.0a47/runs/20261204T060041Z-gh-47277978675-a1/.pytest-report.json
+============================== 8 passed in 0.60s ===============================
