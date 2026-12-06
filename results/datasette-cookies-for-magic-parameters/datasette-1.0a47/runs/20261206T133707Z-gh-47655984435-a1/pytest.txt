@@ -1,0 +1,121 @@
+Downloading cpython-3.13.18-linux-x86_64-gnu (download) (34.0MiB)
+ Downloaded cpython-3.13.18-linux-x86_64-gnu (download)
+   Building datasette-cookies-for-magic-parameters @ file:///tmp/datasette-cookies-for-magic-parameters-v2ochg98/datasette-cookies-for-magic-parameters-0.1.2.tar.gz
+Downloading pip (1.9MiB)
+Downloading pygments (1.2MiB)
+Downloading pydantic-core (2.2MiB)
+ Downloaded pydantic-core
+ Downloaded pygments
+ Downloaded pip
+      Built datasette-cookies-for-magic-parameters @ file:///tmp/datasette-cookies-for-magic-parameters-v2ochg98/datasette-cookies-for-magic-parameters-0.1.2.tar.gz
+Installed 39 packages in 24ms
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /home/runner/work/_temp/setup-uv-cache/builds-v0/.tmp6ueWCK/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.18', 'Platform': 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43', 'Packages': {'pytest': '9.2.0', 'pluggy': '1.7.0'}, 'Plugins': {'anyio': '4.16.0', 'json-report': '1.5.0', 'datasette': '1.0a47', 'metadata': '3.1.1'}, 'CI': 'true', 'JAVA_HOME': '/usr/lib/jvm/temurin-25-jdk-amd64'}
+rootdir: /tmp/datasette-cookies-for-magic-parameters-v2ochg98/tagged-source
+configfile: pytest.ini
+plugins: anyio-4.16.0, json-report-1.5.0, datasette-1.0a47, metadata-3.1.1
+collecting ... collected 5 items
+
+tests/test_cookies_for_magic_parameters.py::test_javascript_present[/-False-200] FAILED [ 20%]
+tests/test_cookies_for_magic_parameters.py::test_javascript_present[/_memory-False-200] FAILED [ 40%]
+tests/test_cookies_for_magic_parameters.py::test_javascript_present[/_memory/name-True-400] FAILED [ 60%]
+tests/test_cookies_for_magic_parameters.py::test_javascript_present[/_memory/other-False-200] FAILED [ 80%]
+tests/test_cookies_for_magic_parameters.py::test_dedupe_multiple_uses_of_parameter FAILED [100%]
+
+=================================== FAILURES ===================================
+_____________________ test_javascript_present[/-False-200] _____________________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+_________________ test_javascript_present[/_memory-False-200] __________________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+_______________ test_javascript_present[/_memory/name-True-400] ________________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+______________ test_javascript_present[/_memory/other-False-200] _______________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+____________________ test_dedupe_multiple_uses_of_parameter ____________________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+=============================== warnings summary ===============================
+../../../home/runner/work/_temp/setup-uv-cache/archive-v0/ejMceqMLtgZMnO2F/lib/python3.13/site-packages/_pytest/config/__init__.py:1636
+  /home/runner/work/_temp/setup-uv-cache/archive-v0/ejMceqMLtgZMnO2F/lib/python3.13/site-packages/_pytest/config/__init__.py:1636: PytestConfigWarning: Unknown config option: asyncio_mode
+  
+    self._warn_or_fail_if_strict(f"Unknown config option: {key}\n")
+
+tests/test_cookies_for_magic_parameters.py:5
+  /tmp/datasette-cookies-for-magic-parameters-v2ochg98/tagged-source/tests/test_cookies_for_magic_parameters.py:5: PytestUnknownMarkWarning: Unknown pytest.mark.asyncio - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.asyncio
+
+tests/test_cookies_for_magic_parameters.py:35
+  /tmp/datasette-cookies-for-magic-parameters-v2ochg98/tagged-source/tests/test_cookies_for_magic_parameters.py:35: PytestUnknownMarkWarning: Unknown pytest.mark.asyncio - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.asyncio
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--------------------------------- JSON report ----------------------------------
+report saved to: /home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-cookies-for-magic-parameters/datasette-1.0a47/runs/20261206T133707Z-gh-47655984435-a1/.pytest-report.json
+=========================== short test summary info ============================
+FAILED tests/test_cookies_for_magic_parameters.py::test_javascript_present[/-False-200] - Failed: async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+FAILED tests/test_cookies_for_magic_parameters.py::test_javascript_present[/_memory-False-200] - Failed: async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+FAILED tests/test_cookies_for_magic_parameters.py::test_javascript_present[/_memory/name-True-400] - Failed: async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+FAILED tests/test_cookies_for_magic_parameters.py::test_javascript_present[/_memory/other-False-200] - Failed: async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+FAILED tests/test_cookies_for_magic_parameters.py::test_dedupe_multiple_uses_of_parameter - Failed: async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+======================== 5 failed, 3 warnings in 0.03s =========================
