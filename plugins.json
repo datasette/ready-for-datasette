@@ -822,8 +822,8 @@
     "name": "datasette-extract",
     "github_repo": "datasette/datasette-extract",
     "metadata_file": "pyproject.toml",
-    "metadata_sha256": "615359034b469b80daa40e64059274329a4fd33ec17effca4d83309b2404942b",
-    "metadata_etag": "\"60673a256b313b3001ddf7df7f7cca5549f2bf3cf4b6dca3f074e05fd81d4a03\"",
+    "metadata_sha256": "16cecd0187993efc1600ea086c8f2b13da357fa4193a2115b6981aff0b79d468",
+    "metadata_etag": "\"c030b3698204d28f55e463802f907d5d4b961d786f4b0c38b229814496614644\"",
     "latest_version": "0.3a0",
     "latest_version_published_at": "2026-04-01T03:33:17Z"
   },
@@ -1218,10 +1218,10 @@
     "name": "datasette-llm",
     "github_repo": "datasette/datasette-llm",
     "metadata_file": "pyproject.toml",
-    "metadata_sha256": "01a47eb5fb15f0b94a7946a9aafdd7d8a24cf7868b146677d48d7720ec3445b8",
-    "metadata_etag": "\"8c264bf298816e62c78f0f20906967937558c81ff1ffb786f626f267843b72e1\"",
-    "latest_version": "0.2a0",
-    "latest_version_published_at": "2026-12-05T23:14:00Z"
+    "metadata_sha256": "49c56b33106ae39ffdc8868130c6a87cf6d0fc43516c529da62c0ef4f3982d45",
+    "metadata_etag": "\"705e3b7f6e6c37fa781504c32ed242febe5e115950a6121e5a674f7be4e9c373\"",
+    "latest_version": "0.3a0",
+    "latest_version_published_at": "2026-12-07T07:04:42Z"
   },
   {
     "name": "datasette-llm",
@@ -1229,8 +1229,8 @@
     "metadata_file": "pyproject.toml",
     "metadata_sha256": "c338bf261017a7557d56a210c39372065b622459461cf8430b15cd376ef24971",
     "metadata_etag": "\"466274e4bf647bce30d8c4d2e93b86f64436978ae0623f5bf38289c2ed9751fe\"",
-    "latest_version": "0.2a0",
-    "latest_version_published_at": "2026-12-05T23:14:00Z"
+    "latest_version": "0.3a0",
+    "latest_version_published_at": "2026-12-07T07:04:42Z"
   },
   {
     "name": "datasette-llm-accountant",
