@@ -1,0 +1,33 @@
+Downloading cpython-3.13.18-linux-x86_64-gnu (download) (34.0MiB)
+ Downloaded cpython-3.13.18-linux-x86_64-gnu (download)
+   Building datasette-debug-gotham @ file:///tmp/datasette-debug-gotham-p971pur0/datasette_debug_gotham-0.1.0a4.tar.gz
+Downloading pip (1.9MiB)
+Downloading pygments (1.2MiB)
+Downloading pydantic-core (2.2MiB)
+ Downloaded pygments
+ Downloaded pydantic-core
+ Downloaded pip
+      Built datasette-debug-gotham @ file:///tmp/datasette-debug-gotham-p971pur0/datasette_debug_gotham-0.1.0a4.tar.gz
+Installed 54 packages in 42ms
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /home/runner/work/_temp/setup-uv-cache/builds-v0/.tmpYotnzS/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.18', 'Platform': 'Linux-7.0.0-1018-aws-x86_64-with-glibc2.43', 'Packages': {'pytest': '9.2.0', 'pluggy': '1.7.0'}, 'Plugins': {'asyncio': '1.5.0', 'datasette': '1.0a47', 'metadata': '3.1.1', 'anyio': '4.16.0', 'json-report': '1.5.0'}, 'CI': 'true', 'JAVA_HOME': '/usr/lib/jvm/temurin-25-jdk-amd64'}
+rootdir: /tmp/datasette-debug-gotham-p971pur0/tagged-source
+configfile: pyproject.toml
+plugins: asyncio-1.5.0, datasette-1.0a47, metadata-3.1.1, anyio-4.16.0, json-report-1.5.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collecting ... collected 8 items
+
+tests/test_debug_gotham.py::test_plugin_is_installed PASSED              [ 12%]
+tests/test_debug_gotham.py::test_seeds_actors_into_user_profiles PASSED  [ 25%]
+tests/test_debug_gotham.py::test_actor_cookie[cookies0-clark] PASSED     [ 37%]
+tests/test_debug_gotham.py::test_actor_cookie[cookies1-selina] PASSED    [ 50%]
+tests/test_debug_gotham.py::test_actor_cookie[cookies2-None] PASSED      [ 62%]
+tests/test_debug_gotham.py::test_actor_cookie[cookies3-None] PASSED      [ 75%]
+tests/test_debug_gotham.py::test_actor_cookie[cookies4-None] PASSED      [ 87%]
+tests/test_debug_gotham.py::test_switcher_offers_signed_out PASSED       [100%]
+
+--------------------------------- JSON report ----------------------------------
+report saved to: /home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-debug-gotham/datasette-1.0a47/runs/20261207T153300Z-gh-47855316511-a1/.pytest-report.json
+============================== 8 passed in 0.24s ===============================

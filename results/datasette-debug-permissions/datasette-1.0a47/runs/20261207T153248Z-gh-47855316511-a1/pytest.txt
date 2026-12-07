@@ -1,0 +1,37 @@
+Downloading cpython-3.13.18-linux-x86_64-gnu (download) (34.0MiB)
+ Downloaded cpython-3.13.18-linux-x86_64-gnu (download)
+   Building datasette-debug-permissions @ file:///tmp/datasette-debug-permissions-thx7hd6e/datasette-debug-permissions-0.1.tar.gz
+Downloading pip (1.9MiB)
+Downloading pygments (1.2MiB)
+Downloading pydantic-core (2.2MiB)
+ Downloaded pydantic-core
+ Downloaded pygments
+ Downloaded pip
+      Built datasette-debug-permissions @ file:///tmp/datasette-debug-permissions-thx7hd6e/datasette-debug-permissions-0.1.tar.gz
+Installed 39 packages in 30ms
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /home/runner/work/_temp/setup-uv-cache/builds-v0/.tmp7n095f/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.18', 'Platform': 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43', 'Packages': {'pytest': '9.2.0', 'pluggy': '1.7.0'}, 'Plugins': {'anyio': '4.16.0', 'json-report': '1.5.0', 'datasette': '1.0a47', 'metadata': '3.1.1'}, 'CI': 'true', 'JAVA_HOME': '/usr/lib/jvm/temurin-25-jdk-amd64'}
+rootdir: /tmp/datasette-debug-permissions-thx7hd6e/tagged-source
+configfile: pyproject.toml
+plugins: anyio-4.16.0, json-report-1.5.0, datasette-1.0a47, metadata-3.1.1
+collecting ... collected 1 item
+
+tests/test_datasette_debug_permissions.py::test_datasette_debug_permissions FAILED [100%]
+
+=================================== FAILURES ===================================
+_______________________ test_datasette_debug_permissions _______________________
+
+    def test_datasette_debug_permissions():
+        # datasette --get '/-/databases.json'
+>       result = CliRunner(mix_stderr=False).invoke(cli, ["--get", "/-/plugins.json"])
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: CliRunner.__init__() got an unexpected keyword argument 'mix_stderr'
+
+tests/test_datasette_debug_permissions.py:8: TypeError
+--------------------------------- JSON report ----------------------------------
+report saved to: /home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-debug-permissions/datasette-1.0a47/runs/20261207T153248Z-gh-47855316511-a1/.pytest-report.json
+=========================== short test summary info ============================
+FAILED tests/test_datasette_debug_permissions.py::test_datasette_debug_permissions - TypeError: CliRunner.__init__() got an unexpected keyword argument 'mix_stderr'
+============================== 1 failed in 0.12s ===============================
