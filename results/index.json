@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T05:06:45Z",
+  "generated_at": "2026-12-08T16:49:14Z",
   "results": [
     {
       "schema_version": 1,
@@ -21035,6 +21035,95 @@
       "schema_version": 1,
       "runner_version": 2,
       "package": {
+        "name": "datasette-endpoints",
+        "version": "0.1",
+        "repository": "datasette/datasette-endpoints",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/4d/3b/1df3d3257b30efee329327bf96d75b2284ae2f57384da2bc4eb8ccacf065/datasette_endpoints-0.1.tar.gz",
+          "sha256": "c0394657ed3b776f15e96d5ee210b9321c3fc03650c1561fdf521a9e4740dd88"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "datasette/datasette-endpoints",
+          "ref": "0.1",
+          "git_sha": "f55d448bc651606104ab36a71be1c6f0d4f522b4"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a47",
+        "installed_version": "1.0a47"
+      },
+      "run": {
+        "id": "20261208T164901Z-gh-48110540417-a1",
+        "started_at": "2026-12-08T16:49:01Z",
+        "completed_at": "2026-12-08T16:49:07Z",
+        "duration_seconds": 5.749,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 0,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-endpoints @ file:///tmp/datasette-endpoints-qz38my9x/datasette_endpoints-0.1.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a47",
+          "--with",
+          "pytest-asyncio",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-endpoints/datasette-1.0a47/runs/20261208T164901Z-gh-48110540417-a1/.pytest-report.json"
+        ]
+      },
+      "passed": true,
+      "outcome": "passed",
+      "counts": {
+        "collected": 15,
+        "passed": 15,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 0
+      },
+      "failing_tests": [],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": "dependency-groups.dev",
+        "dependencies": [
+          "pytest",
+          "pytest-asyncio"
+        ]
+      },
+      "test_inventory": {
+        "pypi_sdist": 1,
+        "release_tag": 1
+      },
+      "warnings": [],
+      "artifacts": {
+        "pytest_output": "results/datasette-endpoints/datasette-1.0a47/runs/20261208T164901Z-gh-48110540417-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
         "name": "datasette-enrichments",
         "version": "0.5.1",
         "repository": "datasette/datasette-enrichments",
@@ -21140,6 +21229,91 @@
       "schema_version": 1,
       "runner_version": 2,
       "package": {
+        "name": "datasette-enrichments",
+        "version": "0.5.1",
+        "repository": "datasette/datasette-enrichments",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/27/e1/5fe05e4cabfc4e95313a6e3ebc69e98dab5fc3877f835e4249fd9602c3cc/datasette_enrichments-0.5.1.tar.gz",
+          "sha256": "e3c578a924b7cd9b9e099bef47d4d636df377a58449068741be50ddf365754a1"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "datasette/datasette-enrichments",
+          "ref": "0.5.1",
+          "git_sha": "4a33a1d6b1a668925744c415f205ed19938a61ce"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a47",
+        "installed_version": null
+      },
+      "run": {
+        "id": "20261208T164904Z-gh-48110540417-a1",
+        "started_at": "2026-12-08T16:49:04Z",
+        "completed_at": "2026-12-08T16:49:09Z",
+        "duration_seconds": 4.287,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 4,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-enrichments[test] @ file:///tmp/datasette-enrichments-_glgebbg/datasette_enrichments-0.5.1.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a47",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-enrichments/datasette-1.0a47/runs/20261208T164904Z-gh-48110540417-a1/.pytest-report.json"
+        ]
+      },
+      "passed": false,
+      "outcome": "install_error",
+      "counts": {
+        "collected": 0,
+        "passed": 0,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 0
+      },
+      "failing_tests": [],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": "test",
+        "dependency_source": null,
+        "dependencies": []
+      },
+      "test_inventory": {
+        "pypi_sdist": 1,
+        "release_tag": 2
+      },
+      "warnings": [],
+      "artifacts": {
+        "pytest_output": "results/datasette-enrichments/datasette-1.0a47/runs/20261208T164904Z-gh-48110540417-a1/pytest.txt"
+      },
+      "detail": "uv or pytest exited before producing a JSON test report"
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
         "name": "datasette-enrichments-gpt",
         "version": "0.5",
         "repository": "datasette/datasette-enrichments-gpt",
@@ -21237,6 +21411,102 @@
       "schema_version": 1,
       "runner_version": 2,
       "package": {
+        "name": "datasette-enrichments-gpt",
+        "version": "0.5",
+        "repository": "datasette/datasette-enrichments-gpt",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/ac/33/9921ab268a1f31dc40c7a8e8cd2d56e3db9c89096071345ab50d33853f01/datasette_enrichments_gpt-0.5.tar.gz",
+          "sha256": "d4aa7992ce85ee18a74592c02387b216f40c027553e2ec5e80f140d01b08011f"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "datasette/datasette-enrichments-gpt",
+          "ref": "0.5",
+          "git_sha": "1bede50ad21d7ae9fa663fd2a199bcd46b52cf6e"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a47",
+        "installed_version": null
+      },
+      "run": {
+        "id": "20261208T164905Z-gh-48110540417-a1",
+        "started_at": "2026-12-08T16:49:05Z",
+        "completed_at": "2026-12-08T16:49:09Z",
+        "duration_seconds": 3.939,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43",
+        "pytest_exit_code": 3,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-enrichments-gpt @ file:///tmp/datasette-enrichments-gpt-tgxv295n/datasette_enrichments_gpt-0.5.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a47",
+          "--with",
+          "datasette-test",
+          "--with",
+          "pytest-asyncio",
+          "--with",
+          "pytest-recording",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-enrichments-gpt/datasette-1.0a47/runs/20261208T164905Z-gh-48110540417-a1/.pytest-report.json"
+        ]
+      },
+      "passed": false,
+      "outcome": "install_error",
+      "counts": {
+        "collected": 0,
+        "passed": 0,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 0
+      },
+      "failing_tests": [],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": "project.optional-dependencies.test",
+        "dependencies": [
+          "datasette-test",
+          "pytest",
+          "pytest-asyncio",
+          "pytest-recording"
+        ]
+      },
+      "test_inventory": {
+        "pypi_sdist": 1,
+        "release_tag": 2
+      },
+      "warnings": [],
+      "artifacts": {
+        "pytest_output": "results/datasette-enrichments-gpt/datasette-1.0a47/runs/20261208T164905Z-gh-48110540417-a1/pytest.txt"
+      },
+      "detail": "uv or pytest exited before producing a JSON test report"
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
         "name": "datasette-enrichments-jinja",
         "version": "0.1",
         "repository": "datasette/datasette-enrichments-jinja",
@@ -21326,6 +21596,99 @@
       "artifacts": {
         "pytest_output": "results/datasette-enrichments-jinja/datasette-1.0a37/runs/20260715T000009Z-gh-29377747648-a1/pytest.txt"
       }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
+        "name": "datasette-enrichments-jinja",
+        "version": "0.1",
+        "repository": "datasette/datasette-enrichments-jinja",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/6a/42/8b1cb747a2f97f6b1c98c7feb1fcc26f81b1577bc5f76bc7c88fd3d6a2a6/datasette-enrichments-jinja-0.1.tar.gz",
+          "sha256": "f383d6d487615abf9ad84d27bae7ccdfb4a92d38f482a017790a9859cd02dd4b"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "datasette/datasette-enrichments-jinja",
+          "ref": "0.1",
+          "git_sha": "8c96ec514ccd0c306c0a0a1ee675c62450a1a08f"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a47",
+        "installed_version": null
+      },
+      "run": {
+        "id": "20261208T164910Z-gh-48110540417-a1",
+        "started_at": "2026-12-08T16:49:10Z",
+        "completed_at": "2026-12-08T16:49:14Z",
+        "duration_seconds": 4.807,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43",
+        "pytest_exit_code": 3,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-enrichments-jinja @ file:///tmp/datasette-enrichments-jinja-svkko3gk/datasette-enrichments-jinja-0.1.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a47",
+          "--with",
+          "pytest-asyncio",
+          "--with",
+          "sqlite-utils",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-enrichments-jinja/datasette-1.0a47/runs/20261208T164910Z-gh-48110540417-a1/.pytest-report.json"
+        ]
+      },
+      "passed": false,
+      "outcome": "install_error",
+      "counts": {
+        "collected": 0,
+        "passed": 0,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 0
+      },
+      "failing_tests": [],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": "project.optional-dependencies.test",
+        "dependencies": [
+          "pytest",
+          "pytest-asyncio",
+          "sqlite-utils"
+        ]
+      },
+      "test_inventory": {
+        "pypi_sdist": 1,
+        "release_tag": 1
+      },
+      "warnings": [],
+      "artifacts": {
+        "pytest_output": "results/datasette-enrichments-jinja/datasette-1.0a47/runs/20261208T164910Z-gh-48110540417-a1/pytest.txt"
+      },
+      "detail": "uv or pytest exited before producing a JSON test report"
     },
     {
       "schema_version": 1,
@@ -28193,18 +28556,18 @@
       "runner_version": 2,
       "package": {
         "name": "datasette-llm",
-        "version": "0.3a0",
+        "version": "0.3a1",
         "repository": "datasette/datasette-llm",
         "source": {
           "type": "pypi_sdist",
-          "url": "https://files.pythonhosted.org/packages/d2/9b/c16447bd9f6ee57b8898cb08052f686324db0fd8c342434437002bd1cf7a/datasette_llm-0.3a0.tar.gz",
-          "sha256": "da7482a4fe44182c18808b7519aac59166f900a907664e349a730e790c2d46f5"
+          "url": "https://files.pythonhosted.org/packages/cc/6a/8c32af965f8fa2fcdc62031562a8ac347e12c00b52fc6247cf3d30c701fe/datasette_llm-0.3a1.tar.gz",
+          "sha256": "b05e854edd0e47391c6504ce44e8828bd33832cba99111a607a3c8accc317210"
         },
         "test_suite": {
           "type": "github_release_tag",
           "repository": "datasette/datasette-llm",
-          "ref": "0.3a0",
-          "git_sha": "daf198d6dbdb2f79d7b3ca5c02034a6293858e6c"
+          "ref": "0.3a1",
+          "git_sha": "79b5633e0f2a25b010b9f746158953d6a819c15a"
         }
       },
       "datasette": {
@@ -28212,10 +28575,10 @@
         "installed_version": "1.0a47"
       },
       "run": {
-        "id": "20261207T153251Z-gh-47855316511-a1",
-        "started_at": "2026-12-07T15:32:51Z",
-        "completed_at": "2026-12-07T15:33:05Z",
-        "duration_seconds": 13.729,
+        "id": "20261208T164902Z-gh-48110540417-a1",
+        "started_at": "2026-12-08T16:49:02Z",
+        "completed_at": "2026-12-08T16:49:14Z",
+        "duration_seconds": 11.379,
         "python_version": "3.13",
         "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
         "pytest_exit_code": 0,
@@ -28230,7 +28593,7 @@
           "if-necessary",
           "--no-progress",
           "--with",
-          "datasette-llm @ file:///tmp/datasette-llm-myk4lpjz/datasette_llm-0.3a0.tar.gz",
+          "datasette-llm @ file:///tmp/datasette-llm-g3ebt0iz/datasette_llm-0.3a1.tar.gz",
           "--with",
           "pytest",
           "--with",
@@ -28248,7 +28611,7 @@
           "pytest",
           "-vv",
           "--json-report",
-          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-llm/datasette-1.0a47/runs/20261207T153251Z-gh-47855316511-a1/.pytest-report.json"
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-llm/datasette-1.0a47/runs/20261208T164902Z-gh-48110540417-a1/.pytest-report.json"
         ]
       },
       "passed": true,
@@ -28283,7 +28646,7 @@
       },
       "warnings": [],
       "artifacts": {
-        "pytest_output": "results/datasette-llm/datasette-1.0a47/runs/20261207T153251Z-gh-47855316511-a1/pytest.txt"
+        "pytest_output": "results/datasette-llm/datasette-1.0a47/runs/20261208T164902Z-gh-48110540417-a1/pytest.txt"
       }
     },
     {

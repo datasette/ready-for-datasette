@@ -3,18 +3,18 @@
   "runner_version": 2,
   "package": {
     "name": "datasette-llm",
-    "version": "0.3a0",
+    "version": "0.3a1",
     "repository": "datasette/datasette-llm",
     "source": {
       "type": "pypi_sdist",
-      "url": "https://files.pythonhosted.org/packages/d2/9b/c16447bd9f6ee57b8898cb08052f686324db0fd8c342434437002bd1cf7a/datasette_llm-0.3a0.tar.gz",
-      "sha256": "da7482a4fe44182c18808b7519aac59166f900a907664e349a730e790c2d46f5"
+      "url": "https://files.pythonhosted.org/packages/cc/6a/8c32af965f8fa2fcdc62031562a8ac347e12c00b52fc6247cf3d30c701fe/datasette_llm-0.3a1.tar.gz",
+      "sha256": "b05e854edd0e47391c6504ce44e8828bd33832cba99111a607a3c8accc317210"
     },
     "test_suite": {
       "type": "github_release_tag",
       "repository": "datasette/datasette-llm",
-      "ref": "0.3a0",
-      "git_sha": "daf198d6dbdb2f79d7b3ca5c02034a6293858e6c"
+      "ref": "0.3a1",
+      "git_sha": "79b5633e0f2a25b010b9f746158953d6a819c15a"
     }
   },
   "datasette": {
@@ -22,10 +22,10 @@
     "installed_version": "1.0a47"
   },
   "run": {
-    "id": "20261207T153251Z-gh-47855316511-a1",
-    "started_at": "2026-12-07T15:32:51Z",
-    "completed_at": "2026-12-07T15:33:05Z",
-    "duration_seconds": 13.729,
+    "id": "20261208T164902Z-gh-48110540417-a1",
+    "started_at": "2026-12-08T16:49:02Z",
+    "completed_at": "2026-12-08T16:49:14Z",
+    "duration_seconds": 11.379,
     "python_version": "3.13",
     "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
     "pytest_exit_code": 0,
@@ -40,7 +40,7 @@
       "if-necessary",
       "--no-progress",
       "--with",
-      "datasette-llm @ file:///tmp/datasette-llm-myk4lpjz/datasette_llm-0.3a0.tar.gz",
+      "datasette-llm @ file:///tmp/datasette-llm-g3ebt0iz/datasette_llm-0.3a1.tar.gz",
       "--with",
       "pytest",
       "--with",
@@ -58,7 +58,7 @@
       "pytest",
       "-vv",
       "--json-report",
-      "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-llm/datasette-1.0a47/runs/20261207T153251Z-gh-47855316511-a1/.pytest-report.json"
+      "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-llm/datasette-1.0a47/runs/20261208T164902Z-gh-48110540417-a1/.pytest-report.json"
     ]
   },
   "passed": true,
@@ -93,6 +93,6 @@
   },
   "warnings": [],
   "artifacts": {
-    "pytest_output": "results/datasette-llm/datasette-1.0a47/runs/20261207T153251Z-gh-47855316511-a1/pytest.txt"
+    "pytest_output": "results/datasette-llm/datasette-1.0a47/runs/20261208T164902Z-gh-48110540417-a1/pytest.txt"
   }
 }
