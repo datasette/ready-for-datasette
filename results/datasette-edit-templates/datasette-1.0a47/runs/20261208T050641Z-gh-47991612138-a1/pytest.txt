@@ -1,0 +1,15 @@
+Downloading cpython-3.13.18-linux-x86_64-gnu (download) (34.0MiB)
+ Downloaded cpython-3.13.18-linux-x86_64-gnu (download)
+   Building datasette-edit-templates @ file:///tmp/datasette-edit-templates-86sfeuz2/datasette-edit-templates-0.4.3.tar.gz
+Downloading pygments (1.2MiB)
+Downloading pip (1.9MiB)
+Downloading pydantic-core (2.2MiB)
+ Downloaded pygments
+ Downloaded pydantic-core
+ Downloaded pip
+      Built datasette-edit-templates @ file:///tmp/datasette-edit-templates-86sfeuz2/datasette-edit-templates-0.4.3.tar.gz
+Installed 39 packages in 12ms
+ImportError while loading conftest '/tmp/datasette-edit-templates-86sfeuz2/tagged-source/tests/conftest.py'.
+tests/conftest.py:2: in <module>
+    from datasette_test import wait_until_responds
+E   ModuleNotFoundError: No module named 'datasette_test'

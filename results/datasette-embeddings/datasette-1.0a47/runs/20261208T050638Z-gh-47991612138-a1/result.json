@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "runner_version": 2,
+  "package": {
+    "name": "datasette-embeddings",
+    "version": "0.1a3",
+    "repository": "datasette/datasette-embeddings",
+    "source": {
+      "type": "pypi_sdist",
+      "url": "https://files.pythonhosted.org/packages/96/1a/e54cffc0906915ca3a587c0d4db1860e2a08311753093259563dd6012095/datasette-embeddings-0.1a3.tar.gz",
+      "sha256": "342fb1ffc3136e009794337f5c0fa4095a1d9201bf65e26a083428b91860c4f6"
+    },
+    "test_suite": {
+      "type": "github_release_tag",
+      "repository": "datasette/datasette-embeddings",
+      "ref": "0.1a3",
+      "git_sha": "8dc282b3a5a78f0598a64dddef7dfdede45398b4"
+    }
+  },
+  "datasette": {
+    "requested_version": "1.0a47",
+    "installed_version": null
+  },
+  "run": {
+    "id": "20261208T050638Z-gh-47991612138-a1",
+    "started_at": "2026-12-08T05:06:38Z",
+    "completed_at": "2026-12-08T05:06:43Z",
+    "duration_seconds": 5.049,
+    "python_version": "3.13",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+    "pytest_exit_code": 3,
+    "command": [
+      "uv",
+      "run",
+      "--isolated",
+      "--no-project",
+      "--python",
+      "3.13",
+      "--prerelease",
+      "if-necessary",
+      "--no-progress",
+      "--with",
+      "datasette-embeddings @ file:///tmp/datasette-embeddings-atbh582c/datasette-embeddings-0.1a3.tar.gz",
+      "--with",
+      "pytest",
+      "--with",
+      "pytest-json-report",
+      "--with",
+      "datasette==1.0a47",
+      "--with",
+      "pytest-asyncio",
+      "--with",
+      "pytest-recording",
+      "--with",
+      "datasette-test",
+      "pytest",
+      "-vv",
+      "--json-report",
+      "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-embeddings/datasette-1.0a47/runs/20261208T050638Z-gh-47991612138-a1/.pytest-report.json"
+    ]
+  },
+  "passed": false,
+  "outcome": "install_error",
+  "counts": {
+    "collected": 0,
+    "passed": 0,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "xfailed": 0,
+    "xpassed": 0,
+    "deselected": 0,
+    "warnings": 0
+  },
+  "failing_tests": [],
+  "error_tests": [],
+  "test_environment": {
+    "package_extra": null,
+    "dependency_source": "project.optional-dependencies.test",
+    "dependencies": [
+      "pytest",
+      "pytest-asyncio",
+      "pytest-recording",
+      "datasette-test"
+    ]
+  },
+  "test_inventory": {
+    "pypi_sdist": 1,
+    "release_tag": 2
+  },
+  "warnings": [],
+  "artifacts": {
+    "pytest_output": "results/datasette-embeddings/datasette-1.0a47/runs/20261208T050638Z-gh-47991612138-a1/pytest.txt"
+  },
+  "detail": "uv or pytest exited before producing a JSON test report"
+}
