@@ -1218,10 +1218,10 @@
     "name": "datasette-llm",
     "github_repo": "datasette/datasette-llm",
     "metadata_file": "pyproject.toml",
-    "metadata_sha256": "49c56b33106ae39ffdc8868130c6a87cf6d0fc43516c529da62c0ef4f3982d45",
-    "metadata_etag": "\"705e3b7f6e6c37fa781504c32ed242febe5e115950a6121e5a674f7be4e9c373\"",
-    "latest_version": "0.3a0",
-    "latest_version_published_at": "2026-12-07T07:04:42Z"
+    "metadata_sha256": "2b5b615ae8c736e98241464eab734f369354162924dece7bd7c85e8ac7e03db6",
+    "metadata_etag": "\"3d631d951335b58adfbb744f70a93a04fa716e903e8f6fbb6ccc590fdab00ec8\"",
+    "latest_version": "0.3a1",
+    "latest_version_published_at": "2026-12-07T23:01:13Z"
   },
   {
     "name": "datasette-llm",
@@ -1229,8 +1229,8 @@
     "metadata_file": "pyproject.toml",
     "metadata_sha256": "c338bf261017a7557d56a210c39372065b622459461cf8430b15cd376ef24971",
     "metadata_etag": "\"466274e4bf647bce30d8c4d2e93b86f64436978ae0623f5bf38289c2ed9751fe\"",
-    "latest_version": "0.3a0",
-    "latest_version_published_at": "2026-12-07T07:04:42Z"
+    "latest_version": "0.3a1",
+    "latest_version_published_at": "2026-12-07T23:01:13Z"
   },
   {
     "name": "datasette-llm-accountant",
