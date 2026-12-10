@@ -189,6 +189,15 @@
     "latest_version_published_at": "2023-03-14T03:51:31Z"
   },
   {
+    "name": "datasette-auth-atproto",
+    "github_repo": "datasette/datasette-auth-atproto",
+    "metadata_file": "pyproject.toml",
+    "metadata_sha256": "76c061daac966482c2a88a48e4f872f5ab8df8110d0d9976d4d433fbadb3a677",
+    "metadata_etag": "\"3beab3f2e305a20cbebe5ea6114f72875f3b7235e7431c45f20ecc5cf31e609f\"",
+    "latest_version": null,
+    "latest_version_published_at": null
+  },
+  {
     "name": "datasette-auth-existing-cookies",
     "github_repo": "simonw/datasette-auth-existing-cookies",
     "metadata_file": "setup.py",
@@ -840,8 +849,8 @@
     "name": "datasette-files",
     "github_repo": "datasette/datasette-files",
     "metadata_file": "pyproject.toml",
-    "metadata_sha256": "6bcd7a9a5d75b5a3eb35f7cd4d379816fed96ebdac87c7d6a0259550f681c62d",
-    "metadata_etag": "\"045a887ec24135df99104ff07e4ffccaf8492421bdd115d1ad76858856309692\"",
+    "metadata_sha256": "2a04ea70e36586a1f67dac9f86f136454647da1bae6489882607284147006747",
+    "metadata_etag": "\"35e3992f91d6c1093e67cadc96a66530b60435c9509c70371c6240803109aac2\"",
     "latest_version": "0.1a3",
     "latest_version_published_at": "2026-03-30T23:59:44Z"
   },
@@ -1213,6 +1222,15 @@
     "metadata_etag": "\"abb9d7225b3d73a7c3e9ed0d641ec203736d92bdf14f2185e853c4e6c61ba55c\"",
     "latest_version": "0.2a0",
     "latest_version_published_at": "2026-01-20T22:28:23Z"
+  },
+  {
+    "name": "datasette-llama-server",
+    "github_repo": "datasette/datasette-llama-server",
+    "metadata_file": "pyproject.toml",
+    "metadata_sha256": "1082bd3e009b33aab948f50beef1788b4577e4efa34d02bb88152cac9e3a3f28",
+    "metadata_etag": "\"ef48045ac88d313e31be3c2471f8535e8ff166d0f9917d180d5a5e0736d2a0e4\"",
+    "latest_version": "0.1a1",
+    "latest_version_published_at": "2026-12-10T06:40:50Z"
   },
   {
     "name": "datasette-llm",
