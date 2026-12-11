@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "runner_version": 2,
+  "package": {
+    "name": "datasette-llama-server",
+    "version": "0.1a1",
+    "repository": "datasette/datasette-llama-server",
+    "source": {
+      "type": "pypi_sdist",
+      "url": "https://files.pythonhosted.org/packages/d0/69/8a6fcd22d2788c21c022c43177a5b9229d867af0d6d41557119b21ba47d7/datasette_llama_server-0.1a1.tar.gz",
+      "sha256": "5f454326809e762ab2d6a28b119ffebb63f5ec8dbe84f4acda502486a376a7d0"
+    },
+    "test_suite": {
+      "type": "github_release_tag",
+      "repository": "datasette/datasette-llama-server",
+      "ref": "0.1a1",
+      "git_sha": "2d511c5c71fed1a818306a1715a259c93f4045f1"
+    }
+  },
+  "datasette": {
+    "requested_version": "1.0a48",
+    "installed_version": "1.0a48"
+  },
+  "run": {
+    "id": "20261211T001716Z-gh-48680143355-a1",
+    "started_at": "2026-12-11T00:17:16Z",
+    "completed_at": "2026-12-11T00:18:07Z",
+    "duration_seconds": 51.437,
+    "python_version": "3.13",
+    "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+    "pytest_exit_code": 0,
+    "command": [
+      "uv",
+      "run",
+      "--isolated",
+      "--no-project",
+      "--python",
+      "3.13",
+      "--prerelease",
+      "if-necessary",
+      "--no-progress",
+      "--with",
+      "datasette-llama-server @ file:///tmp/datasette-llama-server-3flrahvv/datasette_llama_server-0.1a1.tar.gz",
+      "--with",
+      "pytest",
+      "--with",
+      "pytest-json-report",
+      "--with",
+      "datasette==1.0a48",
+      "--with",
+      "datasette-agent>=0.7a1",
+      "--with",
+      "pytest-asyncio",
+      "pytest",
+      "-vv",
+      "--json-report",
+      "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-llama-server/datasette-1.0a48/runs/20261211T001716Z-gh-48680143355-a1/.pytest-report.json"
+    ]
+  },
+  "passed": true,
+  "outcome": "passed",
+  "counts": {
+    "collected": 188,
+    "passed": 188,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "xfailed": 0,
+    "xpassed": 0,
+    "deselected": 0,
+    "warnings": 0
+  },
+  "failing_tests": [],
+  "error_tests": [],
+  "test_environment": {
+    "package_extra": null,
+    "dependency_source": "dependency-groups.dev",
+    "dependencies": [
+      "datasette-agent>=0.7a1",
+      "pytest",
+      "pytest-asyncio"
+    ]
+  },
+  "test_inventory": {
+    "pypi_sdist": 7,
+    "release_tag": 10
+  },
+  "warnings": [],
+  "artifacts": {
+    "pytest_output": "results/datasette-llama-server/datasette-1.0a48/runs/20261211T001716Z-gh-48680143355-a1/pytest.txt"
+  }
+}
