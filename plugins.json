@@ -194,8 +194,8 @@
     "metadata_file": "pyproject.toml",
     "metadata_sha256": "76c061daac966482c2a88a48e4f872f5ab8df8110d0d9976d4d433fbadb3a677",
     "metadata_etag": "\"3beab3f2e305a20cbebe5ea6114f72875f3b7235e7431c45f20ecc5cf31e609f\"",
-    "latest_version": null,
-    "latest_version_published_at": null
+    "latest_version": "0.1",
+    "latest_version_published_at": "2026-12-12T23:36:41Z"
   },
   {
     "name": "datasette-auth-existing-cookies",
@@ -1326,8 +1326,8 @@
     "name": "datasette-mcp",
     "github_repo": "datasette/datasette-mcp",
     "metadata_file": "pyproject.toml",
-    "metadata_sha256": "b02f90a9dc456e8bdd91a74fa3ca585e1647139a5a2278286ad6aa8a1389cc4f",
-    "metadata_etag": "\"3ac00b9318953c08c37588e5d97bcf911eee8dda7e2ed8441cda1c477564ead3\"",
+    "metadata_sha256": "d83b49412013bf6b70b62f8e21d30d9cce6aa53a25497e919215dab2621bc4ec",
+    "metadata_etag": "\"434f536af3a597e1c3ac0dd2830c4745fd9021faae60e7f8202200b34fac81ec\"",
     "latest_version": "0.4",
     "latest_version_published_at": "2026-11-27T00:27:08Z"
   },
