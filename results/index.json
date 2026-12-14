@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T13:38:38Z",
+  "generated_at": "2026-12-14T05:09:05Z",
   "results": [
     {
       "schema_version": 1,
@@ -9527,6 +9527,95 @@
       "schema_version": 1,
       "runner_version": 2,
       "package": {
+        "name": "datasette-auth-atproto",
+        "version": "0.1",
+        "repository": "datasette/datasette-auth-atproto",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/b6/54/f3df7a449a9f5c82ee150f2502aac7d2640e805f5dbb0d4a7df6d5b10661/datasette_auth_atproto-0.1.tar.gz",
+          "sha256": "a54d18740fc2964d871cd732948888e9059b9468285a42eaa8b8fe0311af7521"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "datasette/datasette-auth-atproto",
+          "ref": "0.1",
+          "git_sha": "3b072aa19f97f4fdf2b9e83eb5d048344cb68ba1"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a48",
+        "installed_version": "1.0a48"
+      },
+      "run": {
+        "id": "20261214T050831Z-gh-49217125360-a1",
+        "started_at": "2026-12-14T05:08:31Z",
+        "completed_at": "2026-12-14T05:08:44Z",
+        "duration_seconds": 12.454,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 0,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-auth-atproto @ file:///tmp/datasette-auth-atproto-jkgdv60s/datasette_auth_atproto-0.1.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a48",
+          "--with",
+          "pytest-asyncio",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-auth-atproto/datasette-1.0a48/runs/20261214T050831Z-gh-49217125360-a1/.pytest-report.json"
+        ]
+      },
+      "passed": true,
+      "outcome": "passed",
+      "counts": {
+        "collected": 317,
+        "passed": 315,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 2,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 0
+      },
+      "failing_tests": [],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": "dependency-groups.dev",
+        "dependencies": [
+          "pytest",
+          "pytest-asyncio"
+        ]
+      },
+      "test_inventory": {
+        "pypi_sdist": 5,
+        "release_tag": 5
+      },
+      "warnings": [],
+      "artifacts": {
+        "pytest_output": "results/datasette-auth-atproto/datasette-1.0a48/runs/20261214T050831Z-gh-49217125360-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
         "name": "datasette-auth-existing-cookies",
         "version": "0.7",
         "repository": "simonw/datasette-auth-existing-cookies",
@@ -17086,6 +17175,95 @@
       "schema_version": 1,
       "runner_version": 2,
       "package": {
+        "name": "datasette-checkbox",
+        "version": "0.1a4",
+        "repository": "datasette/datasette-checkbox",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/08/e3/4ed24dc09083328f42ada15bf0f663c8ce69c6c52e4647c379918fb90b5c/datasette_checkbox-0.1a4.tar.gz",
+          "sha256": "3b7db2b3d47a826be839bfc3aee7cab44669e404a70f47f601df104476272721"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "datasette/datasette-checkbox",
+          "ref": "0.1a4",
+          "git_sha": "6c20c317fb34da35405b7e01f668b62d9a42c6ec"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a48",
+        "installed_version": "1.0a48"
+      },
+      "run": {
+        "id": "20261214T050830Z-gh-49217125360-a1",
+        "started_at": "2026-12-14T05:08:30Z",
+        "completed_at": "2026-12-14T05:08:36Z",
+        "duration_seconds": 6.32,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 0,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-checkbox[test] @ file:///tmp/datasette-checkbox-87dm6ovx/datasette_checkbox-0.1a4.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a48",
+          "--with",
+          "pytest-asyncio",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-checkbox/datasette-1.0a48/runs/20261214T050830Z-gh-49217125360-a1/.pytest-report.json"
+        ]
+      },
+      "passed": true,
+      "outcome": "passed",
+      "counts": {
+        "collected": 2,
+        "passed": 2,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 0
+      },
+      "failing_tests": [],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": "test",
+        "dependency_source": "project.optional-dependencies.test",
+        "dependencies": [
+          "pytest",
+          "pytest-asyncio"
+        ]
+      },
+      "test_inventory": {
+        "pypi_sdist": 1,
+        "release_tag": 1
+      },
+      "warnings": [],
+      "artifacts": {
+        "pytest_output": "results/datasette-checkbox/datasette-1.0a48/runs/20261214T050830Z-gh-49217125360-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
         "name": "datasette-chronicle",
         "version": "0.3",
         "repository": "datasette/datasette-chronicle",
@@ -17456,6 +17634,100 @@
       "warnings": [],
       "artifacts": {
         "pytest_output": "results/datasette-chronicle/datasette-1.0a47/runs/20261206T035956Z-gh-47605951080-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
+        "name": "datasette-chronicle",
+        "version": "0.3",
+        "repository": "datasette/datasette-chronicle",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/ff/12/3147db81397233101a33eb05d4e3b9edcf379be3e32fe23d40ac3f7192b4/datasette_chronicle-0.3.tar.gz",
+          "sha256": "faea74ec494fd6cf5b3db770525954b4b5f09fd1359318ff40e7a1f501ced04e"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "datasette/datasette-chronicle",
+          "ref": "0.3",
+          "git_sha": "f78b761db8dd95aae1d4d9320e703bbc9cbc0c9b"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a48",
+        "installed_version": "1.0a48"
+      },
+      "run": {
+        "id": "20261214T050829Z-gh-49217125360-a1",
+        "started_at": "2026-12-14T05:08:29Z",
+        "completed_at": "2026-12-14T05:08:35Z",
+        "duration_seconds": 5.812,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 1,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-chronicle[test] @ file:///tmp/datasette-chronicle-wmoq_xpo/datasette_chronicle-0.3.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a48",
+          "--with",
+          "pytest-asyncio",
+          "--with",
+          "sqlite-utils",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-chronicle/datasette-1.0a48/runs/20261214T050829Z-gh-49217125360-a1/.pytest-report.json"
+        ]
+      },
+      "passed": false,
+      "outcome": "test_failures",
+      "counts": {
+        "collected": 4,
+        "passed": 3,
+        "failed": 1,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 0
+      },
+      "failing_tests": [
+        "tests/test_chronicle.py::test_enable_disable_chronicle[root]"
+      ],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": "test",
+        "dependency_source": "project.optional-dependencies.test",
+        "dependencies": [
+          "pytest",
+          "pytest-asyncio",
+          "sqlite-utils"
+        ]
+      },
+      "test_inventory": {
+        "pypi_sdist": 1,
+        "release_tag": 1
+      },
+      "warnings": [],
+      "artifacts": {
+        "pytest_output": "results/datasette-chronicle/datasette-1.0a48/runs/20261214T050829Z-gh-49217125360-a1/pytest.txt"
       }
     },
     {
@@ -17957,6 +18229,112 @@
       "schema_version": 1,
       "runner_version": 2,
       "package": {
+        "name": "datasette-cluster-map",
+        "version": "0.19.1",
+        "repository": "simonw/datasette-cluster-map",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/6c/ca/8aee1e0e868d9853abd9c732fc249fed42571bff7cac7c9d8e315b7374ea/datasette_cluster_map-0.19.1.tar.gz",
+          "sha256": "3b6294037982d41a05b18ee4785063efd7c1af001bd4af61e12b3a1fdc60946e"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "simonw/datasette-cluster-map",
+          "ref": "0.19.1",
+          "git_sha": "1ea88f5861c9c29a3b3f149146f84d2d511c4886"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a48",
+        "installed_version": "1.0a48"
+      },
+      "run": {
+        "id": "20261214T050831Z-gh-49217125360-a1",
+        "started_at": "2026-12-14T05:08:31Z",
+        "completed_at": "2026-12-14T05:09:05Z",
+        "duration_seconds": 33.372,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 1,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-cluster-map @ file:///tmp/datasette-cluster-map-7i70o_ae/datasette_cluster_map-0.19.1.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a48",
+          "--with",
+          "pytest-asyncio",
+          "--with",
+          "pytest-playwright",
+          "--with",
+          "httpx",
+          "--with",
+          "sqlite-utils",
+          "--with",
+          "nest-asyncio",
+          "--with",
+          "datasette-test",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-cluster-map/datasette-1.0a48/runs/20261214T050831Z-gh-49217125360-a1/.pytest-report.json"
+        ]
+      },
+      "passed": false,
+      "outcome": "test_failures",
+      "counts": {
+        "collected": 41,
+        "passed": 40,
+        "failed": 1,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 1
+      },
+      "failing_tests": [
+        "tests/test_playwright.py::test_tiles_send_origin_as_referer[chromium]"
+      ],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": "dependency-groups.dev",
+        "dependencies": [
+          "pytest",
+          "pytest-asyncio",
+          "pytest-playwright",
+          "httpx",
+          "sqlite-utils",
+          "nest-asyncio",
+          "datasette-test"
+        ]
+      },
+      "test_inventory": {
+        "pypi_sdist": 3,
+        "release_tag": 3
+      },
+      "warnings": [],
+      "artifacts": {
+        "pytest_output": "results/datasette-cluster-map/datasette-1.0a48/runs/20261214T050831Z-gh-49217125360-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
         "name": "datasette-codespaces",
         "version": "0.1.1",
         "repository": "simonw/datasette-codespaces",
@@ -18299,6 +18677,93 @@
       "warnings": [],
       "artifacts": {
         "pytest_output": "results/datasette-codespaces/datasette-1.0a47/runs/20261206T035959Z-gh-47605951080-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
+        "name": "datasette-codespaces",
+        "version": "0.1.1",
+        "repository": "simonw/datasette-codespaces",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/14/71/eaf0840db061ea2c1a8437fb1c8d5d1f59ee1afeb26abbbcdafa2463d4b3/datasette-codespaces-0.1.1.tar.gz",
+          "sha256": "5aa750c7516744b61960d084efc6d4bb50d8945df1ba38cc6f41a4378668be53"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "simonw/datasette-codespaces",
+          "ref": "0.1.1",
+          "git_sha": "ed41e538e2d80d241a69ac03eb31f389bfc2dbbf"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a48",
+        "installed_version": "1.0a48"
+      },
+      "run": {
+        "id": "20261214T050836Z-gh-49217125360-a1",
+        "started_at": "2026-12-14T05:08:36Z",
+        "completed_at": "2026-12-14T05:08:43Z",
+        "duration_seconds": 6.899,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 1,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-codespaces @ file:///tmp/datasette-codespaces-5vbe9zza/datasette-codespaces-0.1.1.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a48",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-codespaces/datasette-1.0a48/runs/20261214T050836Z-gh-49217125360-a1/.pytest-report.json"
+        ]
+      },
+      "passed": false,
+      "outcome": "test_failures",
+      "counts": {
+        "collected": 2,
+        "passed": 0,
+        "failed": 2,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 3
+      },
+      "failing_tests": [
+        "tests/test_codespaces.py::test_codespace_name",
+        "tests/test_codespaces.py::test_no_env_variable"
+      ],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": null,
+        "dependencies": []
+      },
+      "test_inventory": {
+        "pypi_sdist": 1,
+        "release_tag": 1
+      },
+      "warnings": [],
+      "artifacts": {
+        "pytest_output": "results/datasette-codespaces/datasette-1.0a48/runs/20261214T050836Z-gh-49217125360-a1/pytest.txt"
       }
     },
     {
