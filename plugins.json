@@ -90,6 +90,24 @@
     "latest_version_published_at": "2026-05-12T22:14:44Z"
   },
   {
+    "name": "datasette-agent-sandbox",
+    "github_repo": "datasette/datasette-agent-sandbox",
+    "metadata_file": "pyproject.toml",
+    "metadata_sha256": "bd6bb55367612ec39d1550a006b18ca3d09001570d88baf4b2a577c0251331f8",
+    "metadata_etag": "\"d3f3999c733457547c054bb11f9037007bd228abdb0f2093c19d8efa000ea1a9\"",
+    "latest_version": "0.1a0",
+    "latest_version_published_at": "2026-12-15T22:55:17Z"
+  },
+  {
+    "name": "datasette-agent-sandbox-sprites",
+    "github_repo": "datasette/datasette-agent-sandbox-sprites",
+    "metadata_file": "pyproject.toml",
+    "metadata_sha256": "a2607750f2fa88168a843da3902512deb58281a75900a97a2af010c966071418",
+    "metadata_etag": "\"553f017a741a76eba7d76ff5864403b0fc796ba69982028cdb9fcb82492fc43a\"",
+    "latest_version": "0.1a0",
+    "latest_version_published_at": "2026-12-15T22:58:52Z"
+  },
+  {
     "name": "datasette-agent-sprites",
     "github_repo": "datasette/datasette-agent-sprites",
     "metadata_file": "pyproject.toml",
@@ -1974,8 +1992,8 @@
     "name": "datasette-secrets",
     "github_repo": "datasette/datasette-secrets",
     "metadata_file": "pyproject.toml",
-    "metadata_sha256": "a8e6f40e8694eb0d5bb950d6e78e362bca676b26e40b03fa83d1fa37319cca5c",
-    "metadata_etag": "\"ae8f726ee07f2089e58feabea6c897dcaff661787559aeec42a753c6f01f7dff\"",
+    "metadata_sha256": "c788d9922b9e6d3216544bdd15aeff38d1e1e85d7361434eb7394d1a0dafac20",
+    "metadata_etag": "\"3023b8723ec39054f72156bc9dac9cfa846e05f695f6a9b6f0d2fddc08b287af\"",
     "latest_version": "0.2",
     "latest_version_published_at": "2024-04-26T23:22:16Z"
   },
