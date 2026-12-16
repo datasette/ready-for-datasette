@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T08:06:19Z",
+  "generated_at": "2026-12-16T18:59:13Z",
   "results": [
     {
       "schema_version": 1,
@@ -4171,6 +4171,95 @@
       "schema_version": 1,
       "runner_version": 2,
       "package": {
+        "name": "datasette-agent-micropython",
+        "version": "0.1a1",
+        "repository": "datasette/datasette-agent-micropython",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/e3/73/ccbfe44129f30e4e9bac51140da92f1a2e453fb22a174b319eb1b6d46d73/datasette_agent_micropython-0.1a1.tar.gz",
+          "sha256": "ab2402b0488fba2fef489f287b68b5f0c50f75b9c8681d13ebd34eab097c410a"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "datasette/datasette-agent-micropython",
+          "ref": "0.1a1",
+          "git_sha": "58664d1837480fe7dd312452832f735412b2b85d"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a49",
+        "installed_version": "1.0a49"
+      },
+      "run": {
+        "id": "20261216T185843Z-gh-49878432472-a1",
+        "started_at": "2026-12-16T18:58:43Z",
+        "completed_at": "2026-12-16T18:58:56Z",
+        "duration_seconds": 12.479,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 0,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-agent-micropython @ file:///tmp/datasette-agent-micropython-7nch90tc/datasette_agent_micropython-0.1a1.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a49",
+          "--with",
+          "pytest-asyncio",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-agent-micropython/datasette-1.0a49/runs/20261216T185843Z-gh-49878432472-a1/.pytest-report.json"
+        ]
+      },
+      "passed": true,
+      "outcome": "passed",
+      "counts": {
+        "collected": 18,
+        "passed": 18,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 0
+      },
+      "failing_tests": [],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": "dependency-groups.dev",
+        "dependencies": [
+          "pytest",
+          "pytest-asyncio"
+        ]
+      },
+      "test_inventory": {
+        "pypi_sdist": 1,
+        "release_tag": 1
+      },
+      "warnings": [],
+      "artifacts": {
+        "pytest_output": "results/datasette-agent-micropython/datasette-1.0a49/runs/20261216T185843Z-gh-49878432472-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
         "name": "datasette-agent-modeler",
         "version": "0.1a0",
         "repository": "datasette/datasette-agent-modeler",
@@ -4521,6 +4610,95 @@
       "warnings": [],
       "artifacts": {
         "pytest_output": "results/datasette-agent-modeler/datasette-1.0a48/runs/20261210T065530Z-gh-48491245902-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
+        "name": "datasette-agent-modeler",
+        "version": "0.1a0",
+        "repository": "datasette/datasette-agent-modeler",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/47/61/ba64566e5c77688fcd97a983476ceddc2715607ceb87a25cdfb1d78c6fbc/datasette_agent_modeler-0.1a0.tar.gz",
+          "sha256": "1bbd5e39c6735fcfe364f02c58cb3aac54e9c5fec3eeea57a61152bc3965f5de"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "datasette/datasette-agent-modeler",
+          "ref": "0.1a0",
+          "git_sha": "99844d7b5010bb33a2bb6a07cbd7c6c3dbcdf509"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a49",
+        "installed_version": "1.0a49"
+      },
+      "run": {
+        "id": "20261216T185908Z-gh-49878432472-a1",
+        "started_at": "2026-12-16T18:59:08Z",
+        "completed_at": "2026-12-16T18:59:13Z",
+        "duration_seconds": 5.387,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1021-aws-x86_64-with-glibc2.43",
+        "pytest_exit_code": 0,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-agent-modeler @ file:///tmp/datasette-agent-modeler-stk_jpax/datasette_agent_modeler-0.1a0.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a49",
+          "--with",
+          "pytest-asyncio",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-agent-modeler/datasette-1.0a49/runs/20261216T185908Z-gh-49878432472-a1/.pytest-report.json"
+        ]
+      },
+      "passed": true,
+      "outcome": "passed",
+      "counts": {
+        "collected": 29,
+        "passed": 29,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 0
+      },
+      "failing_tests": [],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": "dependency-groups.dev",
+        "dependencies": [
+          "pytest",
+          "pytest-asyncio"
+        ]
+      },
+      "test_inventory": {
+        "pypi_sdist": 1,
+        "release_tag": 1
+      },
+      "warnings": [],
+      "artifacts": {
+        "pytest_output": "results/datasette-agent-modeler/datasette-1.0a49/runs/20261216T185908Z-gh-49878432472-a1/pytest.txt"
       }
     },
     {
@@ -4968,6 +5146,276 @@
       "warnings": [],
       "artifacts": {
         "pytest_output": "results/datasette-agent-openai-imagegen/datasette-1.0a48/runs/20261210T065532Z-gh-48491245902-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
+        "name": "datasette-agent-openai-imagegen",
+        "version": "0.1a1",
+        "repository": "datasette/datasette-agent-openai-imagegen",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/4d/b5/2ab71b4e340dac5d2422c6396785cb05726d31901204cb82d14f61f2c8a3/datasette_agent_openai_imagegen-0.1a1.tar.gz",
+          "sha256": "d691cb280b8470e16885c94a8343d5fdee71f123a41e5e0dc6a5b7e9880bd0bb"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "datasette/datasette-agent-openai-imagegen",
+          "ref": "0.1a1",
+          "git_sha": "6f2d8821aa3cd9b1379fd09b5f77d3ae0935ae1c"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a49",
+        "installed_version": "1.0a49"
+      },
+      "run": {
+        "id": "20261216T185845Z-gh-49878432472-a1",
+        "started_at": "2026-12-16T18:58:45Z",
+        "completed_at": "2026-12-16T18:58:53Z",
+        "duration_seconds": 7.403,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 0,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-agent-openai-imagegen @ file:///tmp/datasette-agent-openai-imagegen-lof2hjmm/datasette_agent_openai_imagegen-0.1a1.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a49",
+          "--with",
+          "pytest-asyncio",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-agent-openai-imagegen/datasette-1.0a49/runs/20261216T185845Z-gh-49878432472-a1/.pytest-report.json"
+        ]
+      },
+      "passed": true,
+      "outcome": "passed",
+      "counts": {
+        "collected": 8,
+        "passed": 8,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 0
+      },
+      "failing_tests": [],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": "dependency-groups.dev",
+        "dependencies": [
+          "pytest",
+          "pytest-asyncio"
+        ]
+      },
+      "test_inventory": {
+        "pypi_sdist": 1,
+        "release_tag": 1
+      },
+      "warnings": [],
+      "artifacts": {
+        "pytest_output": "results/datasette-agent-openai-imagegen/datasette-1.0a49/runs/20261216T185845Z-gh-49878432472-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
+        "name": "datasette-agent-sandbox",
+        "version": "0.1a0",
+        "repository": "datasette/datasette-agent-sandbox",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/9f/16/df2e043476a000352128bb0dffc30c5bee1b21e807de54e3e322b0f08168/datasette_agent_sandbox-0.1a0.tar.gz",
+          "sha256": "84a5d2439275f4e0ed0c42a0425d7613da3356c11c9e59c1a125f8b4e30672b5"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "datasette/datasette-agent-sandbox",
+          "ref": "0.1a0",
+          "git_sha": "05603a624a17803d3433114e1c9a96fd7d0cdab7"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a49",
+        "installed_version": "1.0a49"
+      },
+      "run": {
+        "id": "20261216T185844Z-gh-49878432472-a1",
+        "started_at": "2026-12-16T18:58:44Z",
+        "completed_at": "2026-12-16T18:59:03Z",
+        "duration_seconds": 18.951,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 0,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-agent-sandbox @ file:///tmp/datasette-agent-sandbox-lzflb088/datasette_agent_sandbox-0.1a0.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a49",
+          "--with",
+          "pytest-asyncio",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-agent-sandbox/datasette-1.0a49/runs/20261216T185844Z-gh-49878432472-a1/.pytest-report.json"
+        ]
+      },
+      "passed": true,
+      "outcome": "passed",
+      "counts": {
+        "collected": 193,
+        "passed": 193,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 0
+      },
+      "failing_tests": [],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": "dependency-groups.dev",
+        "dependencies": [
+          "pytest",
+          "pytest-asyncio"
+        ]
+      },
+      "test_inventory": {
+        "pypi_sdist": 10,
+        "release_tag": 10
+      },
+      "warnings": [],
+      "artifacts": {
+        "pytest_output": "results/datasette-agent-sandbox/datasette-1.0a49/runs/20261216T185844Z-gh-49878432472-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
+        "name": "datasette-agent-sandbox-sprites",
+        "version": "0.1a0",
+        "repository": "datasette/datasette-agent-sandbox-sprites",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/d3/8d/22fa1093deab434e30b59e8b561b1ffd5a60881d4adaea2d5b5d35423646/datasette_agent_sandbox_sprites-0.1a0.tar.gz",
+          "sha256": "f6282d1ea110c9ed02f2c232963f9b95d2fbca818038c536253edb1e0eebaf19"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "datasette/datasette-agent-sandbox-sprites",
+          "ref": "0.1a0",
+          "git_sha": "32162a608c938b8ab37efd533cefcf5fad0d8fa5"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a49",
+        "installed_version": "1.0a49"
+      },
+      "run": {
+        "id": "20261216T185842Z-gh-49878432472-a1",
+        "started_at": "2026-12-16T18:58:42Z",
+        "completed_at": "2026-12-16T18:58:49Z",
+        "duration_seconds": 6.529,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 0,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-agent-sandbox-sprites @ file:///tmp/datasette-agent-sandbox-sprites-32xnt5dv/datasette_agent_sandbox_sprites-0.1a0.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a49",
+          "--with",
+          "pytest-asyncio",
+          "--with",
+          "httpx2-pytest>=2",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-agent-sandbox-sprites/datasette-1.0a49/runs/20261216T185842Z-gh-49878432472-a1/.pytest-report.json"
+        ]
+      },
+      "passed": true,
+      "outcome": "passed",
+      "counts": {
+        "collected": 98,
+        "passed": 97,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 1,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 0
+      },
+      "failing_tests": [],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": "dependency-groups.dev",
+        "dependencies": [
+          "pytest",
+          "pytest-asyncio",
+          "httpx2-pytest>=2"
+        ]
+      },
+      "test_inventory": {
+        "pypi_sdist": 6,
+        "release_tag": 6
+      },
+      "warnings": [],
+      "artifacts": {
+        "pytest_output": "results/datasette-agent-sandbox-sprites/datasette-1.0a49/runs/20261216T185842Z-gh-49878432472-a1/pytest.txt"
       }
     },
     {

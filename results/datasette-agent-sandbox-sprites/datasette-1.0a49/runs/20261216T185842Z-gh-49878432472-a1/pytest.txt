@@ -1,0 +1,128 @@
+Downloading cpython-3.13.18-linux-x86_64-gnu (download) (30.2MiB)
+ Downloaded cpython-3.13.18-linux-x86_64-gnu (download)
+   Building datasette-agent-sandbox-sprites @ file:///tmp/datasette-agent-sandbox-sprites-32xnt5dv/datasette_agent_sandbox_sprites-0.1a0.tar.gz
+Downloading pydantic-core (2.2MiB)
+Downloading cryptography (4.7MiB)
+Downloading pygments (1.2MiB)
+Downloading pip (1.9MiB)
+Downloading openai (2.6MiB)
+ Downloaded pydantic-core
+ Downloaded pygments
+ Downloaded cryptography
+ Downloaded pip
+ Downloaded openai
+      Built datasette-agent-sandbox-sprites @ file:///tmp/datasette-agent-sandbox-sprites-32xnt5dv/datasette_agent_sandbox_sprites-0.1a0.tar.gz
+Installed 56 packages in 68ms
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /home/runner/work/_temp/setup-uv-cache/builds-v0/.tmpF2Fjj1/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.18', 'Platform': 'Linux-7.0.0-1020-azure-x86_64-with-glibc2.43', 'Packages': {'pytest': '9.2.0', 'pluggy': '1.7.0'}, 'Plugins': {'anyio': '4.16.0', 'asyncio': '1.5.0', 'json-report': '1.5.0', 'datasette': '1.0a49', 'httpx2-pytest': '2.0.0', 'metadata': '3.1.1'}, 'CI': 'true', 'JAVA_HOME': '/usr/lib/jvm/temurin-25-jdk-amd64'}
+rootdir: /tmp/datasette-agent-sandbox-sprites-32xnt5dv/tagged-source
+configfile: pyproject.toml
+plugins: anyio-4.16.0, asyncio-1.5.0, json-report-1.5.0, datasette-1.0a49, httpx2-pytest-2.0.0, metadata-3.1.1
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collecting ... collected 98 items
+
+tests/test_live.py::test_live_sprite SKIPPED (Set SANDBOX_TEST_SPRITES=1
+to provision a real Sprite)                                              [  1%]
+tests/test_registration.py::test_sprites_registration_after_configuration[False] PASSED [  2%]
+tests/test_registration.py::test_sprites_registration_after_configuration[True] PASSED [  3%]
+tests/test_registration.py::test_agent_controls_sprite_network PASSED    [  4%]
+tests/test_sprites_backend.py::test_create_then_policy_then_command[False] PASSED [  5%]
+tests/test_sprites_backend.py::test_create_then_policy_then_command[True] PASSED [  6%]
+tests/test_sprites_backend.py::test_not_returned_until_offline_verified PASSED [  7%]
+tests/test_sprites_backend.py::test_cleanup_preserves_failure_and_reports_orphan PASSED [  8%]
+tests/test_sprites_backend.py::test_absolute_cwd_required[relative/path] PASSED [  9%]
+tests/test_sprites_backend.py::test_absolute_cwd_required[123] PASSED    [ 10%]
+tests/test_sprites_backend.py::test_absolute_cwd_required[/tmp/\x00] PASSED [ 11%]
+tests/test_sprites_backend.py::test_bad_credentials_rejected_locally[] PASSED [ 12%]
+tests/test_sprites_backend.py::test_bad_credentials_rejected_locally[FlyV1 bad] PASSED [ 13%]
+tests/test_sprites_backend.py::test_bad_credentials_rejected_locally[invalid token] PASSED [ 14%]
+tests/test_sprites_backend.py::test_bad_credentials_rejected_locally[invalid\n] PASSED [ 15%]
+tests/test_sprites_backend.py::test_template_requires_checkpoint[default] PASSED [ 16%]
+tests/test_sprites_backend.py::test_template_requires_checkpoint[template1] PASSED [ 17%]
+tests/test_sprites_backend.py::test_template_requires_checkpoint[template2] PASSED [ 18%]
+tests/test_sprites_backend.py::test_missing_id PASSED                    [ 19%]
+tests/test_sprites_backend.py::test_never_touch_replacement[get] PASSED  [ 20%]
+tests/test_sprites_backend.py::test_never_touch_replacement[destroy] PASSED [ 21%]
+tests/test_sprites_backend.py::test_missing_is_gone_and_already_clean PASSED [ 22%]
+tests/test_sprites_backend.py::test_apply_and_verify_network_rules[policy0-rules0] PASSED [ 23%]
+tests/test_sprites_backend.py::test_apply_and_verify_network_rules[policy1-rules1] PASSED [ 24%]
+tests/test_sprites_backend.py::test_apply_and_verify_network_rules[policy2-rules2] PASSED [ 25%]
+tests/test_sprites_backend.py::test_bad_policy_never_grants_internet[policy0] PASSED [ 26%]
+tests/test_sprites_backend.py::test_bad_policy_never_grants_internet[policy1] PASSED [ 27%]
+tests/test_sprites_backend.py::test_bad_policy_never_grants_internet[policy2] PASSED [ 28%]
+tests/test_sprites_backend.py::test_bad_policy_never_grants_internet[policy3] PASSED [ 29%]
+tests/test_sprites_backend.py::test_bad_policy_never_grants_internet[policy4] PASSED [ 30%]
+tests/test_sprites_backend.py::test_bad_policy_never_grants_internet[policy5] PASSED [ 31%]
+tests/test_sprites_backend.py::test_bad_policy_never_grants_internet[policy6] PASSED [ 32%]
+tests/test_sprites_backend.py::test_bad_policy_never_grants_internet[policy7] PASSED [ 33%]
+tests/test_sprites_backend.py::test_bad_policy_never_grants_internet[policy8] PASSED [ 34%]
+tests/test_sprites_backend.py::test_bad_policy_never_grants_internet[policy9] PASSED [ 35%]
+tests/test_sprites_backend.py::test_expanded_host_access_fails_verification[reported0] PASSED [ 36%]
+tests/test_sprites_backend.py::test_expanded_host_access_fails_verification[reported1] PASSED [ 37%]
+tests/test_sprites_backend.py::test_expanded_host_access_fails_verification[reported2] PASSED [ 38%]
+tests/test_sprites_backend.py::test_policy_unavailable_is_not_a_missing_sprite PASSED [ 39%]
+tests/test_sprites_backend.py::test_info_and_overrides PASSED            [ 40%]
+tests/test_sprites_backend.py::test_incomplete_exec[event0] PASSED       [ 41%]
+tests/test_sprites_backend.py::test_incomplete_exec[event1] PASSED       [ 42%]
+tests/test_sprites_backend.py::test_http_failure_does_not_echo_private_error PASSED [ 43%]
+tests/test_sprites_process.py::test_read_write_binary_stdout_only PASSED [ 44%]
+tests/test_sprites_process.py::test_reject_bad_session[bad handshake] PASSED [ 45%]
+tests/test_sprites_process.py::test_reject_bad_session[[]] PASSED        [ 46%]
+tests/test_sprites_process.py::test_reject_bad_session[{}] PASSED        [ 47%]
+tests/test_sprites_process.py::test_reject_bad_session[{"type": "session_info", "session_id": "123", "tty": true}] PASSED [ 48%]
+tests/test_sprites_process.py::test_reject_bad_session[{"type": "session_info", "session_id": "..", "tty": false}] PASSED [ 50%]
+tests/test_sprites_process.py::test_reject_invalid_frames_and_disconnect[\x03\x01] PASSED [ 51%]
+tests/test_sprites_process.py::test_reject_invalid_frames_and_disconnect[\x05] PASSED [ 52%]
+tests/test_sprites_process.py::test_reject_invalid_frames_and_disconnect[] PASSED [ 53%]
+tests/test_sprites_process.py::test_reject_invalid_frames_and_disconnect[private] PASSED [ 54%]
+tests/test_sprites_process.py::test_reject_invalid_frames_and_disconnect[failure4] PASSED [ 55%]
+tests/test_sprites_process.py::test_stalled_exit_signals_session PASSED  [ 56%]
+tests/test_sprites_process.py::test_caller_error_is_preserved PASSED     [ 57%]
+tests/test_sprites_process.py::test_caller_cancellation_stops_process PASSED [ 58%]
+tests/test_sprites_process.py::test_bounded_handshake_timeout PASSED     [ 59%]
+tests/test_sprites_process.py::test_connection_error_sanitized PASSED    [ 60%]
+tests/test_sprites_process.py::test_bridge_uses_separate_process[True] PASSED [ 61%]
+tests/test_sprites_process.py::test_bridge_uses_separate_process[False] PASSED [ 62%]
+tests/test_sprites_provision_client.py::test_fork_durable_sprite PASSED  [ 63%]
+tests/test_sprites_provision_client.py::test_fork_fetches_missing_id[extra0] PASSED [ 64%]
+tests/test_sprites_provision_client.py::test_fork_fetches_missing_id[extra1] PASSED [ 65%]
+tests/test_sprites_provision_client.py::test_fork_requires_identity PASSED [ 66%]
+tests/test_sprites_provision_client.py::test_fork_rejects_unexpected_result[event0] PASSED [ 67%]
+tests/test_sprites_provision_client.py::test_fork_rejects_unexpected_result[event1] PASSED [ 68%]
+tests/test_sprites_provision_client.py::test_fork_rejects_unexpected_result[event2] PASSED [ 69%]
+tests/test_sprites_provision_client.py::test_fork_stream_error PASSED    [ 70%]
+tests/test_sprites_provision_client.py::test_create_preserves_id PASSED  [ 71%]
+tests/test_sprites_provision_client.py::test_get_checks_identity PASSED  [ 72%]
+tests/test_sprites_provision_client.py::test_sprite_not_found[get_sprite] PASSED [ 73%]
+tests/test_sprites_provision_client.py::test_sprite_not_found[delete_sprite] PASSED [ 74%]
+tests/test_sprites_provision_client.py::test_permission_denied_is_not_absence PASSED [ 75%]
+tests/test_sprites_transfers.py::test_remote_programs_detect_changed_file PASSED [ 76%]
+tests/test_sprites_transfers.py::test_upload_in_parts[] PASSED           [ 77%]
+tests/test_sprites_transfers.py::test_upload_in_parts[data1] PASSED      [ 78%]
+tests/test_sprites_transfers.py::test_short_upload_cleans_up_only_staging PASSED [ 79%]
+tests/test_sprites_transfers.py::test_download_frames[1] PASSED          [ 80%]
+tests/test_sprites_transfers.py::test_download_frames[7] PASSED          [ 81%]
+tests/test_sprites_transfers.py::test_download_frames[1024] PASSED       [ 82%]
+tests/test_sprites_transfers.py::test_download_rejects_partial_or_invalid_data[\x01\x00\x00\x00\x03abc] PASSED [ 83%]
+tests/test_sprites_transfers.py::test_download_rejects_partial_or_invalid_data[\x01\x00\x00\x00\x03abc\x03\x00\x00\x00\x01] PASSED [ 84%]
+tests/test_sprites_transfers.py::test_download_rejects_partial_or_invalid_data[\x01\x00\x00\x00\x03abc\x03\x00\x00\x00\x01\x01] PASSED [ 85%]
+tests/test_sprites_transfers.py::test_download_rejects_partial_or_invalid_data[\x01\x00\x00\x00\x03abc\x03\x00\x00\x00\x01\x00extra] PASSED [ 86%]
+tests/test_sprites_transfers.py::test_download_rejects_partial_or_invalid_data[\x01\x00\x00\x00\x03abc\x03\x00\x00\x00\x00] PASSED [ 87%]
+tests/test_sprites_transfers.py::test_download_rejects_partial_or_invalid_data[\x01\x00\x00\x00\x03abc\x02\x00\x00\x00\x06failed\x03\x00\x00\x00\x01\x00] PASSED [ 88%]
+tests/test_sprites_transfers.py::test_download_rejects_partial_or_invalid_data[\x01\x00\x00\x00\x03abc\t\x00\x00\x00\x01x\x03\x00\x00\x00\x01\x00] PASSED [ 89%]
+tests/test_sprites_transfers.py::test_download_rejects_partial_or_invalid_data[\x01\x00\x00\x00] PASSED [ 90%]
+tests/test_sprites_transfers.py::test_download_rejects_partial_or_invalid_data[\x01\x00\x00\x00\x04abcd\x03\x00\x00\x00\x01\x00] PASSED [ 91%]
+tests/test_sprites_transfers.py::test_download_rejects_partial_or_invalid_data[\x01\x00\x00\x00\x02ab\x03\x00\x00\x00\x01\x00] PASSED [ 92%]
+tests/test_sprites_transfers.py::test_download_rejects_partial_or_invalid_data[\x01\x00\x00\x00\x03xyz\x03\x00\x00\x00\x01\x00] PASSED [ 93%]
+tests/test_sprites_transfers.py::test_download_rejects_partial_or_invalid_data[\x01\xff\xff\xff\xff] PASSED [ 94%]
+tests/test_sprites_transfers.py::test_download_refuses_unframed_response PASSED [ 95%]
+tests/test_sprites_transfers.py::test_size_check_before_download PASSED  [ 96%]
+tests/test_sprites_transfers.py::test_network_error_cleanup PASSED       [ 97%]
+tests/test_sprites_transfers.py::test_large_download_is_bounded_and_verified_across_ranges[True] PASSED [ 98%]
+tests/test_sprites_transfers.py::test_large_download_is_bounded_and_verified_across_ranges[False] PASSED [100%]
+
+--------------------------------- JSON report ----------------------------------
+report saved to: /home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-agent-sandbox-sprites/datasette-1.0a49/runs/20261216T185842Z-gh-49878432472-a1/.pytest-report.json
+======================== 97 passed, 1 skipped in 0.68s =========================
