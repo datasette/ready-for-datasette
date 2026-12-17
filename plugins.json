@@ -678,8 +678,8 @@
     "name": "datasette-enrichments",
     "github_repo": "datasette/datasette-enrichments",
     "metadata_file": "pyproject.toml",
-    "metadata_sha256": "5258860c0baae664aa457de906bace60df0c10e86e26efa7c8ed7943c5205e6b",
-    "metadata_etag": "\"bbe30bbda81c221403e7d88cc8cf9168b5167c65318548ec62a1ba18bff5f92b\"",
+    "metadata_sha256": "4a7d4a0eb551b9e3d59998e29ef64589b29ff968ac6a4e25f373e16e9777b533",
+    "metadata_etag": "\"cad51667755e1ce21b9972d7b7fc629fd338775cadc644329706180bcfdbb9c3\"",
     "latest_version": "0.5.1",
     "latest_version_published_at": "2025-05-05T14:54:22Z"
   },
@@ -741,8 +741,8 @@
     "name": "datasette-enrichments-re2",
     "github_repo": "datasette/datasette-enrichments-re2",
     "metadata_file": "pyproject.toml",
-    "metadata_sha256": "377c166bb9bb09b5388e737b0a0654b143b7deb17588f2b479f23a15c6c37e7e",
-    "metadata_etag": "\"d193622d768706d48618b676df0971f9943562d33c24817c1b0e9fbeae45a10a\"",
+    "metadata_sha256": "050745cd78f045f8f4ff5a9a86c7a40bdaca28694a919f3d1a761d5e435f21eb",
+    "metadata_etag": "\"fc467262233171eca9fcf3efca86089d3d02e5149950514d36e92bdcca5255b2\"",
     "latest_version": "0.1",
     "latest_version_published_at": "2023-11-30T02:13:41Z"
   },
