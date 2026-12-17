@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "runner_version": 2,
+  "package": {
+    "name": "datasette-auth-atproto",
+    "version": "0.1",
+    "repository": "datasette/datasette-auth-atproto",
+    "source": {
+      "type": "pypi_sdist",
+      "url": "https://files.pythonhosted.org/packages/b6/54/f3df7a449a9f5c82ee150f2502aac7d2640e805f5dbb0d4a7df6d5b10661/datasette_auth_atproto-0.1.tar.gz",
+      "sha256": "a54d18740fc2964d871cd732948888e9059b9468285a42eaa8b8fe0311af7521"
+    },
+    "test_suite": {
+      "type": "github_release_tag",
+      "repository": "datasette/datasette-auth-atproto",
+      "ref": "0.1",
+      "git_sha": "3b072aa19f97f4fdf2b9e83eb5d048344cb68ba1"
+    }
+  },
+  "datasette": {
+    "requested_version": "1.0a49",
+    "installed_version": "1.0a49"
+  },
+  "run": {
+    "id": "20261217T150931Z-gh-50084503049-a1",
+    "started_at": "2026-12-17T15:09:31Z",
+    "completed_at": "2026-12-17T15:09:49Z",
+    "duration_seconds": 18.871,
+    "python_version": "3.13",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+    "pytest_exit_code": 0,
+    "command": [
+      "uv",
+      "run",
+      "--isolated",
+      "--no-project",
+      "--python",
+      "3.13",
+      "--prerelease",
+      "if-necessary",
+      "--no-progress",
+      "--with",
+      "datasette-auth-atproto @ file:///tmp/datasette-auth-atproto-_beiv43a/datasette_auth_atproto-0.1.tar.gz",
+      "--with",
+      "pytest",
+      "--with",
+      "pytest-json-report",
+      "--with",
+      "datasette==1.0a49",
+      "--with",
+      "pytest-asyncio",
+      "pytest",
+      "-vv",
+      "--json-report",
+      "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-auth-atproto/datasette-1.0a49/runs/20261217T150931Z-gh-50084503049-a1/.pytest-report.json"
+    ]
+  },
+  "passed": true,
+  "outcome": "passed",
+  "counts": {
+    "collected": 317,
+    "passed": 315,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 2,
+    "xfailed": 0,
+    "xpassed": 0,
+    "deselected": 0,
+    "warnings": 0
+  },
+  "failing_tests": [],
+  "error_tests": [],
+  "test_environment": {
+    "package_extra": null,
+    "dependency_source": "dependency-groups.dev",
+    "dependencies": [
+      "pytest",
+      "pytest-asyncio"
+    ]
+  },
+  "test_inventory": {
+    "pypi_sdist": 5,
+    "release_tag": 5
+  },
+  "warnings": [],
+  "artifacts": {
+    "pytest_output": "results/datasette-auth-atproto/datasette-1.0a49/runs/20261217T150931Z-gh-50084503049-a1/pytest.txt"
+  }
+}
