@@ -702,6 +702,15 @@
     "latest_version_published_at": "2023-12-06T20:12:31Z"
   },
   {
+    "name": "datasette-enrichments-json",
+    "github_repo": "datasette/datasette-enrichments-json",
+    "metadata_file": "pyproject.toml",
+    "metadata_sha256": "3ac458da4af00d5f75affb8777b6706b01bf56bd460850f00fd79caa1d8d900c",
+    "metadata_etag": "\"8dac7186afaf3b337252962087bdc50fabf11842f53ee3dcb952807aa5c50cb9\"",
+    "latest_version": null,
+    "latest_version_published_at": null
+  },
+  {
     "name": "datasette-enrichments-llm",
     "github_repo": "datasette/datasette-enrichments-llm",
     "metadata_file": "pyproject.toml",
