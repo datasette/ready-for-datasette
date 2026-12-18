@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "runner_version": 2,
+  "package": {
+    "name": "datasette-cluster-map",
+    "version": "0.19.1",
+    "repository": "simonw/datasette-cluster-map",
+    "source": {
+      "type": "pypi_sdist",
+      "url": "https://files.pythonhosted.org/packages/6c/ca/8aee1e0e868d9853abd9c732fc249fed42571bff7cac7c9d8e315b7374ea/datasette_cluster_map-0.19.1.tar.gz",
+      "sha256": "3b6294037982d41a05b18ee4785063efd7c1af001bd4af61e12b3a1fdc60946e"
+    },
+    "test_suite": {
+      "type": "github_release_tag",
+      "repository": "simonw/datasette-cluster-map",
+      "ref": "0.19.1",
+      "git_sha": "1ea88f5861c9c29a3b3f149146f84d2d511c4886"
+    }
+  },
+  "datasette": {
+    "requested_version": "1.0a49",
+    "installed_version": "1.0a49"
+  },
+  "run": {
+    "id": "20261218T053032Z-gh-50232702348-a1",
+    "started_at": "2026-12-18T05:30:32Z",
+    "completed_at": "2026-12-18T05:30:57Z",
+    "duration_seconds": 24.605,
+    "python_version": "3.13",
+    "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
+    "pytest_exit_code": 1,
+    "command": [
+      "uv",
+      "run",
+      "--isolated",
+      "--no-project",
+      "--python",
+      "3.13",
+      "--prerelease",
+      "if-necessary",
+      "--no-progress",
+      "--with",
+      "datasette-cluster-map @ file:///tmp/datasette-cluster-map-omjwep3f/datasette_cluster_map-0.19.1.tar.gz",
+      "--with",
+      "pytest",
+      "--with",
+      "pytest-json-report",
+      "--with",
+      "datasette==1.0a49",
+      "--with",
+      "pytest-asyncio",
+      "--with",
+      "pytest-playwright",
+      "--with",
+      "httpx",
+      "--with",
+      "sqlite-utils",
+      "--with",
+      "nest-asyncio",
+      "--with",
+      "datasette-test",
+      "pytest",
+      "-vv",
+      "--json-report",
+      "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-cluster-map/datasette-1.0a49/runs/20261218T053032Z-gh-50232702348-a1/.pytest-report.json"
+    ]
+  },
+  "passed": false,
+  "outcome": "test_failures",
+  "counts": {
+    "collected": 41,
+    "passed": 40,
+    "failed": 1,
+    "errors": 0,
+    "skipped": 0,
+    "xfailed": 0,
+    "xpassed": 0,
+    "deselected": 0,
+    "warnings": 1
+  },
+  "failing_tests": [
+    "tests/test_playwright.py::test_tiles_send_origin_as_referer[chromium]"
+  ],
+  "error_tests": [],
+  "test_environment": {
+    "package_extra": null,
+    "dependency_source": "dependency-groups.dev",
+    "dependencies": [
+      "pytest",
+      "pytest-asyncio",
+      "pytest-playwright",
+      "httpx",
+      "sqlite-utils",
+      "nest-asyncio",
+      "datasette-test"
+    ]
+  },
+  "test_inventory": {
+    "pypi_sdist": 3,
+    "release_tag": 3
+  },
+  "warnings": [],
+  "artifacts": {
+    "pytest_output": "results/datasette-cluster-map/datasette-1.0a49/runs/20261218T053032Z-gh-50232702348-a1/pytest.txt"
+  }
+}
