@@ -707,8 +707,8 @@
     "metadata_file": "pyproject.toml",
     "metadata_sha256": "3ac458da4af00d5f75affb8777b6706b01bf56bd460850f00fd79caa1d8d900c",
     "metadata_etag": "\"8dac7186afaf3b337252962087bdc50fabf11842f53ee3dcb952807aa5c50cb9\"",
-    "latest_version": null,
-    "latest_version_published_at": null
+    "latest_version": "0.1a0",
+    "latest_version_published_at": "2026-12-18T15:40:59Z"
   },
   {
     "name": "datasette-enrichments-llm",
@@ -1060,6 +1060,15 @@
     "metadata_etag": "\"983845cb720514a401581ee6d110272a25c900eb1e5b912ad2186cfcfa0d9cdb\"",
     "latest_version": "0.1a6",
     "latest_version_published_at": "2025-10-21T20:47:38Z"
+  },
+  {
+    "name": "datasette-import-from-url",
+    "github_repo": "datasette/datasette-import-from-url",
+    "metadata_file": "pyproject.toml",
+    "metadata_sha256": "27eec7facea0a620ae15c033d7fccfdac0801c30095ab702b4270eb46bd9648e",
+    "metadata_etag": "\"b38fb5e9ad0b3e260637d395090370ef6b6de5fdcf0d4c62f2972a381a346c31\"",
+    "latest_version": "0.1a1",
+    "latest_version_published_at": "2026-12-18T21:17:31Z"
   },
   {
     "name": "datasette-import-table",
@@ -1420,6 +1429,15 @@
     "metadata_etag": "\"a42d67cfcc93963dbfa0046d05f8a40de637a48c43f6f0b1ef1596bc8eea2a79\"",
     "latest_version": "0.1a0",
     "latest_version_published_at": "2026-02-26T22:37:56Z"
+  },
+  {
+    "name": "datasette-open-data-search",
+    "github_repo": "datasette/datasette-open-data-search",
+    "metadata_file": "pyproject.toml",
+    "metadata_sha256": "5b2838339613df927d8f4fb8db57334cf2f6e5a92fbd0bfe0de3d8c2075b6655",
+    "metadata_etag": "\"74060fa0f8cfc509f4520d67c2144230764a4c094cef23b2bd31a88e44085af3\"",
+    "latest_version": "0.1a0",
+    "latest_version_published_at": "2026-12-18T19:56:03Z"
   },
   {
     "name": "datasette-openai",
@@ -2311,6 +2329,15 @@
     "metadata_etag": "\"82bde9304fcbdba6a16d7d5458af04ce47606ce6c3fe51ed95816b8862fa9af3\"",
     "latest_version": "0.1.1",
     "latest_version_published_at": "2022-07-03T21:44:00Z"
+  },
+  {
+    "name": "datasette-unsafe-root-for-all",
+    "github_repo": "datasette/datasette-unsafe-root-for-all",
+    "metadata_file": "pyproject.toml",
+    "metadata_sha256": "42ebc7c081a411cfa1ad7a6a179fe84cc0abdf6853f7a7fa023a71bc3975f509",
+    "metadata_etag": "\"9a7a2b39ea740a53a3a8a863abdb79dacd5021220756c41f61696346f1567f1b\"",
+    "latest_version": "0.1a0",
+    "latest_version_published_at": "2026-12-18T15:35:04Z"
   },
   {
     "name": "datasette-upgrade",
