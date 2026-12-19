@@ -1,0 +1,27 @@
+Downloading cpython-3.13.18-linux-x86_64-gnu (download) (30.2MiB)
+ Downloaded cpython-3.13.18-linux-x86_64-gnu (download)
+   Building datasette-enrichments @ file:///tmp/datasette-enrichments-2vxzz5bc/datasette_enrichments-0.5.1.tar.gz
+Downloading cryptography (4.7MiB)
+Downloading pygments (1.2MiB)
+Downloading pip (1.9MiB)
+Downloading pydantic-core (2.2MiB)
+Downloading ruff (10.2MiB)
+Downloading black (1.9MiB)
+ Downloaded pygments
+ Downloaded black
+ Downloaded pydantic-core
+ Downloaded pip
+ Downloaded cryptography
+ Downloaded ruff
+      Built datasette-enrichments @ file:///tmp/datasette-enrichments-2vxzz5bc/datasette_enrichments-0.5.1.tar.gz
+Installed 51 packages in 29ms
+ImportError while loading conftest '/tmp/datasette-enrichments-2vxzz5bc/tagged-source/tests/conftest.py'.
+tests/conftest.py:9: in <module>
+    from datasette.plugins import pm
+/home/runner/work/_temp/setup-uv-cache/archive-v0/bK5VSVqBGIMaJuYf/lib/python3.13/site-packages/datasette/plugins.py:68: in <module>
+    pm.load_setuptools_entrypoints("datasette")
+/home/runner/work/_temp/setup-uv-cache/archive-v0/bK5VSVqBGIMaJuYf/lib/python3.13/site-packages/datasette_enrichments/__init__.py:20: in <module>
+    from . import views
+/home/runner/work/_temp/setup-uv-cache/archive-v0/bK5VSVqBGIMaJuYf/lib/python3.13/site-packages/datasette_enrichments/views.py:2: in <module>
+    from datasette.utils import (
+E   ImportError: cannot import name 'path_with_removed_args' from 'datasette.utils' (/home/runner/work/_temp/setup-uv-cache/archive-v0/bK5VSVqBGIMaJuYf/lib/python3.13/site-packages/datasette/utils/__init__.py)
