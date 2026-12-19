@@ -1,0 +1,69 @@
+Downloading cpython-3.13.18-linux-x86_64-gnu (download) (30.2MiB)
+ Downloaded cpython-3.13.18-linux-x86_64-gnu (download)
+   Building datasette-enrichments-json @ file:///tmp/datasette-enrichments-json-vn3l1c_1/datasette_enrichments_json-0.1a0.tar.gz
+Downloading cryptography (4.7MiB)
+Downloading ruff (10.2MiB)
+Downloading pygments (1.2MiB)
+Downloading pydantic-core (2.2MiB)
+Downloading pip (1.9MiB)
+Downloading black (1.9MiB)
+ Downloaded pygments
+ Downloaded pydantic-core
+ Downloaded black
+ Downloaded pip
+ Downloaded cryptography
+ Downloaded ruff
+      Built datasette-enrichments-json @ file:///tmp/datasette-enrichments-json-vn3l1c_1/datasette_enrichments_json-0.1a0.tar.gz
+Installed 52 packages in 23ms
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /home/runner/work/_temp/setup-uv-cache/builds-v0/.tmpnd5BK9/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.18', 'Platform': 'Linux-7.0.0-1024-azure-x86_64-with-glibc2.43', 'Packages': {'pytest': '9.2.0', 'pluggy': '1.7.0'}, 'Plugins': {'anyio': '4.16.0', 'datasette': '1.0a49', 'metadata': '3.1.1', 'platformdirs': '4.16.0', 'json-report': '1.5.0', 'asyncio': '1.5.0'}, 'CI': 'true', 'JAVA_HOME': '/usr/lib/jvm/temurin-25-jdk-amd64'}
+rootdir: /tmp/datasette-enrichments-json-vn3l1c_1/tagged-source
+configfile: pyproject.toml
+plugins: anyio-4.16.0, datasette-1.0a49, metadata-3.1.1, platformdirs-4.16.0, json-report-1.5.0, asyncio-1.5.0
+asyncio: mode=Mode.AUTO, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collecting ... collected 38 items / 1 skipped
+
+tests/test_activity.py::test_activity_only_reports_successful_rows_after_write[enrichment0-config0-execute_write_fn-messages0] PASSED [  2%]
+tests/test_activity.py::test_activity_only_reports_successful_rows_after_write[enrichment1-config1-execute_write_many-messages1] PASSED [  5%]
+tests/test_arrays.py::test_array_form_defaults PASSED                    [  7%]
+tests/test_arrays.py::test_order_and_filtered_reruns PASSED              [ 10%]
+tests/test_arrays.py::test_nested_values PASSED                          [ 13%]
+tests/test_arrays.py::test_row_errors_preserve_previous_items PASSED     [ 15%]
+tests/test_arrays.py::test_protect_existing_tables_and_validate_pointer PASSED [ 18%]
+tests/test_arrays.py::test_compound_keys_and_implicit_rowid PASSED       [ 21%]
+tests/test_preview.py::test_unpack_matches_writes_and_row_errors PASSED  [ 23%]
+tests/test_preview.py::test_array_matches_child_table PASSED             [ 26%]
+tests/test_preview.py::test_filtered_preview_numbers_inputs_independently_of_keys PASSED [ 28%]
+tests/test_preview.py::test_large_arrays_count_every_item_but_bound_expansion PASSED [ 31%]
+tests/test_preview.py::test_preview_validates_settings[json-array-config0-already in use] PASSED [ 34%]
+tests/test_preview.py::test_preview_validates_settings[json-array-config1-JSON Pointer] PASSED [ 36%]
+tests/test_preview.py::test_preview_validates_settings[json-array-config2-JSON column] PASSED [ 39%]
+tests/test_preview.py::test_preview_validates_settings[json-unpack-config3-already exists] PASSED [ 42%]
+tests/test_preview.py::test_preview_validates_settings[json-unpack-config4-Cannot replace] PASSED [ 44%]
+tests/test_preview.py::test_preview_validates_settings[json-unpack-config5-Fields to extract] PASSED [ 47%]
+tests/test_preview.py::test_preview_before_selection_and_overwrite PASSED [ 50%]
+tests/test_unpack.py::test_suggestions PASSED                            [ 52%]
+tests/test_unpack.py::test_preview_bounds PASSED                         [ 55%]
+tests/test_unpack.py::test_filtered_unpack_and_overwrite PASSED          [ 57%]
+tests/test_unpack.py::test_escaped_pointers_quoted_identifiers_and_rowid PASSED [ 60%]
+tests/test_unpack.py::test_error_rows_are_unchanged PASSED               [ 63%]
+tests/test_unpack.py::test_invalid_mapping_does_not_start_job[paths0-False] PASSED [ 65%]
+tests/test_unpack.py::test_invalid_mapping_does_not_start_job[paths1-True] PASSED [ 68%]
+tests/test_unpack.py::test_invalid_mapping_does_not_start_job[paths2-True] PASSED [ 71%]
+tests/test_unpack.py::test_invalid_mapping_does_not_start_job[paths3-True] PASSED [ 73%]
+tests/test_unpack.py::test_invalid_mapping_does_not_start_job[paths4-True] PASSED [ 76%]
+tests/test_unpack.py::test_invalid_mapping_does_not_start_job[paths5-False] PASSED [ 78%]
+tests/test_unpack.py::test_invalid_mapping_does_not_start_job[paths6-False] PASSED [ 81%]
+tests/test_unpack.py::test_invalid_mapping_does_not_start_job[paths7-False] PASSED [ 84%]
+tests/test_unpack.py::test_invalid_mapping_does_not_start_job[paths8-False] PASSED [ 86%]
+tests/test_unpack.py::test_compound_key_and_bad_values PASSED            [ 89%]
+tests/test_unpack.py::test_schema_is_checked_again_before_changes PASSED [ 92%]
+tests/test_unpack.py::test_raw_mapping_with_unchecked_paths PASSED       [ 94%]
+tests/test_unpack.py::test_rowid_shadowed[json-array] PASSED             [ 97%]
+tests/test_unpack.py::test_rowid_shadowed[json-unpack] PASSED            [100%]
+
+--------------------------------- JSON report ----------------------------------
+report saved to: /home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-enrichments-json/datasette-1.0a49/runs/20261219T075958Z-gh-50462674697-a1/.pytest-report.json
+======================== 38 passed, 1 skipped in 3.00s =========================

@@ -1,0 +1,41 @@
+Downloading cpython-3.13.18-linux-x86_64-gnu (download) (30.2MiB)
+ Downloaded cpython-3.13.18-linux-x86_64-gnu (download)
+   Building datasette-open-data-search @ file:///tmp/datasette-open-data-search-b8ubegnu/datasette_open_data_search-0.1a0.tar.gz
+Downloading pip (1.9MiB)
+Downloading pydantic-core (2.2MiB)
+Downloading pygments (1.2MiB)
+ Downloaded pydantic-core
+ Downloaded pygments
+ Downloaded pip
+      Built datasette-open-data-search @ file:///tmp/datasette-open-data-search-b8ubegnu/datasette_open_data_search-0.1a0.tar.gz
+Installed 46 packages in 24ms
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /home/runner/work/_temp/setup-uv-cache/builds-v0/.tmpiX14C7/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.18', 'Platform': 'Linux-7.0.0-1024-azure-x86_64-with-glibc2.43', 'Packages': {'pytest': '9.2.0', 'pluggy': '1.7.0'}, 'Plugins': {'anyio': '4.16.0', 'datasette': '1.0a49', 'metadata': '3.1.1', 'json-report': '1.5.0', 'asyncio': '1.5.0'}, 'CI': 'true', 'JAVA_HOME': '/usr/lib/jvm/temurin-25-jdk-amd64'}
+rootdir: /tmp/datasette-open-data-search-b8ubegnu/tagged-source
+configfile: pyproject.toml
+plugins: anyio-4.16.0, datasette-1.0a49, metadata-3.1.1, json-report-1.5.0, asyncio-1.5.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collecting ... collected 16 items / 1 skipped
+
+tests/test_open_data_search.py::test_plugin_is_installed PASSED          [  6%]
+tests/test_open_data_search.py::test_menu_and_direct_url_permissions[actor0-True-True] PASSED [ 12%]
+tests/test_open_data_search.py::test_menu_and_direct_url_permissions[actor1-True-True] PASSED [ 18%]
+tests/test_open_data_search.py::test_menu_and_direct_url_permissions[actor2-False-True] PASSED [ 25%]
+tests/test_open_data_search.py::test_menu_and_direct_url_permissions[actor3-False-False] PASSED [ 31%]
+tests/test_open_data_search.py::test_menu_and_direct_url_permissions[actor4-False-False] PASSED [ 37%]
+tests/test_open_data_search.py::test_menu_and_direct_url_permissions[None-False-False] PASSED [ 43%]
+tests/test_open_data_search.py::test_menu_links_preserve_destination[None] PASSED [ 50%]
+tests/test_open_data_search.py::test_menu_links_preserve_destination[Places / caf\xe9s & parks #1] PASSED [ 56%]
+tests/test_open_data_search.py::test_default_destination PASSED          [ 62%]
+tests/test_open_data_search.py::test_unavailable_destination[params0] PASSED [ 68%]
+tests/test_open_data_search.py::test_unavailable_destination[params1] PASSED [ 75%]
+tests/test_open_data_search.py::test_unavailable_destination[params2] PASSED [ 81%]
+tests/test_open_data_search.py::test_unavailable_destination[params3] PASSED [ 87%]
+tests/test_open_data_search.py::test_unavailable_destination[params4] PASSED [ 93%]
+tests/test_open_data_search.py::test_search_get_only PASSED              [100%]
+
+--------------------------------- JSON report ----------------------------------
+report saved to: /home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-open-data-search/datasette-1.0a49/runs/20261219T080002Z-gh-50462674697-a1/.pytest-report.json
+======================== 16 passed, 1 skipped in 2.18s =========================

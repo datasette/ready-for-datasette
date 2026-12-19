@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "runner_version": 2,
+  "package": {
+    "name": "datasette-open-data-search",
+    "version": "0.1a0",
+    "repository": "datasette/datasette-open-data-search",
+    "source": {
+      "type": "pypi_sdist",
+      "url": "https://files.pythonhosted.org/packages/ca/58/81d30908faf76e2ebe67201d4979475f4582c32158dd7ee667723626758a/datasette_open_data_search-0.1a0.tar.gz",
+      "sha256": "59544c1a8964bb7b1b831008c8a01643073bb003089d35febb064a790c6b8787"
+    },
+    "test_suite": {
+      "type": "github_release_tag",
+      "repository": "datasette/datasette-open-data-search",
+      "ref": "0.1a0",
+      "git_sha": "c75266590907542997a20ace9d99e6d79cbf6e47"
+    }
+  },
+  "datasette": {
+    "requested_version": "1.0a49",
+    "installed_version": "1.0a49"
+  },
+  "run": {
+    "id": "20261219T080002Z-gh-50462674697-a1",
+    "started_at": "2026-12-19T08:00:02Z",
+    "completed_at": "2026-12-19T08:00:09Z",
+    "duration_seconds": 7.359,
+    "python_version": "3.13",
+    "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+    "pytest_exit_code": 0,
+    "command": [
+      "uv",
+      "run",
+      "--isolated",
+      "--no-project",
+      "--python",
+      "3.13",
+      "--prerelease",
+      "if-necessary",
+      "--no-progress",
+      "--with",
+      "datasette-open-data-search @ file:///tmp/datasette-open-data-search-b8ubegnu/datasette_open_data_search-0.1a0.tar.gz",
+      "--with",
+      "pytest",
+      "--with",
+      "pytest-json-report",
+      "--with",
+      "datasette==1.0a49",
+      "--with",
+      "pytest-asyncio",
+      "pytest",
+      "-vv",
+      "--json-report",
+      "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-open-data-search/datasette-1.0a49/runs/20261219T080002Z-gh-50462674697-a1/.pytest-report.json"
+    ]
+  },
+  "passed": true,
+  "outcome": "passed",
+  "counts": {
+    "collected": 16,
+    "passed": 16,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "xfailed": 0,
+    "xpassed": 0,
+    "deselected": 0,
+    "warnings": 0
+  },
+  "failing_tests": [],
+  "error_tests": [],
+  "test_environment": {
+    "package_extra": null,
+    "dependency_source": "dependency-groups.dev",
+    "dependencies": [
+      "pytest",
+      "pytest-asyncio"
+    ]
+  },
+  "test_inventory": {
+    "pypi_sdist": 2,
+    "release_tag": 2
+  },
+  "warnings": [],
+  "artifacts": {
+    "pytest_output": "results/datasette-open-data-search/datasette-1.0a49/runs/20261219T080002Z-gh-50462674697-a1/pytest.txt"
+  }
+}
