@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T01:07:28Z",
+  "generated_at": "2026-12-20T06:32:49Z",
   "results": [
     {
       "schema_version": 1,
@@ -35280,6 +35280,97 @@
       "schema_version": 1,
       "runner_version": 2,
       "package": {
+        "name": "datasette-export-database",
+        "version": "0.2.1",
+        "repository": "datasette/datasette-export-database",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/69/6a/832569c014ce85a4f5db574cf4db94f84ebb02ef3aedaa4873ee036e3678/datasette-export-database-0.2.1.tar.gz",
+          "sha256": "270c19f59722fe550e662580b1b8800fe5aca324ec69a4fe6eeb3781ba810319"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "datasette/datasette-export-database",
+          "ref": "0.2.1",
+          "git_sha": "ed04e4c8a10aa80d6dee83c5283886890767fb3a"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a49",
+        "installed_version": "1.0a49"
+      },
+      "run": {
+        "id": "20261220T062917Z-gh-50591283647-a1",
+        "started_at": "2026-12-20T06:29:17Z",
+        "completed_at": "2026-12-20T06:29:21Z",
+        "duration_seconds": 4.427,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 2,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-export-database @ file:///tmp/datasette-export-database-i5d52wzy/datasette-export-database-0.2.1.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a49",
+          "--with",
+          "pytest-asyncio",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-export-database/datasette-1.0a49/runs/20261220T062917Z-gh-50591283647-a1/.pytest-report.json"
+        ]
+      },
+      "passed": false,
+      "outcome": "collection_error",
+      "counts": {
+        "collected": 0,
+        "passed": 0,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 0
+      },
+      "failing_tests": [],
+      "error_tests": [
+        "tests/test_export_database.py"
+      ],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": "project.optional-dependencies.test",
+        "dependencies": [
+          "pytest",
+          "pytest-asyncio"
+        ]
+      },
+      "test_inventory": {
+        "pypi_sdist": 1,
+        "release_tag": 1
+      },
+      "warnings": [],
+      "artifacts": {
+        "pytest_output": "results/datasette-export-database/datasette-1.0a49/runs/20261220T062917Z-gh-50591283647-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
         "name": "datasette-export-notebook",
         "version": "1.0.1",
         "repository": "simonw/datasette-export-notebook",
@@ -35364,6 +35455,96 @@
       "warnings": [],
       "artifacts": {
         "pytest_output": "results/datasette-export-notebook/datasette-1.0a37/runs/20260715T083142Z-gh-29401087439-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
+        "name": "datasette-export-notebook",
+        "version": "1.0.1",
+        "repository": "simonw/datasette-export-notebook",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/d0/af/89d87338994ac2dc3f9687fd888eaa24981a237c8b9f7223aed90342a25d/datasette-export-notebook-1.0.1.tar.gz",
+          "sha256": "dee6f0c005be9a86f9ca52d3d2615938731ceb4845bd5f2edd7e1efdc0194556"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "simonw/datasette-export-notebook",
+          "ref": "1.0.1",
+          "git_sha": "701e784f7b44463c09955e4fdf8f1e43ebdac8a8"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a49",
+        "installed_version": "1.0a49"
+      },
+      "run": {
+        "id": "20261220T062922Z-gh-50591283647-a1",
+        "started_at": "2026-12-20T06:29:22Z",
+        "completed_at": "2026-12-20T06:29:28Z",
+        "duration_seconds": 6.419,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 1,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-export-notebook @ file:///tmp/datasette-export-notebook-thtduu4l/datasette-export-notebook-1.0.1.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a49",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-export-notebook/datasette-1.0a49/runs/20261220T062922Z-gh-50591283647-a1/.pytest-report.json"
+        ]
+      },
+      "passed": false,
+      "outcome": "test_failures",
+      "counts": {
+        "collected": 9,
+        "passed": 4,
+        "failed": 5,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 4
+      },
+      "failing_tests": [
+        "tests/test_export_notebook.py::test_export_notebook[/db/big.Notebook-http://localhost/db/big.json?_shape=array-http://localhost/db/big.csv?_stream=on]",
+        "tests/test_export_notebook.py::test_export_notebook[/db/blah.Notebook-http://localhost/db/blah.json?_shape=array-]",
+        "tests/test_export_notebook.py::test_export_notebook_pandas_stream_with_types",
+        "tests/test_export_notebook.py::test_notebook_no_cors",
+        "tests/test_export_notebook.py::test_notebook_no_csv"
+      ],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": null,
+        "dependencies": []
+      },
+      "test_inventory": {
+        "pypi_sdist": 1,
+        "release_tag": 1
+      },
+      "warnings": [],
+      "artifacts": {
+        "pytest_output": "results/datasette-export-notebook/datasette-1.0a49/runs/20261220T062922Z-gh-50591283647-a1/pytest.txt"
       }
     },
     {
@@ -36144,6 +36325,92 @@
       "schema_version": 1,
       "runner_version": 2,
       "package": {
+        "name": "datasette-expose-env",
+        "version": "0.2",
+        "repository": "simonw/datasette-expose-env",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/dc/b5/c58a01d57fdefa168c8a704175d5ce253049e5a918431227a38491598795/datasette-expose-env-0.2.tar.gz",
+          "sha256": "3d17c93daadd8f3a3a3996622de4bb6e9b3035135139a5a27502b73b98769d8c"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "simonw/datasette-expose-env",
+          "ref": "0.2",
+          "git_sha": "6c14a5998aa98af298ddc24416d43d4393262b34"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a49",
+        "installed_version": "1.0a49"
+      },
+      "run": {
+        "id": "20261220T062918Z-gh-50591283647-a1",
+        "started_at": "2026-12-20T06:29:18Z",
+        "completed_at": "2026-12-20T06:29:24Z",
+        "duration_seconds": 5.991,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 2,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-expose-env @ file:///tmp/datasette-expose-env-q0m2xq8u/datasette-expose-env-0.2.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a49",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-expose-env/datasette-1.0a49/runs/20261220T062918Z-gh-50591283647-a1/.pytest-report.json"
+        ]
+      },
+      "passed": false,
+      "outcome": "collection_error",
+      "counts": {
+        "collected": 0,
+        "passed": 0,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 1
+      },
+      "failing_tests": [],
+      "error_tests": [
+        "tests/test_expose_env.py"
+      ],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": null,
+        "dependencies": []
+      },
+      "test_inventory": {
+        "pypi_sdist": 1,
+        "release_tag": 1
+      },
+      "warnings": [],
+      "artifacts": {
+        "pytest_output": "results/datasette-expose-env/datasette-1.0a49/runs/20261220T062918Z-gh-50591283647-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
         "name": "datasette-extract",
         "version": "0.3a0",
         "repository": "datasette/datasette-extract",
@@ -36243,6 +36510,105 @@
       "schema_version": 1,
       "runner_version": 2,
       "package": {
+        "name": "datasette-extract",
+        "version": "0.3a0",
+        "repository": "datasette/datasette-extract",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/97/c1/0dca7ad249ff2fb068b1f55a94885a823e3a91a0b5a3087beb9ea7e5bad4/datasette_extract-0.3a0.tar.gz",
+          "sha256": "c404e0c6a2151c8114136827a1ba31eef1199ec27c429a6d841d850ac7cd2bff"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "datasette/datasette-extract",
+          "ref": "0.3a0",
+          "git_sha": "4456f54f0cebf6aee9d0d5f7ee06f5988b34402e"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a49",
+        "installed_version": "1.0a49"
+      },
+      "run": {
+        "id": "20261220T062918Z-gh-50591283647-a1",
+        "started_at": "2026-12-20T06:29:18Z",
+        "completed_at": "2026-12-20T06:29:29Z",
+        "duration_seconds": 11.275,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 1,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-extract @ file:///tmp/datasette-extract-cqhbd6kk/datasette_extract-0.3a0.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a49",
+          "--with",
+          "pytest-asyncio",
+          "--with",
+          "pytest-recording",
+          "--with",
+          "llm-echo",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-extract/datasette-1.0a49/runs/20261220T062918Z-gh-50591283647-a1/.pytest-report.json"
+        ]
+      },
+      "passed": false,
+      "outcome": "test_failures",
+      "counts": {
+        "collected": 24,
+        "passed": 21,
+        "failed": 3,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 0
+      },
+      "failing_tests": [
+        "tests/test_web.py::test_blank_prompt_when_no_content",
+        "tests/test_web.py::test_extract_flow",
+        "tests/test_web.py::test_image_upload"
+      ],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": "dependency-groups.dev",
+        "dependencies": [
+          "pytest",
+          "pytest-asyncio",
+          "pytest-recording",
+          "llm-echo"
+        ]
+      },
+      "test_inventory": {
+        "pypi_sdist": 1,
+        "release_tag": 2
+      },
+      "warnings": [],
+      "artifacts": {
+        "pytest_output": "results/datasette-extract/datasette-1.0a49/runs/20261220T062918Z-gh-50591283647-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
         "name": "datasette-faiss",
         "version": "0.2.1",
         "repository": "simonw/datasette-faiss",
@@ -36330,6 +36696,99 @@
       "warnings": [],
       "artifacts": {
         "pytest_output": "results/datasette-faiss/datasette-1.0a37/runs/20260715T115343Z-gh-29413207579-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
+        "name": "datasette-faiss",
+        "version": "0.2.1",
+        "repository": "simonw/datasette-faiss",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/2d/61/674028fdf92b29c488caebe473dbc79813b4c58397ee90a1ad76114b2194/datasette_faiss-0.2.1.tar.gz",
+          "sha256": "f41fa89637f368a460f1d4a4ebf083c33c99d6060fff2a4c54afc3561d6522a9"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "simonw/datasette-faiss",
+          "ref": "0.2.1",
+          "git_sha": "4fe395607bd6e5a7ec63b737bd787535501b589d"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a49",
+        "installed_version": "1.0a49"
+      },
+      "run": {
+        "id": "20261220T062918Z-gh-50591283647-a1",
+        "started_at": "2026-12-20T06:29:18Z",
+        "completed_at": "2026-12-20T06:32:49Z",
+        "duration_seconds": 211.045,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 1,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-faiss[test] @ file:///tmp/datasette-faiss-lqaa1o9u/datasette_faiss-0.2.1.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a49",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-faiss/datasette-1.0a49/runs/20261220T062918Z-gh-50591283647-a1/.pytest-report.json"
+        ]
+      },
+      "passed": false,
+      "outcome": "test_failures",
+      "counts": {
+        "collected": 8,
+        "passed": 0,
+        "failed": 8,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 0
+      },
+      "failing_tests": [
+        "tests/test_faiss.py::test_faiss[select faiss_decode(faiss_encode('[1, 2, 3]')) as results-[1.0, 2.0, 3.0]]",
+        "tests/test_faiss.py::test_faiss[select faiss_encode('[1, 2, 3]') as results-expected2]",
+        "tests/test_faiss.py::test_faiss[select faiss_search('demo', 'embeddings', faiss_encode('[1, 2, 3]'), 2) as results-[1, 2]]",
+        "tests/test_faiss.py::test_faiss[select faiss_search_with_scores('demo', 'embeddings', faiss_encode('[1, 2, 3]'), 2) as results-[[1, 0.25], [2, 30.25]]]",
+        "tests/test_faiss.py::test_faiss_agg[faiss_agg-[1, 2, 3]-[1, 2]]",
+        "tests/test_faiss.py::test_faiss_agg[faiss_agg-[4, 5, 6]-[2, 1]]",
+        "tests/test_faiss.py::test_faiss_agg[faiss_agg_with_scores-[1, 2, 3]-[[1, 0.25], [2, 30.25]]]",
+        "tests/test_faiss.py::test_faiss_agg[faiss_agg_with_scores-[4, 5, 6]-[[2, 0.25], [1, 24.25]]]"
+      ],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": "test",
+        "dependency_source": null,
+        "dependencies": []
+      },
+      "test_inventory": {
+        "pypi_sdist": 1,
+        "release_tag": 1
+      },
+      "warnings": [],
+      "artifacts": {
+        "pytest_output": "results/datasette-faiss/datasette-1.0a49/runs/20261220T062918Z-gh-50591283647-a1/pytest.txt"
       }
     },
     {
