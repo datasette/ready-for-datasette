@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "runner_version": 2,
+  "package": {
+    "name": "datasette-gzip",
+    "version": "0.3",
+    "repository": "simonw/datasette-gzip",
+    "source": {
+      "type": "pypi_sdist",
+      "url": "https://files.pythonhosted.org/packages/bb/a0/fec574e7b4bcb175315700789ea8952e99b2188426ec0b32888da96e338b/datasette_gzip-0.3.tar.gz",
+      "sha256": "9458742239f09f7f3cfe6dde90f78ec4612be978c2277b37577166c9d68c6fe6"
+    },
+    "test_suite": {
+      "type": "github_release_tag",
+      "repository": "simonw/datasette-gzip",
+      "ref": "0.3",
+      "git_sha": "7a7e9e434c192e54ca990785ab6bd42f72da90ed"
+    }
+  },
+  "datasette": {
+    "requested_version": "1.0a49",
+    "installed_version": "1.0a49"
+  },
+  "run": {
+    "id": "20261220T183128Z-gh-50663531942-a1",
+    "started_at": "2026-12-20T18:31:28Z",
+    "completed_at": "2026-12-20T18:31:32Z",
+    "duration_seconds": 4.482,
+    "python_version": "3.13",
+    "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+    "pytest_exit_code": 2,
+    "command": [
+      "uv",
+      "run",
+      "--isolated",
+      "--no-project",
+      "--python",
+      "3.13",
+      "--prerelease",
+      "if-necessary",
+      "--no-progress",
+      "--with",
+      "datasette-gzip @ file:///tmp/datasette-gzip-b2g2sy2_/datasette_gzip-0.3.tar.gz",
+      "--with",
+      "pytest",
+      "--with",
+      "pytest-json-report",
+      "--with",
+      "datasette==1.0a49",
+      "--with",
+      "pytest-asyncio",
+      "pytest",
+      "-vv",
+      "--json-report",
+      "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-gzip/datasette-1.0a49/runs/20261220T183128Z-gh-50663531942-a1/.pytest-report.json"
+    ]
+  },
+  "passed": false,
+  "outcome": "collection_error",
+  "counts": {
+    "collected": 0,
+    "passed": 0,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "xfailed": 0,
+    "xpassed": 0,
+    "deselected": 0,
+    "warnings": 0
+  },
+  "failing_tests": [],
+  "error_tests": [
+    "tests/test_gzip.py"
+  ],
+  "test_environment": {
+    "package_extra": null,
+    "dependency_source": "dependency-groups.dev",
+    "dependencies": [
+      "pytest",
+      "pytest-asyncio"
+    ]
+  },
+  "test_inventory": {
+    "pypi_sdist": 0,
+    "release_tag": 1
+  },
+  "warnings": [
+    {
+      "code": "tests_missing_from_sdist",
+      "message": "The exact release tag contains tests, but the PyPI sdist does not."
+    }
+  ],
+  "artifacts": {
+    "pytest_output": "results/datasette-gzip/datasette-1.0a49/runs/20261220T183128Z-gh-50663531942-a1/pytest.txt"
+  }
+}

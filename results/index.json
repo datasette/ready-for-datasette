@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T13:28:31Z",
+  "generated_at": "2026-12-20T18:31:45Z",
   "results": [
     {
       "schema_version": 1,
@@ -37774,6 +37774,91 @@
       "schema_version": 1,
       "runner_version": 2,
       "package": {
+        "name": "datasette-granian",
+        "version": "0.1",
+        "repository": "simonw/datasette-granian",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/ee/7c/f6e3729fe7bf45eb66e9a49ded82fe17e9c3d29246db61856809ca6d00e7/datasette-granian-0.1.tar.gz",
+          "sha256": "4680b1ebca4ae01b173fcc354f318aa2c3af278ff2b5981c5fafe9fd1a8e0582"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "simonw/datasette-granian",
+          "ref": "0.1",
+          "git_sha": "3e2f7a4833538f34e1b437c463b1d8a12f5c95af"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a49",
+        "installed_version": null
+      },
+      "run": {
+        "id": "20261220T183123Z-gh-50663531942-a1",
+        "started_at": "2026-12-20T18:31:23Z",
+        "completed_at": "2026-12-20T18:31:28Z",
+        "duration_seconds": 5.043,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 3,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-granian @ file:///tmp/datasette-granian-64tdu58j/datasette-granian-0.1.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a49",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-granian/datasette-1.0a49/runs/20261220T183123Z-gh-50663531942-a1/.pytest-report.json"
+        ]
+      },
+      "passed": false,
+      "outcome": "install_error",
+      "counts": {
+        "collected": 0,
+        "passed": 0,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 0
+      },
+      "failing_tests": [],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": null,
+        "dependencies": []
+      },
+      "test_inventory": {
+        "pypi_sdist": 1,
+        "release_tag": 1
+      },
+      "warnings": [],
+      "artifacts": {
+        "pytest_output": "results/datasette-granian/datasette-1.0a49/runs/20261220T183123Z-gh-50663531942-a1/pytest.txt"
+      },
+      "detail": "uv or pytest exited before producing a JSON test report"
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
         "name": "datasette-graphql",
         "version": "2.2",
         "repository": "simonw/datasette-graphql",
@@ -37915,6 +38000,147 @@
       "schema_version": 1,
       "runner_version": 2,
       "package": {
+        "name": "datasette-graphql",
+        "version": "2.2",
+        "repository": "simonw/datasette-graphql",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/28/c8/d78ac1243ab0eb3071af6b310c0f9c5a4ad8b52b0cd6406a4e31beb84d6c/datasette-graphql-2.2.tar.gz",
+          "sha256": "3f7b1536975b8a2f995d7a68faea4282bd5ea936b83fbb99fd360f1567c70938"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "simonw/datasette-graphql",
+          "ref": "2.2",
+          "git_sha": "8139a0588feb6701c04801285356a89eaa0ccfa0"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a49",
+        "installed_version": "1.0a49"
+      },
+      "run": {
+        "id": "20261220T183122Z-gh-50663531942-a1",
+        "started_at": "2026-12-20T18:31:22Z",
+        "completed_at": "2026-12-20T18:31:28Z",
+        "duration_seconds": 5.931,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 1,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-graphql @ file:///tmp/datasette-graphql-c4akm6vt/datasette-graphql-2.2.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a49",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-graphql/datasette-1.0a49/runs/20261220T183122Z-gh-50663531942-a1/.pytest-report.json"
+        ]
+      },
+      "passed": false,
+      "outcome": "test_failures",
+      "counts": {
+        "collected": 73,
+        "passed": 17,
+        "failed": 56,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 32
+      },
+      "failing_tests": [
+        "tests/test_graphql.py::test_alternative_graphql",
+        "tests/test_graphql.py::test_bad_foreign_keys",
+        "tests/test_graphql.py::test_configured_fts_search_for_view",
+        "tests/test_graphql.py::test_cors_headers[False]",
+        "tests/test_graphql.py::test_cors_headers[True]",
+        "tests/test_graphql.py::test_graphiql",
+        "tests/test_graphql.py::test_graphql_auto_camelcase[False-expected1]",
+        "tests/test_graphql.py::test_graphql_auto_camelcase[True-expected0]",
+        "tests/test_graphql.py::test_graphql_dangerous_column_names",
+        "tests/test_graphql.py::test_graphql_error",
+        "tests/test_graphql.py::test_graphql_errors[query0-expected_errors0]",
+        "tests/test_graphql.py::test_graphql_examples[path0]",
+        "tests/test_graphql.py::test_graphql_examples[path10]",
+        "tests/test_graphql.py::test_graphql_examples[path11]",
+        "tests/test_graphql.py::test_graphql_examples[path12]",
+        "tests/test_graphql.py::test_graphql_examples[path13]",
+        "tests/test_graphql.py::test_graphql_examples[path14]",
+        "tests/test_graphql.py::test_graphql_examples[path1]",
+        "tests/test_graphql.py::test_graphql_examples[path2]",
+        "tests/test_graphql.py::test_graphql_examples[path3]",
+        "tests/test_graphql.py::test_graphql_examples[path4]",
+        "tests/test_graphql.py::test_graphql_examples[path5]",
+        "tests/test_graphql.py::test_graphql_examples[path6]",
+        "tests/test_graphql.py::test_graphql_examples[path7]",
+        "tests/test_graphql.py::test_graphql_examples[path8]",
+        "tests/test_graphql.py::test_graphql_examples[path9]",
+        "tests/test_graphql.py::test_graphql_http_get[query0-extra_query_string0-expected_data0]",
+        "tests/test_graphql.py::test_graphql_http_get[query1-extra_query_string1-expected_data1]",
+        "tests/test_graphql.py::test_graphql_http_get[query2-extra_query_string2-expected_data2]",
+        "tests/test_graphql.py::test_graphql_json_columns",
+        "tests/test_graphql.py::test_graphql_multiple_databases",
+        "tests/test_graphql.py::test_graphql_output_schema",
+        "tests/test_graphql.py::test_graphql_pagination[table_with_compound_pk]",
+        "tests/test_graphql.py::test_graphql_pagination[table_with_pk]",
+        "tests/test_graphql.py::test_graphql_pagination[table_with_rowid]",
+        "tests/test_graphql.py::test_graphql_reserved_column_names",
+        "tests/test_graphql.py::test_menu",
+        "tests/test_graphql.py::test_no_error_on_empty_schema",
+        "tests/test_graphql.py::test_num_queries_limit",
+        "tests/test_graphql.py::test_operation_name[-500-expected_data2]",
+        "tests/test_graphql.py::test_operation_name[Q1-200-expected_data0]",
+        "tests/test_graphql.py::test_operation_name[Q2-200-expected_data1]",
+        "tests/test_graphql.py::test_permissions[metadata0-expected0]",
+        "tests/test_graphql.py::test_permissions[metadata1-expected1]",
+        "tests/test_graphql.py::test_permissions[metadata2-expected2]",
+        "tests/test_graphql.py::test_plugin_is_installed",
+        "tests/test_graphql.py::test_query_fields",
+        "tests/test_graphql.py::test_table_action[_csv_progress_-t_csv_progress_-id filename bytes_todo bytes_done rows_done started completed error]",
+        "tests/test_graphql.py::test_table_action[repos-repos-id full_name name tags owner { id name } license { _key name }]",
+        "tests/test_graphql.py::test_time_limit_ms",
+        "tests/test_graphql.py::test_time_limits_0",
+        "tests/test_plugin_hook.py::test_graphql_extra_fields_hook",
+        "tests/test_schema_caching.py::test_schema_caching",
+        "tests/test_schema_for_database.py::test_schema",
+        "tests/test_template_tag.py::test_schema_caching[template0-<p>cleopaws - points: 5, score = 51.5</p>\\n\\n    <p>simonw - points: 3, score = 35.2</p>]",
+        "tests/test_template_tag.py::test_schema_caching[template1-<p>2: simonw</p>]"
+      ],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": null,
+        "dependencies": []
+      },
+      "test_inventory": {
+        "pypi_sdist": 7,
+        "release_tag": 10
+      },
+      "warnings": [],
+      "artifacts": {
+        "pytest_output": "results/datasette-graphql/datasette-1.0a49/runs/20261220T183122Z-gh-50663531942-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
         "name": "datasette-gunicorn",
         "version": "0.1.1",
         "repository": "simonw/datasette-gunicorn",
@@ -37998,6 +38224,97 @@
       ],
       "artifacts": {
         "pytest_output": "results/datasette-gunicorn/datasette-1.0a37/runs/20260715T174215Z-gh-29437565759-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
+        "name": "datasette-gunicorn",
+        "version": "0.1.1",
+        "repository": "simonw/datasette-gunicorn",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/f7/ea/a930415f1c3b4272a8ace361acabb467288d0207b42bd5caf6c5da2fa8d7/datasette-gunicorn-0.1.1.tar.gz",
+          "sha256": "3dabced1e00ed60e0cb85133f04836a355e9ce0ced9fc174a229b5deb27de27e"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "simonw/datasette-gunicorn",
+          "ref": "0.1.1",
+          "git_sha": "0276401151b575850007c2e97789eddf1a45596d"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a49",
+        "installed_version": "1.0a49"
+      },
+      "run": {
+        "id": "20261220T183120Z-gh-50663531942-a1",
+        "started_at": "2026-12-20T18:31:20Z",
+        "completed_at": "2026-12-20T18:31:25Z",
+        "duration_seconds": 4.678,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 2,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-gunicorn @ file:///tmp/datasette-gunicorn-zsjlufkg/datasette-gunicorn-0.1.1.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a49",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-gunicorn/datasette-1.0a49/runs/20261220T183120Z-gh-50663531942-a1/.pytest-report.json"
+        ]
+      },
+      "passed": false,
+      "outcome": "collection_error",
+      "counts": {
+        "collected": 0,
+        "passed": 0,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 1
+      },
+      "failing_tests": [],
+      "error_tests": [
+        "tests/test_gunicorn.py"
+      ],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": null,
+        "dependencies": []
+      },
+      "test_inventory": {
+        "pypi_sdist": 0,
+        "release_tag": 1
+      },
+      "warnings": [
+        {
+          "code": "tests_missing_from_sdist",
+          "message": "The exact release tag contains tests, but the PyPI sdist does not."
+        }
+      ],
+      "artifacts": {
+        "pytest_output": "results/datasette-gunicorn/datasette-1.0a49/runs/20261220T183120Z-gh-50663531942-a1/pytest.txt"
       }
     },
     {
@@ -38097,6 +38414,102 @@
       ],
       "artifacts": {
         "pytest_output": "results/datasette-gzip/datasette-1.0a37/runs/20260715T174215Z-gh-29437565759-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
+        "name": "datasette-gzip",
+        "version": "0.3",
+        "repository": "simonw/datasette-gzip",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/bb/a0/fec574e7b4bcb175315700789ea8952e99b2188426ec0b32888da96e338b/datasette_gzip-0.3.tar.gz",
+          "sha256": "9458742239f09f7f3cfe6dde90f78ec4612be978c2277b37577166c9d68c6fe6"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "simonw/datasette-gzip",
+          "ref": "0.3",
+          "git_sha": "7a7e9e434c192e54ca990785ab6bd42f72da90ed"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a49",
+        "installed_version": "1.0a49"
+      },
+      "run": {
+        "id": "20261220T183128Z-gh-50663531942-a1",
+        "started_at": "2026-12-20T18:31:28Z",
+        "completed_at": "2026-12-20T18:31:32Z",
+        "duration_seconds": 4.482,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 2,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-gzip @ file:///tmp/datasette-gzip-b2g2sy2_/datasette_gzip-0.3.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a49",
+          "--with",
+          "pytest-asyncio",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-gzip/datasette-1.0a49/runs/20261220T183128Z-gh-50663531942-a1/.pytest-report.json"
+        ]
+      },
+      "passed": false,
+      "outcome": "collection_error",
+      "counts": {
+        "collected": 0,
+        "passed": 0,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 0
+      },
+      "failing_tests": [],
+      "error_tests": [
+        "tests/test_gzip.py"
+      ],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": "dependency-groups.dev",
+        "dependencies": [
+          "pytest",
+          "pytest-asyncio"
+        ]
+      },
+      "test_inventory": {
+        "pypi_sdist": 0,
+        "release_tag": 1
+      },
+      "warnings": [
+        {
+          "code": "tests_missing_from_sdist",
+          "message": "The exact release tag contains tests, but the PyPI sdist does not."
+        }
+      ],
+      "artifacts": {
+        "pytest_output": "results/datasette-gzip/datasette-1.0a49/runs/20261220T183128Z-gh-50663531942-a1/pytest.txt"
       }
     },
     {
@@ -38916,6 +39329,97 @@
       ],
       "artifacts": {
         "pytest_output": "results/datasette-hashed-urls/datasette-1.0a45/runs/20261201T065719Z-gh-46594412740-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
+        "name": "datasette-hashed-urls",
+        "version": "0.4",
+        "repository": "simonw/datasette-hashed-urls",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/be/ac/f991e3c41f6e935968c0ba5def91571ed69c97273568b77dadc488141ec3/datasette-hashed-urls-0.4.tar.gz",
+          "sha256": "f6f9d69f9a4bd65947489b9a10f8143882abee444e24013bbc1cd430932c1358"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "simonw/datasette-hashed-urls",
+          "ref": "0.4",
+          "git_sha": "2f9f02618c7bce23c19ec5509ebe9680ed6c6626"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a49",
+        "installed_version": "1.0a49"
+      },
+      "run": {
+        "id": "20261220T183140Z-gh-50663531942-a1",
+        "started_at": "2026-12-20T18:31:40Z",
+        "completed_at": "2026-12-20T18:31:45Z",
+        "duration_seconds": 5.04,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1021-aws-x86_64-with-glibc2.43",
+        "pytest_exit_code": 2,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-hashed-urls @ file:///tmp/datasette-hashed-urls-kvfr29w3/datasette-hashed-urls-0.4.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a49",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-hashed-urls/datasette-1.0a49/runs/20261220T183140Z-gh-50663531942-a1/.pytest-report.json"
+        ]
+      },
+      "passed": false,
+      "outcome": "collection_error",
+      "counts": {
+        "collected": 0,
+        "passed": 0,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 1
+      },
+      "failing_tests": [],
+      "error_tests": [
+        "tests/test_hashed_urls.py"
+      ],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": null,
+        "dependencies": []
+      },
+      "test_inventory": {
+        "pypi_sdist": 0,
+        "release_tag": 1
+      },
+      "warnings": [
+        {
+          "code": "tests_missing_from_sdist",
+          "message": "The exact release tag contains tests, but the PyPI sdist does not."
+        }
+      ],
+      "artifacts": {
+        "pytest_output": "results/datasette-hashed-urls/datasette-1.0a49/runs/20261220T183140Z-gh-50663531942-a1/pytest.txt"
       }
     },
     {
