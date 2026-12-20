@@ -1,0 +1,31 @@
+Downloading cpython-3.13.18-linux-x86_64-gnu (download) (30.2MiB)
+ Downloaded cpython-3.13.18-linux-x86_64-gnu (download)
+   Building datasette-examples @ file:///tmp/datasette-examples-wbav8uqz/datasette_examples-0.1a0.tar.gz
+Downloading pip (1.9MiB)
+Downloading pygments (1.2MiB)
+Downloading pydantic-core (2.2MiB)
+ Downloaded pydantic-core
+ Downloaded pygments
+ Downloaded pip
+      Built datasette-examples @ file:///tmp/datasette-examples-wbav8uqz/datasette_examples-0.1a0.tar.gz
+Installed 44 packages in 12ms
+/home/runner/work/_temp/setup-uv-cache/archive-v0/pFG2JPeyZwOb1EDS/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /home/runner/work/_temp/setup-uv-cache/builds-v0/.tmpRpuHJh/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.18', 'Platform': 'Linux-7.0.0-1021-aws-x86_64-with-glibc2.43', 'Packages': {'pytest': '9.2.0', 'pluggy': '1.7.0'}, 'Plugins': {'metadata': '3.1.1', 'anyio': '4.16.0', 'asyncio': '1.5.0', 'json-report': '1.5.0', 'datasette': '1.0a49', 'httpx': '0.36.2'}, 'CI': 'true', 'JAVA_HOME': '/usr/lib/jvm/temurin-25-jdk-amd64'}
+rootdir: /tmp/datasette-examples-wbav8uqz/tagged-source
+configfile: pyproject.toml
+plugins: metadata-3.1.1, anyio-4.16.0, asyncio-1.5.0, json-report-1.5.0, datasette-1.0a49, httpx-0.36.2
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 2 items
+
+tests/test_examples.py::test_datasette_examples_plugin PASSED            [ 50%]
+tests/test_examples.py::test_datasette_examples_plugin_table_exists PASSED [100%]
+
+--------------------------------- JSON report ----------------------------------
+report saved to: /home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-examples/datasette-1.0a49/runs/20261220T010718Z-gh-50563031466-a1/.pytest-report.json
+============================== 2 passed in 0.08s ===============================
