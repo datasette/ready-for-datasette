@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T09:10:07Z",
+  "generated_at": "2026-12-21T19:07:21Z",
   "results": [
     {
       "schema_version": 1,
@@ -42655,6 +42655,99 @@
       "schema_version": 1,
       "runner_version": 2,
       "package": {
+        "name": "datasette-json-preview",
+        "version": "0.3",
+        "repository": "simonw/datasette-json-preview",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/95/5b/ea598bc6bb872bc13edf219099a61566ef0243eb7b18c0ecef49c5ebb35d/datasette-json-preview-0.3.tar.gz",
+          "sha256": "8404ddb9423e3616870cf5aee068e0b5cecb92b38aa864fa241bcd936951caaf"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "simonw/datasette-json-preview",
+          "ref": "0.3",
+          "git_sha": "1d0e27121e045b308969483e7a84ca793430ddf5"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a49",
+        "installed_version": "1.0a49"
+      },
+      "run": {
+        "id": "20261221T190715Z-gh-50876589719-a1",
+        "started_at": "2026-12-21T19:07:15Z",
+        "completed_at": "2026-12-21T19:07:21Z",
+        "duration_seconds": 5.476,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1021-aws-x86_64-with-glibc2.43",
+        "pytest_exit_code": 1,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-json-preview @ file:///tmp/datasette-json-preview-q4vgxex4/datasette-json-preview-0.3.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a49",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-json-preview/datasette-1.0a49/runs/20261221T190715Z-gh-50876589719-a1/.pytest-report.json"
+        ]
+      },
+      "passed": false,
+      "outcome": "test_failures",
+      "counts": {
+        "collected": 3,
+        "passed": 0,
+        "failed": 3,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 4
+      },
+      "failing_tests": [
+        "tests/test_json_preview.py::test_default",
+        "tests/test_json_preview.py::test_extra_next_url",
+        "tests/test_json_preview.py::test_extra_total"
+      ],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": null,
+        "dependencies": []
+      },
+      "test_inventory": {
+        "pypi_sdist": 0,
+        "release_tag": 1
+      },
+      "warnings": [
+        {
+          "code": "tests_missing_from_sdist",
+          "message": "The exact release tag contains tests, but the PyPI sdist does not."
+        }
+      ],
+      "artifacts": {
+        "pytest_output": "results/datasette-json-preview/datasette-1.0a49/runs/20261221T190715Z-gh-50876589719-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
         "name": "datasette-jsonschema-forms",
         "version": "0.0.3",
         "repository": "datasette/datasette-jsonschema-forms",
@@ -42746,6 +42839,97 @@
       "schema_version": 1,
       "runner_version": 2,
       "package": {
+        "name": "datasette-jsonschema-forms",
+        "version": "0.0.3",
+        "repository": "datasette/datasette-jsonschema-forms",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/ae/97/3c9f0c4d884e5df5115ea123d48ed504b9ffa5e42951aaca6a21d03bab78/datasette_jsonschema_forms-0.0.3.tar.gz",
+          "sha256": "a70823a209d000e9ebb04d3cd5982ebbbe69ba7f831a3301c446d259090120a4"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "datasette/datasette-jsonschema-forms",
+          "ref": "0.0.3",
+          "git_sha": "6e3800a10432f5d4fb2c340bb8ad3cfd77db7216"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a49",
+        "installed_version": "1.0a49"
+      },
+      "run": {
+        "id": "20261221T190654Z-gh-50876589719-a1",
+        "started_at": "2026-12-21T19:06:54Z",
+        "completed_at": "2026-12-21T19:07:02Z",
+        "duration_seconds": 8.026,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 1,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-jsonschema-forms[test] @ file:///tmp/datasette-jsonschema-forms-um7cpgbq/datasette_jsonschema_forms-0.0.3.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a49",
+          "--with",
+          "pytest-asyncio",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-jsonschema-forms/datasette-1.0a49/runs/20261221T190654Z-gh-50876589719-a1/.pytest-report.json"
+        ]
+      },
+      "passed": false,
+      "outcome": "test_failures",
+      "counts": {
+        "collected": 2,
+        "passed": 1,
+        "failed": 1,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 0
+      },
+      "failing_tests": [
+        "tests/test_jsonschema_forms.py::test_permissions"
+      ],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": "test",
+        "dependency_source": "project.optional-dependencies.test",
+        "dependencies": [
+          "pytest",
+          "pytest-asyncio"
+        ]
+      },
+      "test_inventory": {
+        "pypi_sdist": 1,
+        "release_tag": 1
+      },
+      "warnings": [],
+      "artifacts": {
+        "pytest_output": "results/datasette-jsonschema-forms/datasette-1.0a49/runs/20261221T190654Z-gh-50876589719-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
         "name": "datasette-jupyterlite",
         "version": "0.1a1",
         "repository": "simonw/datasette-jupyterlite",
@@ -42829,6 +43013,96 @@
       ],
       "artifacts": {
         "pytest_output": "results/datasette-jupyterlite/datasette-1.0a37/runs/20260716T105652Z-gh-29492614433-a1/pytest.txt"
+      },
+      "detail": "uv or pytest exited before producing a JSON test report"
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
+        "name": "datasette-jupyterlite",
+        "version": "0.1a1",
+        "repository": "simonw/datasette-jupyterlite",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/a3/fe/0c7481c4d174c04faf554d75c51999f7715bb259efdb9f8d2c3dfac27f92/datasette-jupyterlite-0.1a1.tar.gz",
+          "sha256": "e7ae879d3de7683028d3e28cb238d971b9cd208fd5eff45f081ea478a5f23a18"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "simonw/datasette-jupyterlite",
+          "ref": "0.1a1",
+          "git_sha": "43d643eab3e7a8fe85a64aa2e177a3238603e800"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a49",
+        "installed_version": null
+      },
+      "run": {
+        "id": "20261221T190709Z-gh-50876589719-a1",
+        "started_at": "2026-12-21T19:07:09Z",
+        "completed_at": "2026-12-21T19:07:13Z",
+        "duration_seconds": 4.204,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1021-aws-x86_64-with-glibc2.43",
+        "pytest_exit_code": 3,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-jupyterlite @ file:///tmp/datasette-jupyterlite-a0lmhr1a/datasette-jupyterlite-0.1a1.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a49",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-jupyterlite/datasette-1.0a49/runs/20261221T190709Z-gh-50876589719-a1/.pytest-report.json"
+        ]
+      },
+      "passed": false,
+      "outcome": "install_error",
+      "counts": {
+        "collected": 0,
+        "passed": 0,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 0
+      },
+      "failing_tests": [],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": null,
+        "dependencies": []
+      },
+      "test_inventory": {
+        "pypi_sdist": 0,
+        "release_tag": 1
+      },
+      "warnings": [
+        {
+          "code": "tests_missing_from_sdist",
+          "message": "The exact release tag contains tests, but the PyPI sdist does not."
+        }
+      ],
+      "artifacts": {
+        "pytest_output": "results/datasette-jupyterlite/datasette-1.0a49/runs/20261221T190709Z-gh-50876589719-a1/pytest.txt"
       },
       "detail": "uv or pytest exited before producing a JSON test report"
     },
@@ -43022,6 +43296,98 @@
       "schema_version": 1,
       "runner_version": 2,
       "package": {
+        "name": "datasette-leaflet",
+        "version": "0.3",
+        "repository": "simonw/datasette-leaflet",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/73/28/338cefc12c9e4d1c95f52073b26998824a78c4682cbfd25b9fb4991d92a6/datasette_leaflet-0.3.tar.gz",
+          "sha256": "81fc3112e2c49f77c8b2c1a2a57abc64a6b7127594e8eddcb23f0f4e1b1e5175"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "simonw/datasette-leaflet",
+          "ref": "0.3",
+          "git_sha": "a334ef496513b90d1ecee526ff9f9703d1d2216a"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a49",
+        "installed_version": "1.0a49"
+      },
+      "run": {
+        "id": "20261221T190659Z-gh-50876589719-a1",
+        "started_at": "2026-12-21T19:06:59Z",
+        "completed_at": "2026-12-21T19:07:07Z",
+        "duration_seconds": 7.984,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 0,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-leaflet @ file:///tmp/datasette-leaflet-fjb22g10/datasette_leaflet-0.3.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a49",
+          "--with",
+          "pytest-asyncio",
+          "--with",
+          "datasette-test",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-leaflet/datasette-1.0a49/runs/20261221T190659Z-gh-50876589719-a1/.pytest-report.json"
+        ]
+      },
+      "passed": true,
+      "outcome": "passed",
+      "counts": {
+        "collected": 22,
+        "passed": 14,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 8,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 0
+      },
+      "failing_tests": [],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": "dependency-groups.dev",
+        "dependencies": [
+          "pytest",
+          "pytest-asyncio",
+          "datasette-test"
+        ]
+      },
+      "test_inventory": {
+        "pypi_sdist": 3,
+        "release_tag": 3
+      },
+      "warnings": [],
+      "artifacts": {
+        "pytest_output": "results/datasette-leaflet/datasette-1.0a49/runs/20261221T190659Z-gh-50876589719-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
         "name": "datasette-leaflet-freedraw",
         "version": "0.3.1",
         "repository": "simonw/datasette-leaflet-freedraw",
@@ -43111,6 +43477,101 @@
       ],
       "artifacts": {
         "pytest_output": "results/datasette-leaflet-freedraw/datasette-1.0a37/runs/20260716T142540Z-gh-29506511063-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
+        "name": "datasette-leaflet-freedraw",
+        "version": "0.3.1",
+        "repository": "simonw/datasette-leaflet-freedraw",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/7d/39/6bed00aa8b0937dab22533ed0bfa7df6eb79d353ffbdec2b0bd3b683915b/datasette-leaflet-freedraw-0.3.1.tar.gz",
+          "sha256": "7ee5d14a5804f834e2ee3b8e07e4fc6faa8725ae0cf9707f51a4b9ed3217454a"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "simonw/datasette-leaflet-freedraw",
+          "ref": "0.3.1",
+          "git_sha": "373117f6a4fc405e6694cf8a5a7a74c6fb5721c1"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a49",
+        "installed_version": "1.0a49"
+      },
+      "run": {
+        "id": "20261221T190657Z-gh-50876589719-a1",
+        "started_at": "2026-12-21T19:06:57Z",
+        "completed_at": "2026-12-21T19:07:04Z",
+        "duration_seconds": 7.029,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 1,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-leaflet-freedraw @ file:///tmp/datasette-leaflet-freedraw-rj5t2lzs/datasette-leaflet-freedraw-0.3.1.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a49",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-leaflet-freedraw/datasette-1.0a49/runs/20261221T190657Z-gh-50876589719-a1/.pytest-report.json"
+        ]
+      },
+      "passed": false,
+      "outcome": "test_failures",
+      "counts": {
+        "collected": 9,
+        "passed": 1,
+        "failed": 5,
+        "errors": 0,
+        "skipped": 3,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 5
+      },
+      "failing_tests": [
+        "tests/test_leaflet_freedraw.py::test_did_not_break_table_page",
+        "tests/test_leaflet_freedraw.py::test_extra_body_script",
+        "tests/test_leaflet_freedraw.py::test_plugin_is_installed",
+        "tests/test_leaflet_freedraw.py::test_plugin_scripts[datasette-leaflet-freedraw.js]",
+        "tests/test_leaflet_freedraw.py::test_plugin_scripts[leaflet-freedraw.esm.js]"
+      ],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": null,
+        "dependencies": []
+      },
+      "test_inventory": {
+        "pypi_sdist": 0,
+        "release_tag": 1
+      },
+      "warnings": [
+        {
+          "code": "tests_missing_from_sdist",
+          "message": "The exact release tag contains tests, but the PyPI sdist does not."
+        }
+      ],
+      "artifacts": {
+        "pytest_output": "results/datasette-leaflet-freedraw/datasette-1.0a49/runs/20261221T190657Z-gh-50876589719-a1/pytest.txt"
       }
     },
     {
