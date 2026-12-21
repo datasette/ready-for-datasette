@@ -1,0 +1,33 @@
+Downloading cpython-3.13.18-linux-x86_64-gnu (download) (30.2MiB)
+ Downloaded cpython-3.13.18-linux-x86_64-gnu (download)
+   Building datasette-jellyfish @ file:///tmp/datasette-jellyfish-yn0zncg9/datasette-jellyfish-2.0.tar.gz
+Downloading pip (1.9MiB)
+Downloading pydantic-core (2.2MiB)
+Downloading pygments (1.2MiB)
+ Downloaded pygments
+ Downloaded pydantic-core
+ Downloaded pip
+      Built datasette-jellyfish @ file:///tmp/datasette-jellyfish-yn0zncg9/datasette-jellyfish-2.0.tar.gz
+Installed 40 packages in 25ms
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /home/runner/work/_temp/setup-uv-cache/builds-v0/.tmpPJ7c2N/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.18', 'Platform': 'Linux-7.0.0-1024-azure-x86_64-with-glibc2.43', 'Packages': {'pytest': '9.2.0', 'pluggy': '1.7.0'}, 'Plugins': {'anyio': '4.16.0', 'datasette': '1.0a49', 'metadata': '3.1.1', 'json-report': '1.5.0'}, 'CI': 'true', 'JAVA_HOME': '/usr/lib/jvm/temurin-25-jdk-amd64'}
+rootdir: /tmp/datasette-jellyfish-yn0zncg9/tagged-source
+plugins: anyio-4.16.0, datasette-1.0a49, metadata-3.1.1, json-report-1.5.0
+collecting ... collected 10 items
+
+tests/test_jellyfish.py::test_jellyfish[soundex("hello")-H400] PASSED    [ 10%]
+tests/test_jellyfish.py::test_jellyfish[metaphone("hello")-HL] PASSED    [ 20%]
+tests/test_jellyfish.py::test_jellyfish[nysiis("hello")-HAL] PASSED      [ 30%]
+tests/test_jellyfish.py::test_jellyfish[match_rating_codex("hello")-HL] PASSED [ 40%]
+tests/test_jellyfish.py::test_jellyfish[levenshtein_distance("hello", "hello world")-6] PASSED [ 50%]
+tests/test_jellyfish.py::test_jellyfish[damerau_levenshtein_distance("hello", "hello world")-6] PASSED [ 60%]
+tests/test_jellyfish.py::test_jellyfish[hamming_distance("hello", "hello world")-6] PASSED [ 70%]
+tests/test_jellyfish.py::test_jellyfish[jaro_similarity("hello", "hello world")-expected7] PASSED [ 80%]
+tests/test_jellyfish.py::test_jellyfish[jaro_winkler_similarity("hello", "hello world")-expected8] PASSED [ 90%]
+tests/test_jellyfish.py::test_jellyfish[match_rating_comparison("hello", "helloo")-1] PASSED [100%]
+
+--------------------------------- JSON report ----------------------------------
+report saved to: /home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-jellyfish/datasette-1.0a49/runs/20261221T091001Z-gh-50766836629-a1/.pytest-report.json
+============================== 10 passed in 0.02s ==============================
