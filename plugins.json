@@ -1919,9 +1919,9 @@
   {
     "name": "datasette-ripgrep",
     "github_repo": "simonw/datasette-ripgrep",
-    "metadata_file": "setup.py",
-    "metadata_sha256": "0348c3dec3d84680408d1e3a83678e8d77e684614740fdc79cf7c38e4638e9bc",
-    "metadata_etag": "\"019e445ba9048649b724ed684435959c5fd6d6b2a8d44d4b8acc000455e1c8cb\"",
+    "metadata_file": "pyproject.toml",
+    "metadata_sha256": "f03a5567ceed09ce2ce4f5f842fe2e5e620c9a85b63a3806483a3058885ad0fb",
+    "metadata_etag": "\"c28a552c8b719e3b860b4dcda629e828faaf6f08599a797b58ceccaef12d3c29\"",
     "latest_version": "0.8.2",
     "latest_version_published_at": "2023-10-25T00:10:45Z"
   },
