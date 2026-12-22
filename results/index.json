@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T09:02:29Z",
+  "generated_at": "2026-12-22T16:54:29Z",
   "results": [
     {
       "schema_version": 1,
@@ -45908,6 +45908,99 @@
       "schema_version": 1,
       "runner_version": 2,
       "package": {
+        "name": "datasette-low-disk-space-hook",
+        "version": "0.1",
+        "repository": "simonw/datasette-low-disk-space-hook",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/1b/bd/ab3ca9e788665fdb0c4a0841c36bd6c3d6d5e279832b57f5a68bae9bd41e/datasette-low-disk-space-hook-0.1.tar.gz",
+          "sha256": "58604c0b94c62f4616538d0866d2d6b0880ee3d2e2d673cbdd5d4e494bab0c5d"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "simonw/datasette-low-disk-space-hook",
+          "ref": "0.1",
+          "git_sha": "86b571a3847a79ba15b48862d0dcbf9c779626f0"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a49",
+        "installed_version": "1.0a49"
+      },
+      "run": {
+        "id": "20261222T165345Z-gh-51115329790-a1",
+        "started_at": "2026-12-22T16:53:45Z",
+        "completed_at": "2026-12-22T16:53:52Z",
+        "duration_seconds": 6.663,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 1,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-low-disk-space-hook @ file:///tmp/datasette-low-disk-space-hook-y2z3o_py/datasette-low-disk-space-hook-0.1.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a49",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-low-disk-space-hook/datasette-1.0a49/runs/20261222T165345Z-gh-51115329790-a1/.pytest-report.json"
+        ]
+      },
+      "passed": false,
+      "outcome": "test_failures",
+      "counts": {
+        "collected": 3,
+        "passed": 0,
+        "failed": 3,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 4
+      },
+      "failing_tests": [
+        "tests/test_low_disk_space_hook.py::test_no_plugin",
+        "tests/test_low_disk_space_hook.py::test_using_test_asyncio_plugin",
+        "tests/test_low_disk_space_hook.py::test_using_test_plugin"
+      ],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": null,
+        "dependencies": []
+      },
+      "test_inventory": {
+        "pypi_sdist": 0,
+        "release_tag": 1
+      },
+      "warnings": [
+        {
+          "code": "tests_missing_from_sdist",
+          "message": "The exact release tag contains tests, but the PyPI sdist does not."
+        }
+      ],
+      "artifacts": {
+        "pytest_output": "results/datasette-low-disk-space-hook/datasette-1.0a49/runs/20261222T165345Z-gh-51115329790-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
         "name": "datasette-maplibre",
         "version": "0.1a0",
         "repository": "datasette/datasette-maplibre",
@@ -46144,6 +46237,107 @@
       "schema_version": 1,
       "runner_version": 2,
       "package": {
+        "name": "datasette-maplibre",
+        "version": "0.1a0",
+        "repository": "datasette/datasette-maplibre",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/7b/44/5cf42d81fcb69efee67c850b2485003fc67e3100f10f1be7c3372f360993/datasette_maplibre-0.1a0.tar.gz",
+          "sha256": "7cd53e830d1d65002bc7a6c0a889ef3c912d2ac83bd2d4cfbafbc3b35b970404"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "datasette/datasette-maplibre",
+          "ref": "0.1a0",
+          "git_sha": "55d1c07c90677e90f3ee35e4ce3733d601942cd7"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a49",
+        "installed_version": "1.0a49"
+      },
+      "run": {
+        "id": "20261222T165342Z-gh-51115329790-a1",
+        "started_at": "2026-12-22T16:53:42Z",
+        "completed_at": "2026-12-22T16:54:29Z",
+        "duration_seconds": 46.975,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 0,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-maplibre @ file:///tmp/datasette-maplibre-80eoxv2o/datasette_maplibre-0.1a0.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a49",
+          "--with",
+          "pytest-asyncio",
+          "--with",
+          "pytest-playwright",
+          "--with",
+          "httpx",
+          "--with",
+          "nest-asyncio",
+          "--with",
+          "datasette-test",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-maplibre/datasette-1.0a49/runs/20261222T165342Z-gh-51115329790-a1/.pytest-report.json"
+        ]
+      },
+      "passed": true,
+      "outcome": "passed",
+      "counts": {
+        "collected": 73,
+        "passed": 73,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 1
+      },
+      "failing_tests": [],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": "dependency-groups.dev",
+        "dependencies": [
+          "pytest",
+          "pytest-asyncio",
+          "pytest-playwright",
+          "httpx",
+          "nest-asyncio",
+          "datasette-test"
+        ]
+      },
+      "test_inventory": {
+        "pypi_sdist": 3,
+        "release_tag": 3
+      },
+      "warnings": [],
+      "artifacts": {
+        "pytest_output": "results/datasette-maplibre/datasette-1.0a49/runs/20261222T165342Z-gh-51115329790-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
         "name": "datasette-mask-columns",
         "version": "0.2.2",
         "repository": "simonw/datasette-mask-columns",
@@ -46224,6 +46418,92 @@
       "warnings": [],
       "artifacts": {
         "pytest_output": "results/datasette-mask-columns/datasette-1.0a37/runs/20260717T061145Z-gh-29559336656-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
+        "name": "datasette-mask-columns",
+        "version": "0.2.2",
+        "repository": "simonw/datasette-mask-columns",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/e3/43/2df25a9584e6f68d4cf72e5963101a48c6cc8dcf7d516f8f0170ef5e511c/datasette-mask-columns-0.2.2.tar.gz",
+          "sha256": "0386263bd751a79ebf2b1fa2d767fe4b2e68dee3153db937283fae8f91494630"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "simonw/datasette-mask-columns",
+          "ref": "0.2.2",
+          "git_sha": "0f11442b5c2cfd9a7ad99e9025574409c5e2f715"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a49",
+        "installed_version": "1.0a49"
+      },
+      "run": {
+        "id": "20261222T165346Z-gh-51115329790-a1",
+        "started_at": "2026-12-22T16:53:46Z",
+        "completed_at": "2026-12-22T16:53:52Z",
+        "duration_seconds": 5.759,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 2,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-mask-columns @ file:///tmp/datasette-mask-columns-7ic2h7va/datasette-mask-columns-0.2.2.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a49",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-mask-columns/datasette-1.0a49/runs/20261222T165346Z-gh-51115329790-a1/.pytest-report.json"
+        ]
+      },
+      "passed": false,
+      "outcome": "collection_error",
+      "counts": {
+        "collected": 0,
+        "passed": 0,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 0
+      },
+      "failing_tests": [],
+      "error_tests": [
+        "tests/test_mask_columns.py"
+      ],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": null,
+        "dependencies": []
+      },
+      "test_inventory": {
+        "pypi_sdist": 1,
+        "release_tag": 2
+      },
+      "warnings": [],
+      "artifacts": {
+        "pytest_output": "results/datasette-mask-columns/datasette-1.0a49/runs/20261222T165346Z-gh-51115329790-a1/pytest.txt"
       }
     },
     {
@@ -46586,6 +46866,95 @@
       "schema_version": 1,
       "runner_version": 2,
       "package": {
+        "name": "datasette-mcp",
+        "version": "0.4",
+        "repository": "datasette/datasette-mcp",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/a9/0f/448b16bdadbf0c83b984c5b80e355d078f97294c527c21deffe6c08e0e24/datasette_mcp-0.4.tar.gz",
+          "sha256": "0fd1e5d4ab8ec272a5fc91498617f8e9fba583367490ec6bb297179e04a4bfa3"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "datasette/datasette-mcp",
+          "ref": "0.4",
+          "git_sha": "1552ee7133cfb824d8508c38f4769e8c95127e46"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a49",
+        "installed_version": "1.0a49"
+      },
+      "run": {
+        "id": "20261222T165339Z-gh-51115329790-a1",
+        "started_at": "2026-12-22T16:53:39Z",
+        "completed_at": "2026-12-22T16:53:46Z",
+        "duration_seconds": 7.119,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 0,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-mcp @ file:///tmp/datasette-mcp-2f12zemt/datasette_mcp-0.4.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a49",
+          "--with",
+          "pytest-asyncio",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-mcp/datasette-1.0a49/runs/20261222T165339Z-gh-51115329790-a1/.pytest-report.json"
+        ]
+      },
+      "passed": true,
+      "outcome": "passed",
+      "counts": {
+        "collected": 55,
+        "passed": 55,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 0
+      },
+      "failing_tests": [],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": "dependency-groups.dev",
+        "dependencies": [
+          "pytest",
+          "pytest-asyncio"
+        ]
+      },
+      "test_inventory": {
+        "pypi_sdist": 1,
+        "release_tag": 1
+      },
+      "warnings": [],
+      "artifacts": {
+        "pytest_output": "results/datasette-mcp/datasette-1.0a49/runs/20261222T165339Z-gh-51115329790-a1/pytest.txt"
+      }
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
         "name": "datasette-media",
         "version": "0.5.1",
         "repository": "simonw/datasette-media",
@@ -46669,6 +47038,96 @@
       ],
       "artifacts": {
         "pytest_output": "results/datasette-media/datasette-1.0a37/runs/20260717T082954Z-gh-29566605171-a1/pytest.txt"
+      },
+      "detail": "uv or pytest exited before producing a JSON test report"
+    },
+    {
+      "schema_version": 1,
+      "runner_version": 2,
+      "package": {
+        "name": "datasette-media",
+        "version": "0.5.1",
+        "repository": "simonw/datasette-media",
+        "source": {
+          "type": "pypi_sdist",
+          "url": "https://files.pythonhosted.org/packages/4c/dd/02b0e307b8ab862d614a758342d76a9edbf9bc13e65a38b70ba17f867d71/datasette-media-0.5.1.tar.gz",
+          "sha256": "fcfea1a6eef9efb0acd02a1ff3f144cf494459c266a94c940497c559547b18cc"
+        },
+        "test_suite": {
+          "type": "github_release_tag",
+          "repository": "simonw/datasette-media",
+          "ref": "0.5.1",
+          "git_sha": "99714794a0ef58e9808f68bf752a8b934591d832"
+        }
+      },
+      "datasette": {
+        "requested_version": "1.0a49",
+        "installed_version": null
+      },
+      "run": {
+        "id": "20261222T165343Z-gh-51115329790-a1",
+        "started_at": "2026-12-22T16:53:43Z",
+        "completed_at": "2026-12-22T16:53:48Z",
+        "duration_seconds": 5.22,
+        "python_version": "3.13",
+        "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+        "pytest_exit_code": 3,
+        "command": [
+          "uv",
+          "run",
+          "--isolated",
+          "--no-project",
+          "--python",
+          "3.13",
+          "--prerelease",
+          "if-necessary",
+          "--no-progress",
+          "--with",
+          "datasette-media @ file:///tmp/datasette-media-z7v1e724/datasette-media-0.5.1.tar.gz",
+          "--with",
+          "pytest",
+          "--with",
+          "pytest-json-report",
+          "--with",
+          "datasette==1.0a49",
+          "pytest",
+          "-vv",
+          "--json-report",
+          "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-media/datasette-1.0a49/runs/20261222T165343Z-gh-51115329790-a1/.pytest-report.json"
+        ]
+      },
+      "passed": false,
+      "outcome": "install_error",
+      "counts": {
+        "collected": 0,
+        "passed": 0,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0,
+        "xpassed": 0,
+        "deselected": 0,
+        "warnings": 0
+      },
+      "failing_tests": [],
+      "error_tests": [],
+      "test_environment": {
+        "package_extra": null,
+        "dependency_source": null,
+        "dependencies": []
+      },
+      "test_inventory": {
+        "pypi_sdist": 0,
+        "release_tag": 2
+      },
+      "warnings": [
+        {
+          "code": "tests_missing_from_sdist",
+          "message": "The exact release tag contains tests, but the PyPI sdist does not."
+        }
+      ],
+      "artifacts": {
+        "pytest_output": "results/datasette-media/datasette-1.0a49/runs/20261222T165343Z-gh-51115329790-a1/pytest.txt"
       },
       "detail": "uv or pytest exited before producing a JSON test report"
     },
