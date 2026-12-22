@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "runner_version": 2,
+  "package": {
+    "name": "datasette-llm-accountant",
+    "version": "0.1a4",
+    "repository": "datasette/datasette-llm-accountant",
+    "source": {
+      "type": "pypi_sdist",
+      "url": "https://files.pythonhosted.org/packages/74/bb/0b91136b559d270c0d70a3e92b5a8cc471dd0eba698b121ca1d5a3a9020a/datasette_llm_accountant-0.1a4.tar.gz",
+      "sha256": "5b4120fd040677c9c6e17c8ab9cdd617584570840d30895725b01318bd96a6b7"
+    },
+    "test_suite": {
+      "type": "github_release_tag",
+      "repository": "datasette/datasette-llm-accountant",
+      "ref": "0.1a4",
+      "git_sha": "77f4dbf348a32195b79c52ce5dc32e2a744cc286"
+    }
+  },
+  "datasette": {
+    "requested_version": "1.0a49",
+    "installed_version": "1.0a49"
+  },
+  "run": {
+    "id": "20261222T090212Z-gh-51017113437-a1",
+    "started_at": "2026-12-22T09:02:12Z",
+    "completed_at": "2026-12-22T09:02:18Z",
+    "duration_seconds": 5.928,
+    "python_version": "3.13",
+    "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+    "pytest_exit_code": 0,
+    "command": [
+      "uv",
+      "run",
+      "--isolated",
+      "--no-project",
+      "--python",
+      "3.13",
+      "--prerelease",
+      "if-necessary",
+      "--no-progress",
+      "--with",
+      "datasette-llm-accountant @ file:///tmp/datasette-llm-accountant-fxx47tfb/datasette_llm_accountant-0.1a4.tar.gz",
+      "--with",
+      "pytest",
+      "--with",
+      "pytest-json-report",
+      "--with",
+      "datasette==1.0a49",
+      "--with",
+      "pytest-asyncio",
+      "--with",
+      "sqlite-utils",
+      "--with",
+      "llm-echo",
+      "--with",
+      "datasette-debug-gotham",
+      "pytest",
+      "-vv",
+      "--json-report",
+      "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-llm-accountant/datasette-1.0a49/runs/20261222T090212Z-gh-51017113437-a1/.pytest-report.json"
+    ]
+  },
+  "passed": true,
+  "outcome": "passed",
+  "counts": {
+    "collected": 25,
+    "passed": 25,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "xfailed": 0,
+    "xpassed": 0,
+    "deselected": 0,
+    "warnings": 0
+  },
+  "failing_tests": [],
+  "error_tests": [],
+  "test_environment": {
+    "package_extra": null,
+    "dependency_source": "dependency-groups.dev",
+    "dependencies": [
+      "pytest",
+      "pytest-asyncio",
+      "sqlite-utils",
+      "llm-echo",
+      "datasette-debug-gotham"
+    ]
+  },
+  "test_inventory": {
+    "pypi_sdist": 3,
+    "release_tag": 3
+  },
+  "warnings": [],
+  "artifacts": {
+    "pytest_output": "results/datasette-llm-accountant/datasette-1.0a49/runs/20261222T090212Z-gh-51017113437-a1/pytest.txt"
+  }
+}

@@ -1,0 +1,37 @@
+Downloading cpython-3.13.18-linux-x86_64-gnu (download) (30.2MiB)
+ Downloaded cpython-3.13.18-linux-x86_64-gnu (download)
+   Building datasette-llm-usage @ file:///tmp/datasette-llm-usage-6o7p5ohz/datasette_llm_usage-0.2a0.tar.gz
+Downloading pydantic-core (2.2MiB)
+Downloading openai (2.7MiB)
+Downloading cryptography (4.7MiB)
+Downloading pip (1.9MiB)
+Downloading pygments (1.2MiB)
+ Downloaded pydantic-core
+ Downloaded pygments
+ Downloaded pip
+ Downloaded cryptography
+ Downloaded openai
+      Built datasette-llm-usage @ file:///tmp/datasette-llm-usage-6o7p5ohz/datasette_llm_usage-0.2a0.tar.gz
+Installed 54 packages in 68ms
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /home/runner/work/_temp/setup-uv-cache/builds-v0/.tmpAnhBhm/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.18', 'Platform': 'Linux-7.0.0-1021-aws-x86_64-with-glibc2.43', 'Packages': {'pytest': '9.2.0', 'pluggy': '1.7.0'}, 'Plugins': {'metadata': '3.1.1', 'anyio': '4.16.0', 'asyncio': '1.5.0', 'json-report': '1.5.0', 'datasette': '1.0a49'}, 'CI': 'true', 'JAVA_HOME': '/usr/lib/jvm/temurin-25-jdk-amd64'}
+rootdir: /tmp/datasette-llm-usage-6o7p5ohz/tagged-source
+configfile: pyproject.toml
+plugins: metadata-3.1.1, anyio-4.16.0, asyncio-1.5.0, json-report-1.5.0, datasette-1.0a49
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collecting ... collected 8 items
+
+tests/test_llm_usage.py::test_tables_created PASSED                      [ 12%]
+tests/test_llm_usage.py::test_counts_usage PASSED                        [ 25%]
+tests/test_llm_usage.py::test_prompt_logging PASSED                      [ 37%]
+tests/test_llm_usage.py::test_no_actor PASSED                            [ 50%]
+tests/test_llm_usage.py::test_counts_usage_for_chain_responses PASSED    [ 62%]
+tests/test_llm_usage.py::test_tool_calls_logged PASSED                   [ 75%]
+tests/test_llm_usage.py::test_simple_prompt_permission_denied PASSED     [ 87%]
+tests/test_llm_usage.py::test_simple_prompt_permission_allowed PASSED    [100%]
+
+--------------------------------- JSON report ----------------------------------
+report saved to: /home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-llm-usage/datasette-1.0a49/runs/20261222T090225Z-gh-51017113437-a1/.pytest-report.json
+============================== 8 passed in 0.26s ===============================

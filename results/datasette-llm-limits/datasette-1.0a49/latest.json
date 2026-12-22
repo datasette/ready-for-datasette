@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "runner_version": 2,
+  "package": {
+    "name": "datasette-llm-limits",
+    "version": "0.1a2",
+    "repository": "datasette/datasette-llm-limits",
+    "source": {
+      "type": "pypi_sdist",
+      "url": "https://files.pythonhosted.org/packages/db/a6/686de4e106c33805cb292c1f29a0583de757a3a823be23ede771d9c6c64f/datasette_llm_limits-0.1a2.tar.gz",
+      "sha256": "eb08f70c87b252c356278b2738dc518d1e38aa1fb48ff990a36e3bfcf27c84fd"
+    },
+    "test_suite": {
+      "type": "github_release_tag",
+      "repository": "datasette/datasette-llm-limits",
+      "ref": "0.1a2",
+      "git_sha": "c083b1d9fa5a714f2ac7942591fc917a3b82f2f1"
+    }
+  },
+  "datasette": {
+    "requested_version": "1.0a49",
+    "installed_version": "1.0a49"
+  },
+  "run": {
+    "id": "20261222T090218Z-gh-51017113437-a1",
+    "started_at": "2026-12-22T09:02:18Z",
+    "completed_at": "2026-12-22T09:02:25Z",
+    "duration_seconds": 7.568,
+    "python_version": "3.13",
+    "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+    "pytest_exit_code": 1,
+    "command": [
+      "uv",
+      "run",
+      "--isolated",
+      "--no-project",
+      "--python",
+      "3.13",
+      "--prerelease",
+      "if-necessary",
+      "--no-progress",
+      "--with",
+      "datasette-llm-limits @ file:///tmp/datasette-llm-limits-xaawu2eq/datasette_llm_limits-0.1a2.tar.gz",
+      "--with",
+      "pytest",
+      "--with",
+      "pytest-json-report",
+      "--with",
+      "datasette==1.0a49",
+      "--with",
+      "pytest-asyncio",
+      "pytest",
+      "-vv",
+      "--json-report",
+      "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-llm-limits/datasette-1.0a49/runs/20261222T090218Z-gh-51017113437-a1/.pytest-report.json"
+    ]
+  },
+  "passed": false,
+  "outcome": "test_failures",
+  "counts": {
+    "collected": 60,
+    "passed": 59,
+    "failed": 1,
+    "errors": 0,
+    "skipped": 0,
+    "xfailed": 0,
+    "xpassed": 0,
+    "deselected": 0,
+    "warnings": 0
+  },
+  "failing_tests": [
+    "tests/test_view.py::test_menu_link_visible_to_authorized_user"
+  ],
+  "error_tests": [],
+  "test_environment": {
+    "package_extra": null,
+    "dependency_source": "dependency-groups.dev",
+    "dependencies": [
+      "pytest",
+      "pytest-asyncio"
+    ]
+  },
+  "test_inventory": {
+    "pypi_sdist": 8,
+    "release_tag": 9
+  },
+  "warnings": [],
+  "artifacts": {
+    "pytest_output": "results/datasette-llm-limits/datasette-1.0a49/runs/20261222T090218Z-gh-51017113437-a1/pytest.txt"
+  }
+}
