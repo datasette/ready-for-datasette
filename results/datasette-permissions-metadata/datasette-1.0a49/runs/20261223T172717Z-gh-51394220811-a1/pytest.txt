@@ -1,0 +1,54 @@
+Downloading cpython-3.13.18-linux-x86_64-gnu (download) (30.2MiB)
+ Downloaded cpython-3.13.18-linux-x86_64-gnu (download)
+   Building datasette-permissions-metadata @ file:///tmp/datasette-permissions-metadata-l82e2l5u/datasette_permissions_metadata-0.1.tar.gz
+Downloading pydantic-core (2.2MiB)
+Downloading pip (1.9MiB)
+Downloading pygments (1.2MiB)
+ Downloaded pydantic-core
+ Downloaded pygments
+ Downloaded pip
+      Built datasette-permissions-metadata @ file:///tmp/datasette-permissions-metadata-l82e2l5u/datasette_permissions_metadata-0.1.tar.gz
+Installed 40 packages in 32ms
+/home/runner/work/_temp/setup-uv-cache/archive-v0/plZnWQdFi47e-Fp-/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /home/runner/work/_temp/setup-uv-cache/builds-v0/.tmpKzqzN9/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.18', 'Platform': 'Linux-7.0.0-1024-azure-x86_64-with-glibc2.43', 'Packages': {'pytest': '9.2.0', 'pluggy': '1.7.0'}, 'Plugins': {'anyio': '4.16.0', 'datasette': '1.0a49', 'metadata': '3.1.1', 'json-report': '1.5.0', 'asyncio': '1.5.0'}, 'CI': 'true', 'JAVA_HOME': '/usr/lib/jvm/temurin-25-jdk-amd64'}
+rootdir: /tmp/datasette-permissions-metadata-l82e2l5u/tagged-source
+configfile: pyproject.toml
+plugins: anyio-4.16.0, datasette-1.0a49, metadata-3.1.1, json-report-1.5.0, asyncio-1.5.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 2 items
+
+tests/test_permissions_metadata.py::test_plugin[False] PASSED            [ 50%]
+tests/test_permissions_metadata.py::test_plugin[True] FAILED             [100%]
+
+=================================== FAILURES ===================================
+______________________________ test_plugin[True] _______________________________
+
+allowed = True
+
+    @pytest.mark.asyncio
+    @pytest.mark.parametrize("allowed", (False, True))
+    async def test_plugin(allowed):
+        metadata = {}
+        if allowed:
+            metadata = {"permissions": {"permissions-debug": {"id": "user"}}}
+        datasette = Datasette(metadata=metadata)
+        cookies = {"ds_actor": datasette.sign({"a": {"id": "user"}}, "actor")}
+        response = await datasette.client.get("/-/permissions", cookies=cookies)
+        if allowed:
+>           assert response.status_code == 200
+E           assert 403 == 200
+E            +  where 403 = <Response [403 Forbidden]>.status_code
+
+tests/test_permissions_metadata.py:15: AssertionError
+--------------------------------- JSON report ----------------------------------
+report saved to: /home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-permissions-metadata/datasette-1.0a49/runs/20261223T172717Z-gh-51394220811-a1/.pytest-report.json
+=========================== short test summary info ============================
+FAILED tests/test_permissions_metadata.py::test_plugin[True] - assert 403 == 200
+ +  where 403 = <Response [403 Forbidden]>.status_code
+========================= 1 failed, 1 passed in 0.17s ==========================
