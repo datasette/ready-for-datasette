@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "runner_version": 2,
+  "package": {
+    "name": "datasette-otel-otlp-exporter",
+    "version": "0.1.0a1",
+    "repository": "datasette/datasette-otel-otlp-exporter",
+    "source": {
+      "type": "pypi_sdist",
+      "url": "https://files.pythonhosted.org/packages/b0/46/5c804e36f20758f35afbc122da0b93177d452ca202ecba8b2bdb92f8025d/datasette_otel_otlp_exporter-0.1.0a1.tar.gz",
+      "sha256": "66f76e60a77af37bd4972e89bbbcdf54579bf69202874c5c397dacf6809df410"
+    },
+    "test_suite": {
+      "type": "github_release_tag",
+      "repository": "datasette/datasette-otel-otlp-exporter",
+      "ref": "0.1.0a1",
+      "git_sha": "d9199479f248cb068c964b7334329f9b3ba903e7"
+    }
+  },
+  "datasette": {
+    "requested_version": "1.0a49",
+    "installed_version": "1.0a49"
+  },
+  "run": {
+    "id": "20261223T023014Z-gh-51228523686-a1",
+    "started_at": "2026-12-23T02:30:14Z",
+    "completed_at": "2026-12-23T02:30:35Z",
+    "duration_seconds": 20.504,
+    "python_version": "3.13",
+    "platform": "Linux-7.0.0-1021-aws-x86_64-with-glibc2.43",
+    "pytest_exit_code": 1,
+    "command": [
+      "uv",
+      "run",
+      "--isolated",
+      "--no-project",
+      "--python",
+      "3.13",
+      "--prerelease",
+      "if-necessary",
+      "--no-progress",
+      "--with",
+      "datasette-otel-otlp-exporter @ file:///tmp/datasette-otel-otlp-exporter-ssgb1vd9/datasette_otel_otlp_exporter-0.1.0a1.tar.gz",
+      "--with",
+      "pytest",
+      "--with",
+      "pytest-json-report",
+      "--with",
+      "datasette==1.0a49",
+      "--with",
+      "pytest-asyncio",
+      "--with",
+      "opentelemetry-proto",
+      "--with",
+      "ruff>=0.16.8",
+      "--with",
+      "ty>=0.0.84",
+      "pytest",
+      "-vv",
+      "--json-report",
+      "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-otel-otlp-exporter/datasette-1.0a49/runs/20261223T023014Z-gh-51228523686-a1/.pytest-report.json"
+    ]
+  },
+  "passed": false,
+  "outcome": "test_failures",
+  "counts": {
+    "collected": 40,
+    "passed": 36,
+    "failed": 3,
+    "errors": 0,
+    "skipped": 1,
+    "xfailed": 0,
+    "xpassed": 0,
+    "deselected": 0,
+    "warnings": 0
+  },
+  "failing_tests": [
+    "tests/test_presets.py::test_explicit_endpoint_beats_preset_headers_survive",
+    "tests/test_presets.py::test_explicit_headers_merge_over_preset",
+    "tests/test_presets.py::test_preset_configures_the_exporter"
+  ],
+  "error_tests": [],
+  "test_environment": {
+    "package_extra": null,
+    "dependency_source": "dependency-groups.dev",
+    "dependencies": [
+      "pytest",
+      "pytest-asyncio",
+      "opentelemetry-proto",
+      "ruff>=0.16.8",
+      "ty>=0.0.84"
+    ]
+  },
+  "test_inventory": {
+    "pypi_sdist": 5,
+    "release_tag": 6
+  },
+  "warnings": [],
+  "artifacts": {
+    "pytest_output": "results/datasette-otel-otlp-exporter/datasette-1.0a49/runs/20261223T023014Z-gh-51228523686-a1/pytest.txt"
+  }
+}
