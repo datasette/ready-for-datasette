@@ -831,8 +831,8 @@
     "name": "datasette-export-database",
     "github_repo": "datasette/datasette-export-database",
     "metadata_file": "pyproject.toml",
-    "metadata_sha256": "4ea04068c9df0c09eab1bc60b4105294a75a8d1438d841071c8346095474919b",
-    "metadata_etag": "\"501fa5d1416f832731e99dab3e3cd8ab8ad5a890c921f0937fdc79e063c31c60\"",
+    "metadata_sha256": "aeb37e8a601e4216d1c30533aff880460bfa358eae5e01a75bb35fd66fe52b9d",
+    "metadata_etag": "\"de8e0714183cb8ec2c0741a64f37edb010b737987a10aa30f118fc485ffa9b8a\"",
     "latest_version": "0.2.1",
     "latest_version_published_at": "2024-03-16T00:50:48Z"
   },
