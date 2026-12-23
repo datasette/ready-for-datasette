@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "runner_version": 2,
+  "package": {
+    "name": "datasette-packages",
+    "version": "0.3",
+    "repository": "simonw/datasette-packages",
+    "source": {
+      "type": "pypi_sdist",
+      "url": "https://files.pythonhosted.org/packages/5c/bf/b907eb51597d71497f2e9fccbc7eff4860da4bfd4f6a420d7ba21c51341b/datasette_packages-0.3.tar.gz",
+      "sha256": "07c610a95b7204bbeb04c8f7ebb3863399d2cadce11dd5a41c07e5bcb204948c"
+    },
+    "test_suite": {
+      "type": "github_release_tag",
+      "repository": "simonw/datasette-packages",
+      "ref": "0.3",
+      "git_sha": "953e0e636d5e6ceb3875fd92c8d23f7a8358c341"
+    }
+  },
+  "datasette": {
+    "requested_version": "1.0a49",
+    "installed_version": "1.0a49"
+  },
+  "run": {
+    "id": "20261223T101628Z-gh-51307146880-a1",
+    "started_at": "2026-12-23T10:16:28Z",
+    "completed_at": "2026-12-23T10:16:33Z",
+    "duration_seconds": 5.523,
+    "python_version": "3.13",
+    "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+    "pytest_exit_code": 1,
+    "command": [
+      "uv",
+      "run",
+      "--isolated",
+      "--no-project",
+      "--python",
+      "3.13",
+      "--prerelease",
+      "if-necessary",
+      "--no-progress",
+      "--with",
+      "datasette-packages @ file:///tmp/datasette-packages-j538dmv1/datasette_packages-0.3.tar.gz",
+      "--with",
+      "pytest",
+      "--with",
+      "pytest-json-report",
+      "--with",
+      "datasette==1.0a49",
+      "--with",
+      "pytest-asyncio>=1.0",
+      "--with",
+      "datasette-graphql>=2.1",
+      "pytest",
+      "-vv",
+      "--json-report",
+      "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-packages/datasette-1.0a49/runs/20261223T101628Z-gh-51307146880-a1/.pytest-report.json"
+    ]
+  },
+  "passed": false,
+  "outcome": "test_failures",
+  "counts": {
+    "collected": 6,
+    "passed": 5,
+    "failed": 1,
+    "errors": 0,
+    "skipped": 0,
+    "xfailed": 0,
+    "xpassed": 0,
+    "deselected": 0,
+    "warnings": 0
+  },
+  "failing_tests": [
+    "tests/test_packages.py::test_graphql"
+  ],
+  "error_tests": [],
+  "test_environment": {
+    "package_extra": null,
+    "dependency_source": "dependency-groups.dev",
+    "dependencies": [
+      "pytest>=9.0",
+      "pytest-asyncio>=1.0",
+      "datasette-graphql>=2.1"
+    ]
+  },
+  "test_inventory": {
+    "pypi_sdist": 0,
+    "release_tag": 1
+  },
+  "warnings": [
+    {
+      "code": "tests_missing_from_sdist",
+      "message": "The exact release tag contains tests, but the PyPI sdist does not."
+    }
+  ],
+  "artifacts": {
+    "pytest_output": "results/datasette-packages/datasette-1.0a49/runs/20261223T101628Z-gh-51307146880-a1/pytest.txt"
+  }
+}

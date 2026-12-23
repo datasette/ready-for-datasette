@@ -1,0 +1,201 @@
+Downloading cpython-3.13.18-linux-x86_64-gnu (download) (30.2MiB)
+ Downloaded cpython-3.13.18-linux-x86_64-gnu (download)
+   Building datasette-otel-viewer @ file:///tmp/datasette-otel-viewer-l54eagod/datasette_otel_viewer-0.1.0a1.tar.gz
+Downloading pip (1.9MiB)
+Downloading ty (16.9MiB)
+Downloading pygments (1.2MiB)
+Downloading pydantic-core (2.2MiB)
+Downloading ruff (10.2MiB)
+ Downloaded pygments
+ Downloaded pydantic-core
+ Downloaded pip
+ Downloaded ruff
+ Downloaded ty
+      Built datasette-otel-viewer @ file:///tmp/datasette-otel-viewer-l54eagod/datasette_otel_viewer-0.1.0a1.tar.gz
+Installed 53 packages in 48ms
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /home/runner/work/_temp/setup-uv-cache/builds-v0/.tmpS6dCKr/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.18', 'Platform': 'Linux-7.0.0-1024-azure-x86_64-with-glibc2.43', 'Packages': {'pytest': '9.2.0', 'pluggy': '1.7.0'}, 'Plugins': {'anyio': '4.16.0', 'datasette': '1.0a49', 'metadata': '3.1.1', 'json-report': '1.5.0', 'asyncio': '1.5.0'}, 'CI': 'true', 'JAVA_HOME': '/usr/lib/jvm/temurin-25-jdk-amd64'}
+rootdir: /tmp/datasette-otel-viewer-l54eagod/tagged-source
+configfile: pyproject.toml
+plugins: anyio-4.16.0, datasette-1.0a49, metadata-3.1.1, json-report-1.5.0, asyncio-1.5.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collecting ... collected 137 items
+
+tests/test_config.py::test_defaults PASSED                               [  0%]
+tests/test_config.py::test_every_field_is_documented PASSED              [  1%]
+tests/test_config.py::test_rejects[bad0] PASSED                          [  2%]
+tests/test_config.py::test_rejects[bad1] PASSED                          [  2%]
+tests/test_config.py::test_rejects[bad2] PASSED                          [  3%]
+tests/test_config.py::test_rejects[bad3] PASSED                          [  4%]
+tests/test_config.py::test_rejects[bad4] PASSED                          [  5%]
+tests/test_config.py::test_typo_fails_startup PASSED                     [  5%]
+tests/test_crumbs.py::test_every_section_sits_under_the_viewer_root PASSED [  6%]
+tests/test_crumbs.py::test_a_detail_page_keeps_its_section PASSED        [  7%]
+tests/test_http_summary.py::test_percentiles_are_exact_over_the_matching_requests PASSED [  8%]
+tests/test_http_summary.py::test_endpoints_group_by_method_and_route PASSED [  8%]
+tests/test_http_summary.py::test_http_filters PASSED                     [  9%]
+tests/test_http_summary.py::test_the_trace_list_takes_the_same_filters PASSED [ 10%]
+tests/test_http_summary.py::test_page_renders_and_is_gated PASSED        [ 10%]
+tests/test_index_page.py::test_index_renders_counts_and_links PASSED     [ 11%]
+tests/test_index_page.py::test_index_trailing_slash PASSED               [ 12%]
+tests/test_index_page.py::test_index_empty_store PASSED                  [ 13%]
+tests/test_index_page.py::test_index_private_by_default PASSED           [ 13%]
+tests/test_metrics_api.py::test_list_metrics_shape PASSED                [ 14%]
+tests/test_metrics_api.py::test_list_metrics_service_filter PASSED       [ 15%]
+tests/test_metrics_api.py::test_query_403_without_viewer PASSED          [ 16%]
+tests/test_metrics_api.py::test_query_404_unknown_metric PASSED          [ 16%]
+tests/test_metrics_api.py::test_query_validation[body0] PASSED           [ 17%]
+tests/test_metrics_api.py::test_query_validation[body1] PASSED           [ 18%]
+tests/test_metrics_api.py::test_query_validation[body2] PASSED           [ 18%]
+tests/test_metrics_api.py::test_query_validation[body3] PASSED           [ 19%]
+tests/test_metrics_api.py::test_gauge_bucketing_last_wins PASSED         [ 20%]
+tests/test_metrics_api.py::test_gauge_group_by_merges_with_avg PASSED    [ 21%]
+tests/test_metrics_api.py::test_sum_group_by_sums PASSED                 [ 21%]
+tests/test_metrics_api.py::test_cumulative_counter_reset_shows_raw_values PASSED [ 22%]
+tests/test_metrics_api.py::test_service_filter_and_series_metadata PASSED [ 23%]
+tests/test_metrics_api.py::test_query_time_range_excludes_outside_points PASSED [ 24%]
+tests/test_metrics_api.py::test_cumulative_histogram_becomes_deltas PASSED [ 24%]
+tests/test_metrics_api.py::test_delta_histogram_passes_through PASSED    [ 25%]
+tests/test_metrics_api.py::test_histogram_percentiles PASSED             [ 26%]
+tests/test_metrics_api.py::test_mixed_bounds_reported_as_none PASSED     [ 27%]
+tests/test_metrics_api.py::test_truncated_flag PASSED                    [ 27%]
+tests/test_metrics_api.py::test_openapi_document_lists_routes PASSED     [ 28%]
+tests/test_metrics_math.py::test_bucket_start_aligns_to_epoch_grid PASSED [ 29%]
+tests/test_metrics_math.py::test_series_key_full_partial_none PASSED     [ 29%]
+tests/test_metrics_math.py::test_counter_increment PASSED                [ 30%]
+tests/test_metrics_math.py::test_rate_basic_and_reset PASSED             [ 31%]
+tests/test_metrics_math.py::test_rate_zero_dt PASSED                     [ 32%]
+tests/test_metrics_math.py::test_histogram_delta PASSED                  [ 32%]
+tests/test_metrics_math.py::test_histogram_delta_reset_returns_cur PASSED [ 33%]
+tests/test_metrics_math.py::test_histogram_delta_bounds_changed_returns_cur PASSED [ 34%]
+tests/test_metrics_math.py::test_histogram_delta_first_point_returns_cur PASSED [ 35%]
+tests/test_metrics_math.py::test_merge_histograms PASSED                 [ 35%]
+tests/test_metrics_math.py::test_merge_histograms_empty PASSED           [ 36%]
+tests/test_metrics_math.py::test_percentile_known_distribution PASSED    [ 37%]
+tests/test_metrics_math.py::test_percentile_first_bucket_uses_zero_or_min PASSED [ 37%]
+tests/test_metrics_math.py::test_percentile_overflow_bucket PASSED       [ 38%]
+tests/test_metrics_math.py::test_percentile_empty PASSED                 [ 39%]
+tests/test_metrics_math.py::test_percentile_datasette_duration_buckets PASSED [ 40%]
+tests/test_metrics_math.py::test_last_per_bucket PASSED                  [ 40%]
+tests/test_metrics_math.py::test_aggregate_numbers PASSED                [ 41%]
+tests/test_metrics_pages.py::test_list_page_renders_with_page_data PASSED [ 42%]
+tests/test_metrics_pages.py::test_detail_page_renders PASSED             [ 43%]
+tests/test_metrics_pages.py::test_detail_404 PASSED                      [ 43%]
+tests/test_metrics_pages.py::test_pages_private_by_default PASSED        [ 44%]
+tests/test_metrics_pages.py::test_root_actor_allowed PASSED              [ 45%]
+tests/test_metrics_pages.py::test_page_data_models_exported PASSED       [ 45%]
+tests/test_metrics_store.py::test_schema_creates_metrics_tables PASSED   [ 46%]
+tests/test_metrics_store.py::test_schema_is_idempotent PASSED            [ 47%]
+tests/test_metrics_store.py::test_insert_metrics_upserts_definition_and_appends_points PASSED [ 48%]
+tests/test_metrics_store.py::test_insert_missing_columns_are_null PASSED [ 48%]
+tests/test_metrics_store.py::test_age_prune_deletes_old_points_only PASSED [ 49%]
+tests/test_metrics_store.py::test_size_cap_keeps_newest_points PASSED    [ 50%]
+tests/test_metrics_store.py::test_orphan_metric_rows_removed PASSED      [ 51%]
+tests/test_metrics_store.py::test_metrics_prune_does_not_touch_spans_and_vice_versa PASSED [ 51%]
+tests/test_metrics_store.py::test_prune_throttle_shared PASSED           [ 52%]
+tests/test_retention.py::test_age_prune_deletes_whole_traces PASSED      [ 53%]
+tests/test_retention.py::test_size_prune_keeps_newest_whole_traces PASSED [ 54%]
+tests/test_retention.py::test_prune_is_throttled PASSED                  [ 54%]
+tests/test_selfmetrics.py::test_owner_mode_at_import PASSED              [ 55%]
+tests/test_selfmetrics.py::test_resource_shared_with_tracer PASSED       [ 56%]
+tests/test_selfmetrics.py::test_request_metrics_land_in_store PASSED     [ 56%]
+tests/test_selfmetrics.py::test_otel_namespace_points_filtered PASSED    [ 57%]
+tests/test_selfmetrics.py::test_gauges_collected PASSED                  [ 58%]
+tests/test_selfmetrics.py::test_growth_without_activity_is_bounded PASSED [ 59%]
+tests/test_selfmetrics.py::test_self_metrics_false_stores_nothing PASSED [ 59%]
+tests/test_selfmetrics.py::test_attaches_to_foreign_sdk_provider PASSED  [ 60%]
+tests/test_selfmetrics.py::test_attached_mode_respects_self_metrics_false PASSED [ 61%]
+tests/test_selfmetrics.py::test_repeated_install_attaches_one_reader PASSED [ 62%]
+tests/test_selfmetrics.py::test_non_sdk_provider_still_disables PASSED   [ 62%]
+tests/test_selfmetrics.py::test_provider_without_add_metric_reader_falls_back PASSED [ 63%]
+tests/test_selfmetrics.py::test_add_metric_reader_helper PASSED          [ 64%]
+tests/test_selfmetrics.py::test_add_metric_reader_declines_when_attached PASSED [ 64%]
+tests/test_selfmetrics.py::test_sdk_metrics_to_rows_matches_store_columns PASSED [ 65%]
+tests/test_selfmetrics.py::test_export_before_arm_is_buffered PASSED     [ 66%]
+tests/test_selfsource.py::test_request_spans_land_in_store PASSED        [ 67%]
+tests/test_selfsource.py::test_creation_time_attributes_are_stored PASSED [ 67%]
+tests/test_selfsource.py::test_writer_task_stores_spans PASSED           [ 68%]
+tests/test_selfsource.py::test_shutdown_writes_what_is_buffered PASSED   [ 69%]
+tests/test_selfsource.py::test_no_feedback_loop PASSED                   [ 70%]
+tests/test_selfsource.py::test_self_traces_false_stores_nothing PASSED   [ 70%]
+tests/test_selfsource.py::test_foreign_provider_disables_self_mode PASSED [ 71%]
+tests/test_selfsource.py::test_span_to_row_matches_store_columns PASSED  [ 72%]
+tests/test_spans_page.py::test_scope_separates_a_plugins_spans_from_datasettes PASSED [ 72%]
+tests/test_spans_page.py::test_nesting_filter_and_trace_counts PASSED    [ 73%]
+tests/test_spans_page.py::test_split_by_attribute PASSED                 [ 74%]
+tests/test_spans_page.py::test_page_renders_and_is_gated PASSED          [ 75%]
+tests/test_spans_page.py::test_a_catalogue_row_opens_the_spans_behind_it PASSED [ 75%]
+tests/test_spans_page.py::test_span_list_pages_and_sorts_in_sql PASSED   [ 76%]
+tests/test_spans_page.py::test_split_value_and_statement_pin_a_row PASSED [ 77%]
+tests/test_spans_page.py::test_highlight_opens_the_page_holding_that_span PASSED [ 78%]
+tests/test_spans_page.py::test_span_list_page_renders_and_is_gated PASSED [ 78%]
+tests/test_spans_page.py::test_a_store_too_slow_to_summarise_is_503_not_500 PASSED [ 79%]
+tests/test_spans_page.py::test_the_list_charts_every_matching_span PASSED [ 80%]
+tests/test_sql_summary.py::test_percentiles_and_total_over_every_run PASSED [ 81%]
+tests/test_sql_summary.py::test_statements_group_per_database_and_include_callbacks PASSED [ 81%]
+tests/test_sql_summary.py::test_filters PASSED                           [ 82%]
+tests/test_sql_summary.py::test_read_write_split PASSED                  [ 83%]
+tests/test_sql_summary.py::test_page_renders_and_is_gated PASSED         [ 83%]
+tests/test_viewer_permissions.py::test_viewer_list_and_waterfall PASSED  [ 84%]
+tests/test_viewer_permissions.py::test_json_api_matches_page_data PASSED [ 85%]
+tests/test_viewer_permissions.py::test_json_api_filters_and_validates PASSED [ 86%]
+tests/test_viewer_permissions.py::test_sorting_happens_in_sql_over_the_whole_table PASSED [ 86%]
+tests/test_viewer_permissions.py::test_paging_walks_every_trace_once PASSED [ 87%]
+tests/test_viewer_permissions.py::test_page_url_carries_the_query PASSED [ 88%]
+tests/test_viewer_permissions.py::test_root_kinds_bucket_traces_by_what_started_them PASSED [ 89%]
+tests/test_viewer_permissions.py::test_root_filter_from_the_page_url PASSED [ 89%]
+tests/test_viewer_permissions.py::test_self_stored_trace_round_trips PASSED [ 90%]
+tests/test_viewer_permissions.py::test_http_roots_show_path_not_route_pattern PASSED [ 91%]
+tests/test_viewer_permissions.py::test_non_http_roots_fall_back_to_span_name PASSED [ 91%]
+tests/test_viewer_permissions.py::test_viewer_private_by_default PASSED  [ 92%]
+tests/test_viewer_permissions.py::test_menu_link_follows_the_viewer_permission FAILED [ 93%]
+tests/test_viewer_permissions.py::test_raw_tables_denied_anonymously_even_with_public_viewer PASSED [ 94%]
+tests/test_viewer_permissions.py::test_config_grant_by_actor_id PASSED   [ 94%]
+tests/test_viewer_permissions.py::test_root_actor_sees_everything PASSED [ 95%]
+tests/test_viewer_permissions.py::test_metric_tables_denied_anonymously_even_with_public_viewer PASSED [ 96%]
+tests/test_viewer_permissions.py::test_root_sees_metric_tables PASSED    [ 97%]
+tests/test_viewer_permissions.py::test_other_databases_unaffected PASSED [ 97%]
+tests/test_viewer_permissions.py::test_no_ingest_routes PASSED           [ 98%]
+tests/test_viewer_permissions.py::test_built_manifest_serves_hashed_assets PASSED [ 99%]
+tests/test_viewer_permissions.py::test_trace_rows_carry_the_root_span_identity PASSED [100%]
+
+=================================== FAILURES ===================================
+_________________ test_menu_link_follows_the_viewer_permission _________________
+
+make_ds = <function make_ds.<locals>._make at 0x7f00c5eef4c0>
+
+    @pytest.mark.asyncio
+    async def test_menu_link_follows_the_viewer_permission(make_ds):
+        """The one entry this plugin adds to Datasette's own menu. It is gated
+        like the pages: an actor who would only get the 403 is never shown it."""
+        from datasette_otel_viewer import menu_links
+    
+        async def links(ds, actor=None):
+            return await menu_links(datasette=ds, actor=actor)()
+    
+        private = await make_ds()
+        assert await links(private) == []
+        assert await links(private, {"id": "lois"}) == []
+    
+        public = await make_ds(public_viewer=True)
+        assert await links(public) == [{"href": "/-/otel", "label": "OpenTelemetry"}]
+    
+        granted = await make_ds(permissions={"datasette-otel-viewer": {"id": "clark"}})
+        assert await links(granted, {"id": "clark"})
+        assert await links(granted, {"id": "lois"}) == []
+    
+        # ...and it reaches the rendered page, not just the hook.
+        page = await public.client.get("/")
+>       assert '<a href="/-/otel">OpenTelemetry</a>' in page.text
+E       assert '<a href="/-/otel">OpenTelemetry</a>' in '<!DOCTYPE html>\n<html lang="en">\n<head>\n    <title>Datasette: _memory</title>\n    <link rel="stylesheet" href="/-/static/app.css?_hash=8e29c109fa78">\n    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">\n\n<script>window.datasetteVersion = \'1.0a49\';\nwindow.datasetteRecentContext = {"actor": null, "base": "/"};</script>\n<script src="/-/static/recent.js?_hash=f659b325d17f" defer></script>\n<script src="/-/static/modal.js?_hash=13e02645790e" defer></script>\n<script src="/-/static/copy-button.js?_hash=d78005e03e5d" defer></script>\n<script src="/-/static/menus.js?_hash=4b6d092d1d83" defer></script>\n<script src="/-/static/datasette-manager.js?_hash=b3990b4a4160" defer></script>\n<link rel="alternate" type="application/json+datasette" href="http://localhost/.json">\n\n</head>\n<body class="index">\n\n<div class="not-footer">\n<header class="hd app-header"><nav>\n  \n  \n    <p class="crumbs">\n      \n        <a href="/">home</a>\n        \n      \n    </p>\n  \n\n        \n    <details class="nav-menu" data-datasette-menu>\n        <summary aria-haspopup="menu" aria-expanded="false" aria-controls="app-menu-panel"><svg aria-labelledby="nav-menu-svg-title" role="img"\n            fill="currentColor" stroke="currentColor" xmlns="http://www.w3.org/2000/svg"\n            viewBox="0 0 16 16" width="16" height="16">\n                <title id="nav-menu-svg-title">Menu</title>\n                <path fill-rule="evenodd" d="M1 2.75A.75.75 0 011.75 2h12.5a.75.75 0 110 1.5H1.75A.75.75 0 011 2.75zm0 5A.75.75 0 011.75 7h12.5a.75.75 0 110 1.5H1.75A.75.75 0 011 7.75zM1.75 12a.75.75 0 100 1.5h12.5a.75.75 0 100-1.5H1.75z"></path>\n        </svg></summary>\n        <div class="nav-menu-inner datasette-menu" id="app-menu-panel" role="menu" aria-label="App menu">\n            \n            <ul role="none">\n                <li role="none"><button type="button" class="button-as-link" role="menuitem" data-navigation-search-open aria-haspopup="dialog" aria-expanded="false" aria-keyshortcuts="/">Jump to... <kbd class="keyboard-shortcut" aria-hidden="true" title="Keyboard shortcut: press / to open Jump to">/</kbd></button></li>\n                \n                <li role="none"><a href="/-/otel" role="menuitem">OpenTelemetry</a></li>\n                \n            </ul>\n            \n        </div>\n    </details>\n    \n</nav></header>\n\n\n\n    \n\n\n\n<section class="content">\n\n\n<div class="homepage" data-homepage>\n<header class="homepage-header">\n    <h1>Datasette</h1>\n    \n    \n</header>\n\n\n\n\n\n\n\n<p class="homepage-summary"><span class="homepage-summary-database">Database: <a href="/_memory">_memory</a></span><span>0 tables</span></p>\n\n<form class="homepage-search" action="/" method="get" role="search" data-homepage-search>\n    <label for="homepage-search-input" class="visually-hidden">Search tables, views, queries and columns</label>\n    <svg class="homepage-search-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>\n    <input id="homepage-search-input" type="search" name="q" value="" placeholder="Search tables, views, queries and columns" autocomplete="off">\n    \n    <button type="submit" class="homepage-search-button">Search</button>\n</form>\n\n<div class="homepage-sections" data-homepage-sections></div>\n\n<section class="homepage-recent" aria-labelledby="homepage-recent-heading" data-homepage-recent hidden>\n    <div class="homepage-recent-header">\n        <h2 id="homepage-recent-heading">Recently visited</h2>\n        <button type="button" class="button-as-link homepage-recent-clear" data-homepage-recent-clear>Clear</button>\n    </div>\n    <ul class="recent-list" data-homepage-recent-list></ul>\n</section>\n\n<div class="homepage-results" data-homepage-results aria-live="polite">\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<section class="homepage-tables" id="tables" aria-labelledby="homepage-tables-heading">\n    <h2 id="homepage-tables-heading">\n        Tables\n    </h2>\n    \n    <p class="homepage-empty">No tables yet.</p>\n    \n\n    \n</section>\n\n\n\n\n\n</div>\n</div>\n\n<script src="/-/static/homepage.js?_hash=c57b17e1378d" defer></script>\n<script src="/-/static/catalog-cards.js?_hash=96527180c53c" defer></script>\n\n</section>\n</div>\n<footer class="ft">Powered by <a href="https://datasette.io/" title="Datasette v1.0a49">Datasette</a>\n\n</footer>\n\n\n\n<!-- Templates considered: *index.html -->\n<script src="/-/static/navigation-search.js?_hash=7c2b74feb65c" defer></script>\n<navigation-search url="/-/jump"></navigation-search>\n</body>\n</html>'
+E        +  where '<!DOCTYPE html>\n<html lang="en">\n<head>\n    <title>Datasette: _memory</title>\n    <link rel="stylesheet" href="/-/static/app.css?_hash=8e29c109fa78">\n    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">\n\n<script>window.datasetteVersion = \'1.0a49\';\nwindow.datasetteRecentContext = {"actor": null, "base": "/"};</script>\n<script src="/-/static/recent.js?_hash=f659b325d17f" defer></script>\n<script src="/-/static/modal.js?_hash=13e02645790e" defer></script>\n<script src="/-/static/copy-button.js?_hash=d78005e03e5d" defer></script>\n<script src="/-/static/menus.js?_hash=4b6d092d1d83" defer></script>\n<script src="/-/static/datasette-manager.js?_hash=b3990b4a4160" defer></script>\n<link rel="alternate" type="application/json+datasette" href="http://localhost/.json">\n\n</head>\n<body class="index">\n\n<div class="not-footer">\n<header class="hd app-header"><nav>\n  \n  \n    <p class="crumbs">\n      \n        <a href="/">home</a>\n        \n      \n    </p>\n  \n\n        \n    <details class="nav-menu" data-datasette-menu>\n        <summary aria-haspopup="menu" aria-expanded="false" aria-controls="app-menu-panel"><svg aria-labelledby="nav-menu-svg-title" role="img"\n            fill="currentColor" stroke="currentColor" xmlns="http://www.w3.org/2000/svg"\n            viewBox="0 0 16 16" width="16" height="16">\n                <title id="nav-menu-svg-title">Menu</title>\n                <path fill-rule="evenodd" d="M1 2.75A.75.75 0 011.75 2h12.5a.75.75 0 110 1.5H1.75A.75.75 0 011 2.75zm0 5A.75.75 0 011.75 7h12.5a.75.75 0 110 1.5H1.75A.75.75 0 011 7.75zM1.75 12a.75.75 0 100 1.5h12.5a.75.75 0 100-1.5H1.75z"></path>\n        </svg></summary>\n        <div class="nav-menu-inner datasette-menu" id="app-menu-panel" role="menu" aria-label="App menu">\n            \n            <ul role="none">\n                <li role="none"><button type="button" class="button-as-link" role="menuitem" data-navigation-search-open aria-haspopup="dialog" aria-expanded="false" aria-keyshortcuts="/">Jump to... <kbd class="keyboard-shortcut" aria-hidden="true" title="Keyboard shortcut: press / to open Jump to">/</kbd></button></li>\n                \n                <li role="none"><a href="/-/otel" role="menuitem">OpenTelemetry</a></li>\n                \n            </ul>\n            \n        </div>\n    </details>\n    \n</nav></header>\n\n\n\n    \n\n\n\n<section class="content">\n\n\n<div class="homepage" data-homepage>\n<header class="homepage-header">\n    <h1>Datasette</h1>\n    \n    \n</header>\n\n\n\n\n\n\n\n<p class="homepage-summary"><span class="homepage-summary-database">Database: <a href="/_memory">_memory</a></span><span>0 tables</span></p>\n\n<form class="homepage-search" action="/" method="get" role="search" data-homepage-search>\n    <label for="homepage-search-input" class="visually-hidden">Search tables, views, queries and columns</label>\n    <svg class="homepage-search-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>\n    <input id="homepage-search-input" type="search" name="q" value="" placeholder="Search tables, views, queries and columns" autocomplete="off">\n    \n    <button type="submit" class="homepage-search-button">Search</button>\n</form>\n\n<div class="homepage-sections" data-homepage-sections></div>\n\n<section class="homepage-recent" aria-labelledby="homepage-recent-heading" data-homepage-recent hidden>\n    <div class="homepage-recent-header">\n        <h2 id="homepage-recent-heading">Recently visited</h2>\n        <button type="button" class="button-as-link homepage-recent-clear" data-homepage-recent-clear>Clear</button>\n    </div>\n    <ul class="recent-list" data-homepage-recent-list></ul>\n</section>\n\n<div class="homepage-results" data-homepage-results aria-live="polite">\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<section class="homepage-tables" id="tables" aria-labelledby="homepage-tables-heading">\n    <h2 id="homepage-tables-heading">\n        Tables\n    </h2>\n    \n    <p class="homepage-empty">No tables yet.</p>\n    \n\n    \n</section>\n\n\n\n\n\n</div>\n</div>\n\n<script src="/-/static/homepage.js?_hash=c57b17e1378d" defer></script>\n<script src="/-/static/catalog-cards.js?_hash=96527180c53c" defer></script>\n\n</section>\n</div>\n<footer class="ft">Powered by <a href="https://datasette.io/" title="Datasette v1.0a49">Datasette</a>\n\n</footer>\n\n\n\n<!-- Templates considered: *index.html -->\n<script src="/-/static/navigation-search.js?_hash=7c2b74feb65c" defer></script>\n<navigation-search url="/-/jump"></navigation-search>\n</body>\n</html>' = <Response [200 OK]>.text
+
+tests/test_viewer_permissions.py:358: AssertionError
+--------------------------------- JSON report ----------------------------------
+report saved to: /home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-otel-viewer/datasette-1.0a49/runs/20261223T101627Z-gh-51307146880-a1/.pytest-report.json
+=========================== short test summary info ============================
+FAILED tests/test_viewer_permissions.py::test_menu_link_follows_the_viewer_permission - assert '<a href="/-/otel">OpenTelemetry</a>' in '<!DOCTYPE html>\n<html lang="en">\n<head>\n    <title>Datasette: _memory</title>\n    <link rel="stylesheet" href="/-/static/app.css?_hash=8e29c109fa78">\n    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">\n\n<script>window.datasetteVersion = \'1.0a49\';\nwindow.datasetteRecentContext = {"actor": null, "base": "/"};</script>\n<script src="/-/static/recent.js?_hash=f659b325d17f" defer></script>\n<script src="/-/static/modal.js?_hash=13e02645790e" defer></script>\n<script src="/-/static/copy-button.js?_hash=d78005e03e5d" defer></script>\n<script src="/-/static/menus.js?_hash=4b6d092d1d83" defer></script>\n<script src="/-/static/datasette-manager.js?_hash=b3990b4a4160" defer></script>\n<link rel="alternate" type="application/json+datasette" href="http://localhost/.json">\n\n</head>\n<body class="index">\n\n<div class="not-footer">\n<header class="hd app-header"><nav>\n  \n  \n    <p class="crumbs">\n      \n        <a href="/">home</a>\n        \n      \n    </p>\n  \n\n        \n    <details class="nav-menu" data-datasette-menu>\n        <summary aria-haspopup="menu" aria-expanded="false" aria-controls="app-menu-panel"><svg aria-labelledby="nav-menu-svg-title" role="img"\n            fill="currentColor" stroke="currentColor" xmlns="http://www.w3.org/2000/svg"\n            viewBox="0 0 16 16" width="16" height="16">\n                <title id="nav-menu-svg-title">Menu</title>\n                <path fill-rule="evenodd" d="M1 2.75A.75.75 0 011.75 2h12.5a.75.75 0 110 1.5H1.75A.75.75 0 011 2.75zm0 5A.75.75 0 011.75 7h12.5a.75.75 0 110 1.5H1.75A.75.75 0 011 7.75zM1.75 12a.75.75 0 100 1.5h12.5a.75.75 0 100-1.5H1.75z"></path>\n        </svg></summary>\n        <div class="nav-menu-inner datasette-menu" id="app-menu-panel" role="menu" aria-label="App menu">\n            \n            <ul role="none">\n                <li role="none"><button type="button" class="button-as-link" role="menuitem" data-navigation-search-open aria-haspopup="dialog" aria-expanded="false" aria-keyshortcuts="/">Jump to... <kbd class="keyboard-shortcut" aria-hidden="true" title="Keyboard shortcut: press / to open Jump to">/</kbd></button></li>\n                \n                <li role="none"><a href="/-/otel" role="menuitem">OpenTelemetry</a></li>\n                \n            </ul>\n            \n        </div>\n    </details>\n    \n</nav></header>\n\n\n\n    \n\n\n\n<section class="content">\n\n\n<div class="homepage" data-homepage>\n<header class="homepage-header">\n    <h1>Datasette</h1>\n    \n    \n</header>\n\n\n\n\n\n\n\n<p class="homepage-summary"><span class="homepage-summary-database">Database: <a href="/_memory">_memory</a></span><span>0 tables</span></p>\n\n<form class="homepage-search" action="/" method="get" role="search" data-homepage-search>\n    <label for="homepage-search-input" class="visually-hidden">Search tables, views, queries and columns</label>\n    <svg class="homepage-search-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>\n    <input id="homepage-search-input" type="search" name="q" value="" placeholder="Search tables, views, queries and columns" autocomplete="off">\n    \n    <button type="submit" class="homepage-search-button">Search</button>\n</form>\n\n<div class="homepage-sections" data-homepage-sections></div>\n\n<section class="homepage-recent" aria-labelledby="homepage-recent-heading" data-homepage-recent hidden>\n    <div class="homepage-recent-header">\n        <h2 id="homepage-recent-heading">Recently visited</h2>\n        <button type="button" class="button-as-link homepage-recent-clear" data-homepage-recent-clear>Clear</button>\n    </div>\n    <ul class="recent-list" data-homepage-recent-list></ul>\n</section>\n\n<div class="homepage-results" data-homepage-results aria-live="polite">\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<section class="homepage-tables" id="tables" aria-labelledby="homepage-tables-heading">\n    <h2 id="homepage-tables-heading">\n        Tables\n    </h2>\n    \n    <p class="homepage-empty">No tables yet.</p>\n    \n\n    \n</section>\n\n\n\n\n\n</div>\n</div>\n\n<script src="/-/static/homepage.js?_hash=c57b17e1378d" defer></script>\n<script src="/-/static/catalog-cards.js?_hash=96527180c53c" defer></script>\n\n</section>\n</div>\n<footer class="ft">Powered by <a href="https://datasette.io/" title="Datasette v1.0a49">Datasette</a>\n\n</footer>\n\n\n\n<!-- Templates considered: *index.html -->\n<script src="/-/static/navigation-search.js?_hash=7c2b74feb65c" defer></script>\n<navigation-search url="/-/jump"></navigation-search>\n</body>\n</html>'
+ +  where '<!DOCTYPE html>\n<html lang="en">\n<head>\n    <title>Datasette: _memory</title>\n    <link rel="stylesheet" href="/-/static/app.css?_hash=8e29c109fa78">\n    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">\n\n<script>window.datasetteVersion = \'1.0a49\';\nwindow.datasetteRecentContext = {"actor": null, "base": "/"};</script>\n<script src="/-/static/recent.js?_hash=f659b325d17f" defer></script>\n<script src="/-/static/modal.js?_hash=13e02645790e" defer></script>\n<script src="/-/static/copy-button.js?_hash=d78005e03e5d" defer></script>\n<script src="/-/static/menus.js?_hash=4b6d092d1d83" defer></script>\n<script src="/-/static/datasette-manager.js?_hash=b3990b4a4160" defer></script>\n<link rel="alternate" type="application/json+datasette" href="http://localhost/.json">\n\n</head>\n<body class="index">\n\n<div class="not-footer">\n<header class="hd app-header"><nav>\n  \n  \n    <p class="crumbs">\n      \n        <a href="/">home</a>\n        \n      \n    </p>\n  \n\n        \n    <details class="nav-menu" data-datasette-menu>\n        <summary aria-haspopup="menu" aria-expanded="false" aria-controls="app-menu-panel"><svg aria-labelledby="nav-menu-svg-title" role="img"\n            fill="currentColor" stroke="currentColor" xmlns="http://www.w3.org/2000/svg"\n            viewBox="0 0 16 16" width="16" height="16">\n                <title id="nav-menu-svg-title">Menu</title>\n                <path fill-rule="evenodd" d="M1 2.75A.75.75 0 011.75 2h12.5a.75.75 0 110 1.5H1.75A.75.75 0 011 2.75zm0 5A.75.75 0 011.75 7h12.5a.75.75 0 110 1.5H1.75A.75.75 0 011 7.75zM1.75 12a.75.75 0 100 1.5h12.5a.75.75 0 100-1.5H1.75z"></path>\n        </svg></summary>\n        <div class="nav-menu-inner datasette-menu" id="app-menu-panel" role="menu" aria-label="App menu">\n            \n            <ul role="none">\n                <li role="none"><button type="button" class="button-as-link" role="menuitem" data-navigation-search-open aria-haspopup="dialog" aria-expanded="false" aria-keyshortcuts="/">Jump to... <kbd class="keyboard-shortcut" aria-hidden="true" title="Keyboard shortcut: press / to open Jump to">/</kbd></button></li>\n                \n                <li role="none"><a href="/-/otel" role="menuitem">OpenTelemetry</a></li>\n                \n            </ul>\n            \n        </div>\n    </details>\n    \n</nav></header>\n\n\n\n    \n\n\n\n<section class="content">\n\n\n<div class="homepage" data-homepage>\n<header class="homepage-header">\n    <h1>Datasette</h1>\n    \n    \n</header>\n\n\n\n\n\n\n\n<p class="homepage-summary"><span class="homepage-summary-database">Database: <a href="/_memory">_memory</a></span><span>0 tables</span></p>\n\n<form class="homepage-search" action="/" method="get" role="search" data-homepage-search>\n    <label for="homepage-search-input" class="visually-hidden">Search tables, views, queries and columns</label>\n    <svg class="homepage-search-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>\n    <input id="homepage-search-input" type="search" name="q" value="" placeholder="Search tables, views, queries and columns" autocomplete="off">\n    \n    <button type="submit" class="homepage-search-button">Search</button>\n</form>\n\n<div class="homepage-sections" data-homepage-sections></div>\n\n<section class="homepage-recent" aria-labelledby="homepage-recent-heading" data-homepage-recent hidden>\n    <div class="homepage-recent-header">\n        <h2 id="homepage-recent-heading">Recently visited</h2>\n        <button type="button" class="button-as-link homepage-recent-clear" data-homepage-recent-clear>Clear</button>\n    </div>\n    <ul class="recent-list" data-homepage-recent-list></ul>\n</section>\n\n<div class="homepage-results" data-homepage-results aria-live="polite">\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n<section class="homepage-tables" id="tables" aria-labelledby="homepage-tables-heading">\n    <h2 id="homepage-tables-heading">\n        Tables\n    </h2>\n    \n    <p class="homepage-empty">No tables yet.</p>\n    \n\n    \n</section>\n\n\n\n\n\n</div>\n</div>\n\n<script src="/-/static/homepage.js?_hash=c57b17e1378d" defer></script>\n<script src="/-/static/catalog-cards.js?_hash=96527180c53c" defer></script>\n\n</section>\n</div>\n<footer class="ft">Powered by <a href="https://datasette.io/" title="Datasette v1.0a49">Datasette</a>\n\n</footer>\n\n\n\n<!-- Templates considered: *index.html -->\n<script src="/-/static/navigation-search.js?_hash=7c2b74feb65c" defer></script>\n<navigation-search url="/-/jump"></navigation-search>\n</body>\n</html>' = <Response [200 OK]>.text
+======================== 1 failed, 136 passed in 11.42s ========================

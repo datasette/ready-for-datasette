@@ -1,0 +1,80 @@
+Downloading cpython-3.13.18-linux-x86_64-gnu (download) (30.2MiB)
+ Downloaded cpython-3.13.18-linux-x86_64-gnu (download)
+   Building datasette-packages @ file:///tmp/datasette-packages-j538dmv1/datasette_packages-0.3.tar.gz
+Downloading pip (1.9MiB)
+Downloading pydantic-core (2.2MiB)
+Downloading pygments (1.2MiB)
+ Downloaded pygments
+ Downloaded pydantic-core
+ Downloaded pip
+      Built datasette-packages @ file:///tmp/datasette-packages-j538dmv1/datasette_packages-0.3.tar.gz
+Installed 44 packages in 32ms
+/home/runner/work/_temp/setup-uv-cache/archive-v0/5xB0aTJkugjxNX03/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /home/runner/work/_temp/setup-uv-cache/builds-v0/.tmpt0XWT6/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.18', 'Platform': 'Linux-7.0.0-1024-azure-x86_64-with-glibc2.43', 'Packages': {'pytest': '9.2.0', 'pluggy': '1.7.0'}, 'Plugins': {'anyio': '4.16.0', 'datasette': '1.0a49', 'metadata': '3.1.1', 'json-report': '1.5.0', 'asyncio': '1.5.0'}, 'CI': 'true', 'JAVA_HOME': '/usr/lib/jvm/temurin-25-jdk-amd64'}
+rootdir: /tmp/datasette-packages-j538dmv1/tagged-source
+configfile: pyproject.toml
+plugins: anyio-4.16.0, datasette-1.0a49, metadata-3.1.1, json-report-1.5.0, asyncio-1.5.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 6 items
+
+tests/test_packages.py::test_html PASSED                                 [ 16%]
+tests/test_packages.py::test_json PASSED                                 [ 33%]
+tests/test_packages.py::test_package_detail PASSED                       [ 50%]
+tests/test_packages.py::test_package_detail_not_found PASSED             [ 66%]
+tests/test_packages.py::test_package_detail_readme PASSED                [ 83%]
+tests/test_packages.py::test_graphql FAILED                              [100%]
+
+=================================== FAILURES ===================================
+_________________________________ test_graphql _________________________________
+
+    @pytest.mark.asyncio
+    async def test_graphql():
+        datasette = Datasette([], memory=True)
+        response = await datasette.client.post(
+            "/graphql",
+            json={
+                "query": """{
+                    packages {
+                        name
+                        version
+                    }
+                }"""
+            },
+        )
+>       assert response.status_code == 200
+E       assert 500 == 200
+E        +  where 500 = <Response [500 Internal Server Error]>.status_code
+
+tests/test_packages.py:71: AssertionError
+----------------------------- Captured stderr call -----------------------------
+Traceback (most recent call last):
+  File "/home/runner/work/_temp/setup-uv-cache/archive-v0/5xB0aTJkugjxNX03/lib/python3.13/site-packages/datasette/app.py", line 3813, in route_path
+    response = await view(request, send)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/_temp/setup-uv-cache/archive-v0/5xB0aTJkugjxNX03/lib/python3.13/site-packages/datasette/app.py", line 4052, in async_view_fn
+    response = await async_call_with_supported_arguments(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "/home/runner/work/_temp/setup-uv-cache/archive-v0/5xB0aTJkugjxNX03/lib/python3.13/site-packages/datasette/utils/__init__.py", line 1555, in async_call_with_supported_arguments
+    return await fn(*call_with)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/_temp/setup-uv-cache/archive-v0/5xB0aTJkugjxNX03/lib/python3.13/site-packages/datasette_graphql/__init__.py", line 62, in view_graphql
+    await check_permissions(request, datasette, db.name)
+  File "/home/runner/work/_temp/setup-uv-cache/archive-v0/5xB0aTJkugjxNX03/lib/python3.13/site-packages/datasette_graphql/__init__.py", line 137, in check_permissions
+    ok = await datasette.permission_allowed(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Datasette' object has no attribute 'permission_allowed'
+--------------------------------- JSON report ----------------------------------
+report saved to: /home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-packages/datasette-1.0a49/runs/20261223T101628Z-gh-51307146880-a1/.pytest-report.json
+=========================== short test summary info ============================
+FAILED tests/test_packages.py::test_graphql - assert 500 == 200
+ +  where 500 = <Response [500 Internal Server Error]>.status_code
+========================= 1 failed, 5 passed in 0.36s ==========================

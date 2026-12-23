@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "runner_version": 2,
+  "package": {
+    "name": "datasette-otel-viewer",
+    "version": "0.1.0a1",
+    "repository": "datasette/datasette-otel-viewer",
+    "source": {
+      "type": "pypi_sdist",
+      "url": "https://files.pythonhosted.org/packages/d7/ce/35f365b58f5be3e2bd2012e65d50d37b3b9500840fd5ad7e396a0f7e6e0b/datasette_otel_viewer-0.1.0a1.tar.gz",
+      "sha256": "53b5426ac5e3b2f81967373712f779afc258b49913442f7c5f272e57f950e188"
+    },
+    "test_suite": {
+      "type": "github_release_tag",
+      "repository": "datasette/datasette-otel-viewer",
+      "ref": "0.1.0a1",
+      "git_sha": "2f66791bf7df280b5ac8748b8a6981ab5ebf1e38"
+    }
+  },
+  "datasette": {
+    "requested_version": "1.0a49",
+    "installed_version": "1.0a49"
+  },
+  "run": {
+    "id": "20261223T101627Z-gh-51307146880-a1",
+    "started_at": "2026-12-23T10:16:27Z",
+    "completed_at": "2026-12-23T10:16:44Z",
+    "duration_seconds": 16.76,
+    "python_version": "3.13",
+    "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+    "pytest_exit_code": 1,
+    "command": [
+      "uv",
+      "run",
+      "--isolated",
+      "--no-project",
+      "--python",
+      "3.13",
+      "--prerelease",
+      "if-necessary",
+      "--no-progress",
+      "--with",
+      "datasette-otel-viewer @ file:///tmp/datasette-otel-viewer-l54eagod/datasette_otel_viewer-0.1.0a1.tar.gz",
+      "--with",
+      "pytest",
+      "--with",
+      "pytest-json-report",
+      "--with",
+      "datasette==1.0a49",
+      "--with",
+      "pytest-asyncio",
+      "--with",
+      "ruff>=0.15.0",
+      "--with",
+      "ty>=0.0.84",
+      "pytest",
+      "-vv",
+      "--json-report",
+      "--json-report-file=/home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-otel-viewer/datasette-1.0a49/runs/20261223T101627Z-gh-51307146880-a1/.pytest-report.json"
+    ]
+  },
+  "passed": false,
+  "outcome": "test_failures",
+  "counts": {
+    "collected": 137,
+    "passed": 136,
+    "failed": 1,
+    "errors": 0,
+    "skipped": 0,
+    "xfailed": 0,
+    "xpassed": 0,
+    "deselected": 0,
+    "warnings": 0
+  },
+  "failing_tests": [
+    "tests/test_viewer_permissions.py::test_menu_link_follows_the_viewer_permission"
+  ],
+  "error_tests": [],
+  "test_environment": {
+    "package_extra": null,
+    "dependency_source": "dependency-groups.dev",
+    "dependencies": [
+      "pytest",
+      "pytest-asyncio",
+      "ruff>=0.15.0",
+      "ty>=0.0.84"
+    ]
+  },
+  "test_inventory": {
+    "pypi_sdist": 14,
+    "release_tag": 15
+  },
+  "warnings": [],
+  "artifacts": {
+    "pytest_output": "results/datasette-otel-viewer/datasette-1.0a49/runs/20261223T101627Z-gh-51307146880-a1/pytest.txt"
+  }
+}
