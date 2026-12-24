@@ -1,0 +1,26 @@
+Downloading cpython-3.13.18-linux-x86_64-gnu (download) (30.2MiB)
+ Downloaded cpython-3.13.18-linux-x86_64-gnu (download)
+   Building datasette-psutil @ file:///tmp/datasette-psutil-pgjk9tbi/datasette_psutil-0.2.1.tar.gz
+Downloading pydantic-core (2.2MiB)
+Downloading pip (1.9MiB)
+Downloading pygments (1.2MiB)
+ Downloaded pydantic-core
+ Downloaded pygments
+ Downloaded pip
+      Built datasette-psutil @ file:///tmp/datasette-psutil-pgjk9tbi/datasette_psutil-0.2.1.tar.gz
+Installed 41 packages in 55ms
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /home/runner/work/_temp/setup-uv-cache/builds-v0/.tmpSquLZ3/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.18', 'Platform': 'Linux-7.0.0-1024-azure-x86_64-with-glibc2.43', 'Packages': {'pytest': '9.2.0', 'pluggy': '1.7.0'}, 'Plugins': {'anyio': '4.16.0', 'datasette': '1.0a49', 'metadata': '3.1.1', 'json-report': '1.5.0', 'asyncio': '1.5.0'}, 'CI': 'true', 'JAVA_HOME': '/usr/lib/jvm/temurin-25-jdk-amd64'}
+rootdir: /tmp/datasette-psutil-pgjk9tbi/tagged-source
+configfile: pyproject.toml
+plugins: anyio-4.16.0, datasette-1.0a49, metadata-3.1.1, json-report-1.5.0, asyncio-1.5.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collecting ... collected 1 item
+
+tests/test_psutil.py::test_datasette_psutil PASSED                       [100%]
+
+--------------------------------- JSON report ----------------------------------
+report saved to: /home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-psutil/datasette-1.0a49/runs/20261224T113720Z-gh-51576804797-a1/.pytest-report.json
+============================== 1 passed in 0.11s ===============================
