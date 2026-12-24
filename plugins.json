@@ -30,10 +30,10 @@
     "name": "datasette-agent",
     "github_repo": "datasette/datasette-agent",
     "metadata_file": "pyproject.toml",
-    "metadata_sha256": "deca8e7a7c51e52ff84f2cbd0d28def038a29723eebc3abd9fdb5c48d9220cc5",
-    "metadata_etag": "\"d56e29ae9e7917af56e10a745181e4c48aaea85a375e8f496fa87c8d5db56894\"",
-    "latest_version": "0.7a1",
-    "latest_version_published_at": "2026-11-24T03:47:19Z"
+    "metadata_sha256": "2b021721392cbee430388205e9dbd3c599da752b51c059023052bcb3bdbb9f6d",
+    "metadata_etag": "\"97ee0de6915f92ec2d44956ffa90c37cab86bab4c56d842ef57e82cb7fa602dc\"",
+    "latest_version": "0.8a0",
+    "latest_version_published_at": "2026-12-23T11:08:33Z"
   },
   {
     "name": "datasette-agent-actor-memory",
