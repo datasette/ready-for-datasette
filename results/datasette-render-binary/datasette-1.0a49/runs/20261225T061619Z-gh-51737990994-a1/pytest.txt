@@ -1,0 +1,26 @@
+Downloading cpython-3.13.18-linux-x86_64-gnu (download) (30.2MiB)
+ Downloaded cpython-3.13.18-linux-x86_64-gnu (download)
+   Building datasette-render-binary @ file:///tmp/datasette-render-binary-v8j8au3k/datasette-render-binary-0.3.1.tar.gz
+Downloading pydantic-core (2.2MiB)
+Downloading pygments (1.2MiB)
+Downloading pip (1.9MiB)
+ Downloaded pydantic-core
+ Downloaded pygments
+ Downloaded pip
+      Built datasette-render-binary @ file:///tmp/datasette-render-binary-v8j8au3k/datasette-render-binary-0.3.1.tar.gz
+Installed 40 packages in 22ms
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /home/runner/work/_temp/setup-uv-cache/builds-v0/.tmpUmTTw8/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.18', 'Platform': 'Linux-7.0.0-1024-azure-x86_64-with-glibc2.43', 'Packages': {'pytest': '9.2.0', 'pluggy': '1.7.0'}, 'Plugins': {'anyio': '4.16.0', 'datasette': '1.0a49', 'metadata': '3.1.1', 'json-report': '1.5.0'}, 'CI': 'true', 'JAVA_HOME': '/usr/lib/jvm/temurin-25-jdk-amd64'}
+rootdir: /tmp/datasette-render-binary-v8j8au3k/tagged-source
+plugins: anyio-4.16.0, datasette-1.0a49, metadata-3.1.1, json-report-1.5.0
+collecting ... collected 3 items
+
+tests/test_render_binary.py::test_render_cell_not_binary PASSED          [ 33%]
+tests/test_render_binary.py::test_render_cell_no_suggestion PASSED       [ 66%]
+tests/test_render_binary.py::test_render_cell_gif_with_suggestion PASSED [100%]
+
+--------------------------------- JSON report ----------------------------------
+report saved to: /home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-render-binary/datasette-1.0a49/runs/20261225T061619Z-gh-51737990994-a1/.pytest-report.json
+============================== 3 passed in 0.01s ===============================
