@@ -1,0 +1,76 @@
+Downloading cpython-3.13.18-linux-x86_64-gnu (download) (30.2MiB)
+ Downloaded cpython-3.13.18-linux-x86_64-gnu (download)
+   Building datasette-sqlite-debug-authorizer @ file:///tmp/datasette-sqlite-debug-authorizer-clz63sm5/datasette-sqlite-debug-authorizer-0.1.1.tar.gz
+Downloading pygments (1.2MiB)
+Downloading pip (1.9MiB)
+Downloading pydantic-core (2.2MiB)
+ Downloaded pydantic-core
+ Downloaded pygments
+ Downloaded pip
+      Built datasette-sqlite-debug-authorizer @ file:///tmp/datasette-sqlite-debug-authorizer-clz63sm5/datasette-sqlite-debug-authorizer-0.1.1.tar.gz
+Installed 40 packages in 20ms
+/home/runner/work/_temp/setup-uv-cache/archive-v0/Mvkh0IBP-u59LVYz/lib/python3.13/site-packages/pytest_asyncio/plugin.py:306: PytestDeprecationWarning: The configuration option "asyncio_default_fixture_loop_scope" is unset.
+The event loop scope for asynchronous fixtures will default to the fixture scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to "function" scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: "function", "class", "module", "package", "session". Set it to "fixture-scope" to keep the current behavior.
+
+  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /home/runner/work/_temp/setup-uv-cache/builds-v0/.tmp4xKKKl/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.18', 'Platform': 'Linux-7.0.0-1024-azure-x86_64-with-glibc2.43', 'Packages': {'pytest': '9.2.0', 'pluggy': '1.7.0'}, 'Plugins': {'anyio': '4.16.0', 'datasette': '1.0a49', 'metadata': '3.1.1', 'json-report': '1.5.0', 'asyncio': '1.5.0'}, 'CI': 'true', 'JAVA_HOME': '/usr/lib/jvm/temurin-25-jdk-amd64'}
+rootdir: /tmp/datasette-sqlite-debug-authorizer-clz63sm5/tagged-source
+configfile: pyproject.toml
+plugins: anyio-4.16.0, datasette-1.0a49, metadata-3.1.1, json-report-1.5.0, asyncio-1.5.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 2 items
+
+tests/test_sqlite_debug_authorizer.py::test_select FAILED                [ 50%]
+tests/test_sqlite_debug_authorizer.py::test_insert_delete PASSED         [100%]
+
+=================================== FAILURES ===================================
+_________________________________ test_select __________________________________
+
+capsys = <_pytest.capture.CaptureFixture object at 0x7f70a33d27b0>
+
+    @pytest.mark.asyncio
+    async def test_select(capsys):
+        datasette = Datasette(memory=True)
+        response = await datasette.client.get("/_memory.json?sql=select+1")
+>       assert response.status_code == 200
+E       assert 302 == 200
+E        +  where 302 = <Response [302 Found]>.status_code
+
+tests/test_sqlite_debug_authorizer.py:9: AssertionError
+----------------------------- Captured stderr call -----------------------------
+SQLITE_SELECT: 
+SQLITE_READ:  table="sqlite_master" column="name" db_name=main
+SQLITE_READ:  table="sqlite_master" column="sql" db_name=main
+SQLITE_READ:  table="sqlite_master" column="type" db_name=main
+SQLITE_READ:  table="sqlite_master" column="name" db_name=main
+SQLITE_PRAGMA:  table="schema_version"
+SQLITE_SELECT: 
+SQLITE_READ:  table="sqlite_master" column="type" db_name=main
+SQLITE_READ:  table="sqlite_master" column="name" db_name=main
+SQLITE_READ:  table="sqlite_master" column="tbl_name" db_name=main
+SQLITE_READ:  table="sqlite_master" column="rootpage" db_name=main
+SQLITE_READ:  table="sqlite_master" column="sql" db_name=main
+SQLITE_READ:  table="sqlite_master" column="type" db_name=main
+SQLITE_SELECT: 
+SQLITE_READ:  table="sqlite_master" column="name" db_name=main
+SQLITE_READ:  table="sqlite_master" column="sql" db_name=main
+SQLITE_READ:  table="sqlite_master" column="type" db_name=main
+SQLITE_PRAGMA:  table="table_list" db_name=main
+SQLITE_SELECT: 
+SQLITE_READ:  table="sqlite_master" column="tbl_name" db_name=main
+SQLITE_SELECT: 
+SQLITE_READ:  table="sqlite_master" column="type" db_name=main
+SQLITE_READ:  table="sqlite_master" column="name" db_name=main
+SQLITE_READ:  table="sqlite_master" column="tbl_name" db_name=main
+SQLITE_READ:  table="sqlite_master" column="rootpage" db_name=main
+SQLITE_READ:  table="sqlite_master" column="sql" db_name=main
+SQLITE_READ:  table="sqlite_master" column="type" db_name=main
+--------------------------------- JSON report ----------------------------------
+report saved to: /home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-sqlite-debug-authorizer/datasette-1.0a49/runs/20261226T225050Z-gh-52020615244-a1/.pytest-report.json
+=========================== short test summary info ============================
+FAILED tests/test_sqlite_debug_authorizer.py::test_select - assert 302 == 200
+ +  where 302 = <Response [302 Found]>.status_code
+========================= 1 failed, 1 passed in 0.14s ==========================
