@@ -2115,6 +2115,15 @@
     "latest_version_published_at": "2022-11-18T03:30:33Z"
   },
   {
+    "name": "datasette-sparklines",
+    "github_repo": "datasette/datasette-sparklines",
+    "metadata_file": "pyproject.toml",
+    "metadata_sha256": "a7950abe8d32e737625f3f5439785cec03ae311598bc4cc71f7c029e9d1a06a3",
+    "metadata_etag": "\"ef79d9cdbb730b7381c8a757dd7b78ac882154f726fc8f50e137f41203700a50\"",
+    "latest_version": "0.1",
+    "latest_version_published_at": "2026-12-25T08:58:31Z"
+  },
+  {
     "name": "datasette-spotify-embed",
     "github_repo": "simonw/datasette-spotify-embed",
     "metadata_file": "setup.py",
