@@ -1,0 +1,44 @@
+Downloading cpython-3.13.18-linux-x86_64-gnu (download) (30.2MiB)
+ Downloaded cpython-3.13.18-linux-x86_64-gnu (download)
+   Building datasette-sparklines @ file:///tmp/datasette-sparklines-e0o727b5/datasette_sparklines-0.1.tar.gz
+Downloading pygments (1.2MiB)
+Downloading pydantic-core (2.2MiB)
+Downloading pip (1.9MiB)
+ Downloaded pydantic-core
+ Downloaded pygments
+ Downloaded pip
+      Built datasette-sparklines @ file:///tmp/datasette-sparklines-e0o727b5/datasette_sparklines-0.1.tar.gz
+Installed 40 packages in 22ms
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /home/runner/work/_temp/setup-uv-cache/builds-v0/.tmpCeGYya/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.18', 'Platform': 'Linux-7.0.0-1024-azure-x86_64-with-glibc2.43', 'Packages': {'pytest': '9.2.0', 'pluggy': '1.7.0'}, 'Plugins': {'anyio': '4.16.0', 'datasette': '1.0a49', 'metadata': '3.1.1', 'json-report': '1.5.0', 'asyncio': '1.5.0'}, 'CI': 'true', 'JAVA_HOME': '/usr/lib/jvm/temurin-25-jdk-amd64'}
+rootdir: /tmp/datasette-sparklines-e0o727b5/tagged-source
+configfile: pyproject.toml
+plugins: anyio-4.16.0, datasette-1.0a49, metadata-3.1.1, json-report-1.5.0, asyncio-1.5.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=function, asyncio_default_test_loop_scope=function
+collecting ... collected 19 items
+
+tests/test_sparklines.py::test_plugin_is_installed PASSED                [  5%]
+tests/test_sparklines.py::test_render_cell_sparkline[[1, 3, 2]-2.0,23.0 100.0,2.0 198.0,12.5] PASSED [ 10%]
+tests/test_sparklines.py::test_render_cell_sparkline[[-1.5, 1.5]-2.0,23.0 198.0,2.0] PASSED [ 15%]
+tests/test_sparklines.py::test_render_cell_sparkline[[5, 5]-2.0,12.5 198.0,12.5] PASSED [ 21%]
+tests/test_sparklines.py::test_render_cell_sparkline[[5]-2.0,12.5 198.0,12.5] PASSED [ 26%]
+tests/test_sparklines.py::test_render_cell_ignores_other_values[None] PASSED [ 31%]
+tests/test_sparklines.py::test_render_cell_ignores_other_values[5_0] PASSED [ 36%]
+tests/test_sparklines.py::test_render_cell_ignores_other_values[1.5] PASSED [ 42%]
+tests/test_sparklines.py::test_render_cell_ignores_other_values[[1, 2]] PASSED [ 47%]
+tests/test_sparklines.py::test_render_cell_ignores_other_values[hello] PASSED [ 52%]
+tests/test_sparklines.py::test_render_cell_ignores_other_values[5_1] PASSED [ 57%]
+tests/test_sparklines.py::test_render_cell_ignores_other_values[{}] PASSED [ 63%]
+tests/test_sparklines.py::test_render_cell_ignores_other_values[[]] PASSED [ 68%]
+tests/test_sparklines.py::test_render_cell_ignores_other_values[[1, "2"]] PASSED [ 73%]
+tests/test_sparklines.py::test_render_cell_ignores_other_values[[true, false]] PASSED [ 78%]
+tests/test_sparklines.py::test_render_cell_ignores_other_values[[1, NaN]] PASSED [ 84%]
+tests/test_sparklines.py::test_render_cell_ignores_other_values[[1, Infinity]] PASSED [ 89%]
+tests/test_sparklines.py::test_render_cell_ignores_other_values[value12] PASSED [ 94%]
+tests/test_sparklines.py::test_svg_is_not_escaped_in_page PASSED         [100%]
+
+--------------------------------- JSON report ----------------------------------
+report saved to: /home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-sparklines/datasette-1.0a49/runs/20261226T131807Z-gh-51953219078-a1/.pytest-report.json
+============================== 19 passed in 0.26s ==============================
