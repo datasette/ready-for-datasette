@@ -1,0 +1,36 @@
+Downloading cpython-3.13.18-linux-x86_64-gnu (download) (30.2MiB)
+ Downloaded cpython-3.13.18-linux-x86_64-gnu (download)
+   Building datasette-sqlite-url-lite @ file:///tmp/datasette-sqlite-url-lite-ppfde0pk/datasette-sqlite-url-lite-0.1.tar.gz
+Downloading pip (1.9MiB)
+Downloading pydantic-core (2.2MiB)
+Downloading pygments (1.2MiB)
+ Downloaded pygments
+ Downloaded pydantic-core
+ Downloaded pip
+      Built datasette-sqlite-url-lite @ file:///tmp/datasette-sqlite-url-lite-ppfde0pk/datasette-sqlite-url-lite-0.1.tar.gz
+Installed 39 packages in 28ms
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /home/runner/work/_temp/setup-uv-cache/builds-v0/.tmpGFLXvN/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.18', 'Platform': 'Linux-7.0.0-1024-azure-x86_64-with-glibc2.43', 'Packages': {'pytest': '9.2.0', 'pluggy': '1.7.0'}, 'Plugins': {'anyio': '4.16.0', 'datasette': '1.0a49', 'metadata': '3.1.1', 'json-report': '1.5.0'}, 'CI': 'true', 'JAVA_HOME': '/usr/lib/jvm/temurin-25-jdk-amd64'}
+rootdir: /tmp/datasette-sqlite-url-lite-ppfde0pk/tagged-source
+configfile: pytest.ini
+plugins: anyio-4.16.0, datasette-1.0a49, metadata-3.1.1, json-report-1.5.0
+collecting ... collected 5 items
+
+tests/test_sqlite_url_lite.py::test_url_valid PASSED                     [ 20%]
+tests/test_sqlite_url_lite.py::test_url_scheme PASSED                    [ 40%]
+tests/test_sqlite_url_lite.py::test_url_host PASSED                      [ 60%]
+tests/test_sqlite_url_lite.py::test_url_path PASSED                      [ 80%]
+tests/test_sqlite_url_lite.py::test_url_fragment PASSED                  [100%]
+
+=============================== warnings summary ===============================
+../../../home/runner/work/_temp/setup-uv-cache/archive-v0/ir3lnjI0JoIIV0ME/lib/python3.13/site-packages/_pytest/config/__init__.py:1636
+  /home/runner/work/_temp/setup-uv-cache/archive-v0/ir3lnjI0JoIIV0ME/lib/python3.13/site-packages/_pytest/config/__init__.py:1636: PytestConfigWarning: Unknown config option: asyncio_mode
+  
+    self._warn_or_fail_if_strict(f"Unknown config option: {key}\n")
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+--------------------------------- JSON report ----------------------------------
+report saved to: /home/runner/work/ready-for-datasette/ready-for-datasette/staged-results/datasette-sqlite-url-lite/datasette-1.0a49/runs/20261227T023831Z-gh-52045485915-a1/.pytest-report.json
+========================= 5 passed, 1 warning in 0.01s =========================
